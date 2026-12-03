@@ -1,0 +1,17 @@
+# Doxora line-ending policy. See docs/DOXORA_DEVELOPMENT_ROADMAP.md, decision D-03.
+# The repository stores text files with LF, and so do working copies on every machine.
+# Flutter, Dart and Python tooling write LF, so Git and the tools never disagree.
+* text=auto eol=lf
+
+# Windows batch files need CRLF if any are ever added.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files are never converted.
+*.png binary
+*.ico binary
+*.jar binary
+*.ttf binary
+*.otf binary
+*.woff2 binary
+*.pdf binary
