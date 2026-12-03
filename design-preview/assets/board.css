@@ -1,0 +1,49 @@
+/* Shared layout for the brand, motion and token boards. Classes are prefixed b- so they never collide with the app components in doxora.css. */
+body { background: #E6ECEC; }
+.b-wrap { width: 1400px; margin: 0 auto; padding: 48px 56px 88px; color: #0F1C1E; }
+.b-head { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 30px; }
+.b-id { display: flex; align-items: center; gap: 14px; font-size: 15px; font-weight: 600; letter-spacing: -.01em; }
+.b-head nav { display: flex; gap: 2px; font-size: 13px; font-weight: 500; }
+.b-head nav a { padding: 8px 10px; border-radius: 11px; color: #35494B; text-decoration: none; }
+.b-head nav a.on { background: #0E6B73; color: #fff; }
+
+.b-sec { margin-top: 96px; }
+.b-sec:first-of-type { margin-top: 0; }
+.b-sec > h2 { font-size: 32px; font-weight: 600; letter-spacing: -.028em; line-height: 1.15; }
+.b-lead { max-width: 780px; font-size: 15px; line-height: 1.7; color: #374C4E; margin-top: 12px; }
+.b-sub { margin-top: 60px; }
+.b-sub > h3 { font-size: 18px; font-weight: 600; letter-spacing: -.012em; }
+.b-sub > p { max-width: 760px; font-size: 14px; line-height: 1.65; color: #3F5456; margin-top: 6px; }
+.b-body { margin-top: 24px; }
+.b-note { font-size: 12.5px; line-height: 1.55; color: #4A5E60; }
+
+.b-panel { border-radius: 28px; background: #fff; box-shadow: inset 0 0 0 1px #D0DBD9; padding: 28px; }
+.b-dark { background: #0A1214; color: #E7F0EF; box-shadow: none; }
+.b-petrol { background: #0E6B73; color: #fff; box-shadow: none; }
+.b-g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.b-g3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.b-g4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.b-g5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.b-g6 { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+.b-row { display: flex; align-items: center; gap: 20px; }
+.b-cap { font-size: 12.5px; line-height: 1.5; color: #4A5E60; margin-top: 10px; }
+.b-dark .b-cap, .b-petrol .b-cap { color: inherit; opacity: .78; }
+.b-tag { display: inline-block; font-size: 11.5px; font-weight: 600; padding: 3px 9px; border-radius: 999px; background: #D6EAEB; color: #0A4C52; }
+.b-tag.keep { background: #D9F1E0; color: #0F4A22; }
+.b-tag.refine { background: #FDE3CC; color: #5B2400; }
+.b-tag.reject { background: #F8DDD9; color: #5C1510; }
+.b-tag.no { background: #F8DDD9; color: #5C1510; }
+.b-tag.yes { background: #D9F1E0; color: #0F4A22; }
+.b-hex { font-variant-numeric: tabular-nums; font-feature-settings: "tnum"; }
+.b-cols { display: grid; gap: 28px; }
+
+table.b-t { width: 100%; border-collapse: collapse; font-size: 13px; }
+table.b-t th { text-align: start; font-weight: 600; font-size: 12px; color: #4A5E60; padding: 0 12px 10px 0; border-bottom: 1px solid #D0DBD9; }
+table.b-t td { padding: 11px 12px 11px 0; border-bottom: 1px solid #E1E8E7; vertical-align: middle; line-height: 1.45; }
+table.b-t tr:last-child td { border-bottom: 0; }
+table.b-t .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.b-dark table.b-t th { color: #A3B7B8; border-color: #27393C; }
+.b-dark table.b-t td { border-color: #1B2B2E; }
+
+.b-chipsw { display: inline-block; width: 22px; height: 22px; border-radius: 7px; vertical-align: middle; box-shadow: inset 0 0 0 1px rgba(127,150,152,.45); }
+.b-foot { margin-top: 90px; padding-top: 22px; border-top: 1px solid #C2CECD; font-size: 12.5px; color: #4A5E60; line-height: 1.6; max-width: 780px; }

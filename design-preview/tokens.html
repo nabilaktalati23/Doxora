@@ -1,0 +1,103 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doxora design tokens</title>
+<link rel="stylesheet" href="assets/doxora.css">
+<link rel="stylesheet" href="assets/board.css">
+<style>
+  .tk td code, .tk th code { font-family: ui-monospace, Consolas, monospace; font-size: 12px; }
+  .tk .sw2 { display: inline-flex; align-items: center; gap: 8px; font-variant-numeric: tabular-nums; font-size: 12.5px; white-space: nowrap; }
+  .tk .sw2 i { width: 26px; height: 26px; border-radius: 8px; flex: none; box-shadow: inset 0 0 0 1px rgba(127,150,152,.5); }
+  .prim { display: grid; grid-template-columns: repeat(7, 1fr); gap: 20px 12px; }
+  .prim .fam > b { display: block; font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+  .prim .fam i { display: flex; align-items: center; justify-content: space-between; height: 36px; padding: 0 10px; font-style: normal; font-size: 11px; font-variant-numeric: tabular-nums; }
+  .prim .fam i:first-of-type { border-radius: 10px 10px 0 0; } .prim .fam i:last-of-type { border-radius: 0 0 10px 10px; }
+  .lead-n { font-size: 13.5px; line-height: 1.6; color: #374C4E; }
+  .intro { display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px; margin-top: 26px; }
+  .intro pre { margin: 0; font: 12.5px/1.65 ui-monospace, Consolas, monospace; color: #E7F0EF; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<main class="b-wrap" id="b"></main>
+<script src="tokens/tokens.js"></script>
+<script src="assets/icons.js"></script>
+<script>
+(function () {
+  const T = DOXORA_TOKENS, C = T.color, P = T.primitive, TK = T.motion;
+  const cc = s => s.replace(/\.(\w)/g, (_, c) => c.toUpperCase());
+  const up = s => s.toUpperCase();
+  const isHex = s => s[0] === '#';
+  const sw = v => '<span class="sw2"><i style="background:' + v + '"></i>' + (isHex(v) ? up(v) : v) + '</span>';
+  let h = '';
+  const sec = (id, inner) => { h += '<section class="b-sec" id="' + id + '">' + inner + '</section>'; };
+
+  sec('top',
+    '<h2>Design tokens</h2><p class="b-lead">One file is the source of truth: <code>tokens/doxora.tokens.json</code>. Colour, type, spacing, radius, elevation, size and motion all live there. The stylesheet and script that every board uses are generated from it, so no value on any board can drift from the file. Flutter will read the same file.</p>' +
+    '<div class="intro"><div class="b-panel"><table class="b-t spec"><tr><th>Layer</th><th>What it holds</th></tr><tr><td><b>Primitive</b></td><td>Raw named values: five hue families and two neutral ramps. Nothing in a screen refers to these directly.</td></tr><tr><td><b>Semantic</b></td><td>Roles with a light and a dark value, such as <code>bg.canvas</code> or <code>brand.primary</code>. This is what screens use.</td></tr><tr><td><b>Component</b></td><td>Sizes, radii, spacing and motion that apply across components.</td></tr></table></div>' +
+    '<div class="b-panel b-dark"><pre>doxora.tokens.json     source of truth\n  |  node tokens/build-tokens.js\n  +-- tokens.css         every board and preview\n  +-- tokens.js          boards that compute\n  |                      contrast and motion\n  +-- (later) Flutter    generated theme from\n                         the same file</pre></div></div>');
+
+  /* approved decisions: each one is encoded at the path shown and checked by tokens/verify-tokens.js */
+  sec('decisions', '<div class="b-sub" style="margin-top:0"><h3>Approved decisions</h3><p>Status <b>' + T.meta.status + '</b>, ' + T.meta.approved + '. Each decision is encoded in the token file at the path shown, and <code>tokens/verify-tokens.js</code> checks it.</p><div class="b-panel b-body" style="padding:10px 28px 14px"><table class="b-t tk"><tr><th>#</th><th>Decision</th><th>Encoded in</th></tr>' + T.meta.decisions.map(d => '<tr><td class="num">' + d.id + '</td><td>' + d.decision + '</td><td><code>' + d.encodedIn + '</code></td></tr>').join('') + '</table></div></div>');
+
+  /* brand: wordmark, logo optical sizes, Android icon, font licence */
+  const BR = T.brand, LG = BR.logo, AI = BR.androidIcon, FM = T.typography.family;
+  const opt = Object.keys(LG.optical).map(k => '<tr><td><code>brand.logo.optical.' + k + '</code></td><td class="num">' + (k === 'standard' ? 'above ' + LG.opticalBreakpoints.smallMaxPx + ' px' : k === 'small' ? (LG.opticalBreakpoints.microMaxPx + 1) + ' to ' + LG.opticalBreakpoints.smallMaxPx + ' px' : LG.opticalBreakpoints.microMaxPx + ' px and below') + '</td><td class="num">' + LG.optical[k].stroke + '</td><td class="num">' + LG.optical[k].bar.join(' / ') + '</td></tr>').join('');
+  sec('brand', '<div class="b-sub"><h3>Brand: wordmark, logo, app icon and font</h3><div class="b-g2 b-body" style="align-items:start"><div class="b-panel" style="padding:10px 28px 14px"><table class="b-t tk"><tr><th>Token</th><th>Value</th></tr>' +
+    '<tr><td><code>brand.wordmark.text</code></td><td><b>' + BR.wordmark.text + '</b>, localized: ' + BR.wordmark.localized + ', direction: ' + BR.wordmark.direction + '</td></tr><tr><td colspan="2" class="b-note" style="padding-bottom:14px">' + BR.wordmark.rule + '</td></tr>' +
+    '<tr><td><code>brand.logo.grid</code></td><td class="num">' + LG.grid + ', container radius ' + LG.containerRadius + '</td></tr><tr><td><code>brand.logo.clearSpace</code></td><td>' + LG.clearSpace + '</td></tr>' +
+    '<tr><td><code>brand.logo.minSize</code></td><td class="num">mark ' + LG.minSize.markDp + ' dp, lockup ' + LG.minSize.horizontalLockupDp + ' dp wide, notification ' + LG.minSize.notificationDp + ' dp, print ' + LG.minSize.printMarkMm + ' mm</td></tr></table>' +
+    '<table class="b-t tk" style="margin-top:6px"><tr><th>Optical size</th><th>Used at</th><th>Stroke</th><th>Bar x / y / w / h</th></tr>' + opt + '</table></div>' +
+    '<div class="b-panel" style="padding:10px 28px 14px"><table class="b-t tk"><tr><th>Token</th><th>Value</th></tr>' +
+    '<tr><td><code>brand.androidIcon</code></td><td class="num">canvas ' + AI.canvasDp + ', window ' + AI.windowDp + ', safe circle ' + AI.safeCircleDp + ', glyph ' + AI.foregroundGlyphDp + ' dp</td></tr><tr><td><code>brand.androidIcon.background</code></td><td class="num">' + AI.background.toUpperCase() + '</td></tr><tr><td><code>brand.androidIcon.splash</code></td><td class="num">' + AI.splashArtworkDp + ' dp artwork in a ' + AI.splashCircleDp + ' dp circle</td></tr>' +
+    '<tr><td><code>typography.family.primary</code></td><td><b>' + FM.primary + '</b></td></tr><tr><td><code>typography.family.licence</code></td><td>' + FM.licence.name + ', verified ' + FM.licence.verified + '</td></tr><tr><td colspan="2" class="b-note">' + FM.licence.copyright + '. Reserved font name: ' + FM.licence.reservedFontName + '. ' + FM.licence.obligations + '</td></tr>' +
+    '<tr><td><code>typography.family.bundling</code></td><td>Required. No runtime download.</td></tr><tr><td colspan="2" class="b-note">Source: ' + FM.bundling.source + '. Plan: ' + FM.bundling.decision + '.</td></tr></table></div></div></div>');
+  /* primitives */
+  sec('primitive',
+    '<div class="b-sub" style="margin-top:0"><h3>Primitives</h3><p>Named by family and step. The step number is only an ordering; it is not a contrast promise.</p><div class="b-panel b-body"><div class="prim">' +
+    Object.keys(P).map(f => '<div class="fam"><b>' + f + '</b>' + Object.keys(P[f]).map(k => { const v = P[f][k], l = (parseInt(v.substr(1, 2), 16) * .299 + parseInt(v.substr(3, 2), 16) * .587 + parseInt(v.substr(5, 2), 16) * .114) > 150; return '<i style="background:' + v + ';color:' + (l ? '#0F1C1E' : '#fff') + ';box-shadow:inset 0 0 0 1px rgba(127,150,152,.25)"><span>' + k + '</span><span>' + up(v) + '</span></i>'; }).join('') + '</div>').join('') + '</div></div></div>');
+
+  /* semantic colour */
+  const rows = Object.keys(C.light).map(n => '<tr><td><code>' + n + '</code><br><span class="b-note">' + cc(n) + '</span></td><td>' + sw(C.light[n].value) + '<br><span class="b-note">' + C.light[n].ref.replace(/[{}]/g, '') + '</span></td><td>' + sw(C.dark[n].value) + '<br><span class="b-note">' + C.dark[n].ref.replace(/[{}]/g, '') + '</span></td><td>' + C.light[n].description + '</td></tr>').join('');
+  sec('colour', '<div class="b-sub"><h3>Colour, semantic</h3><p>' + Object.keys(C.light).length + ' roles. The second line under each token name is its suggested Flutter field name.</p><div class="b-panel b-body" style="padding:10px 28px 14px"><table class="b-t tk"><tr><th>Token</th><th>Light</th><th>Dark</th><th>Used for</th></tr>' + rows + '</table></div></div>');
+
+  /* state */
+  sec('state', '<div class="b-sub"><h3>State layers</h3><p>Opacity of the content colour painted over a container to show interaction.</p><div class="b-panel b-body" style="padding:10px 28px 14px"><table class="b-t tk"><tr><th>Token</th><th>Opacity</th></tr>' + Object.keys(T.state).filter(k => k[0] !== '$').map(k => '<tr><td><code>state.' + k + '</code></td><td class="num">' + T.state[k] + '</td></tr>').join('') + '</table></div></div>');
+
+  /* typography */
+  const ty = T.typography, ar = ty.arabic;
+  const tyRows = Object.keys(ty.scale).map(k => { const s = ty.scale[k]; return '<tr><td><code>type.' + k + '</code></td><td class="num">' + s.size + ' / ' + s.lineHeight + '</td><td class="num">' + s.weight + '</td><td class="num">' + s.letterSpacing + ' em</td><td class="num">' + (s.size + ar.sizeDelta) + ' / ' + Math.round(s.lineHeight * ar.lineHeightMultiplier) + '</td><td>' + s.$description + '</td></tr>'; }).join('');
+  sec('type', '<div class="b-sub"><h3>Typography</h3><p>Family <b>' + ty.family.primary + '</b> for all three scripts, weights ' + Object.values(ty.family.weights).join(', ') + '. Arabic runs ' + ar.sizeDelta + ' dp larger with ' + Math.round((ar.lineHeightMultiplier - 1) * 100) + '% more line height, no tracking, no uppercase, no italics. Numerals are Western. Turkish uses locale-aware casing.</p><div class="b-panel b-body" style="padding:10px 28px 14px"><table class="b-t tk"><tr><th>Token</th><th>Size / line (dp)</th><th>Weight</th><th>Tracking</th><th>Arabic size / line</th><th>Used for</th></tr>' + tyRows + '</table></div></div>');
+
+  /* spacing / radius / size */
+  const spK = Object.keys(T.spacing).filter(k => k[0] !== '$');
+  const sz = T.size;
+  sec('shape', '<div class="b-sub"><h3>Spacing, radius and size</h3><div class="b-g3 b-body" style="align-items:start"><div class="b-panel" style="padding:10px 28px 14px"><table class="b-t tk"><tr><th>Spacing</th><th>dp</th></tr>' + spK.map(k => '<tr><td><code>space.' + k + '</code></td><td class="num">' + T.spacing[k] + '</td></tr>').join('') + '</table></div>' +
+    '<div class="b-panel" style="padding:10px 28px 14px"><table class="b-t tk"><tr><th>Radius</th><th>dp</th><th>Used for</th></tr>' + Object.keys(T.radius).filter(k => k[0] !== '$').map(k => '<tr><td><code>radius.' + k + '</code></td><td class="num">' + (k === 'full' ? 'full' : T.radius[k]) + '</td><td>' + T.radius.$use[k] + '</td></tr>').join('') + '</table></div>' +
+    '<div class="b-panel" style="padding:10px 28px 14px"><table class="b-t tk"><tr><th>Size</th><th>dp</th></tr>' + Object.keys(sz).map(k => '<tr><td><code>size.' + k + '</code></td><td class="num">' + (typeof sz[k] === 'object' ? sz[k].w + ' x ' + sz[k].h : sz[k]) + '</td></tr>').join('') + '</table></div></div></div>');
+
+  /* elevation */
+  const shd = a => a.length ? a.map(s => s.x + ' ' + s.y + ' ' + s.blur + ' ' + s.spread + '  ' + s.color).join('<br>') : 'none';
+  sec('elev', '<div class="b-sub"><h3>Elevation</h3><p>Offset x, offset y, blur, spread, colour. Flat by default; shadows only for what floats.</p><div class="b-panel b-body" style="padding:10px 28px 14px"><table class="b-t tk"><tr><th>Token</th><th>Light</th><th>Dark</th><th>Used for</th></tr>' + Object.keys(T.elevation.light).map(k => '<tr><td><code>elevation.' + k + '</code></td><td class="num" style="font-size:12px;line-height:1.5">' + shd(T.elevation.light[k]) + '</td><td class="num" style="font-size:12px;line-height:1.5">' + shd(T.elevation.dark[k]) + '</td><td>' + T.elevation.$use[k] + '</td></tr>').join('') + '</table></div></div>');
+
+  /* motion */
+  const dm = Object.keys(TK.duration).filter(k => k[0] !== '$');
+  const jn = o => JSON.stringify(o).replace(/[{}"]/g, '').replace(/,/g, ', ');
+  sec('motion', '<div class="b-sub"><h3>Motion</h3><p>Durations, curves, timings and distances. The full guideline, with every animation, is on the motion board.</p><div class="b-g2 b-body" style="align-items:start"><div class="b-panel" style="padding:10px 28px 14px"><table class="b-t tk"><tr><th>Duration</th><th>ms</th><th>Used for</th></tr>' + dm.map(k => '<tr><td><code>motion.duration.' + k + '</code></td><td class="num">' + TK.duration[k] + '</td><td>' + TK.duration.$use[k] + '</td></tr>').join('') + '</table></div>' +
+    '<div class="b-panel" style="padding:10px 28px 14px"><table class="b-t tk"><tr><th>Easing</th><th>cubic-bezier</th><th>Used for</th></tr>' + Object.keys(TK.easing).map(k => '<tr><td><code>motion.easing.' + k + '</code></td><td class="num">' + TK.easing[k].curve.join(', ') + '</td><td>' + TK.easing[k].$use + '</td></tr>').join('') + '</table></div></div>' +
+    '<div class="b-g2" style="margin-top:20px;align-items:start"><div class="b-panel" style="padding:10px 28px 14px"><table class="b-t tk"><tr><th>Timing</th><th>Value</th></tr>' + Object.keys(TK.timing).filter(k => k[0] !== '$').map(k => '<tr><td><code>motion.timing.' + k + '</code></td><td class="num">' + TK.timing[k] + '</td></tr>').join('') + '</table></div>' +
+    '<div class="b-panel" style="padding:10px 28px 14px"><table class="b-t tk"><tr><th>Distance</th><th>Value</th></tr>' + Object.keys(TK.distance).filter(k => k[0] !== '$').map(k => '<tr><td><code>motion.distance.' + k + '</code></td><td class="num">' + (typeof TK.distance[k] === 'object' ? jn(TK.distance[k]) : TK.distance[k]) + '</td></tr>').join('') + '</table></div></div>' +
+    '<div class="b-panel b-body" style="margin-top:20px"><b style="font-size:14px">Reduced motion.</b> <span class="lead-n">' + TK.reducedMotion.source + '. ' + TK.reducedMotion.rule + '</span></div></div>');
+
+  const nav = '<nav>' + [['index', 'Overview'], ['brand', 'Brand'], ['motion', 'Motion'], ['tokens', 'Tokens'], ['home', 'Screens']].map(n => '<a href="' + n[0] + '.html"' + (n[0] === 'tokens' ? ' class="on"' : '') + '>' + n[1] + '</a>').join('') + '</nav>';
+  document.getElementById('b').innerHTML = '<header class="b-head"><div class="b-id">' + mark(36) + 'Doxora design tokens</div>' + nav + '</header>' + h +
+    '<p class="b-foot">' + T.meta.name + ', version ' + T.meta.version + ', updated ' + T.meta.updated + '. ' + T.meta.note + '</p>';
+  document.querySelector('.b-sec').style.marginTop = '0';
+  const setH = () => { document.documentElement.dataset.h = document.documentElement.scrollHeight; };
+  setH(); addEventListener('load', setH);
+})();
+</script>
+</body>
+</html>
+

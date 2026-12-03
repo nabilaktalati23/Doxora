@@ -1,0 +1,126 @@
+DOXORA TOKEN VERIFICATION   Doxora design tokens 1.0.0 (approved, approved 2026-12-03)
+
+1. APPROVED DECISIONS
+  PASS  1  D-frame mark has standard, small and micro optical sizes, four brackets each
+  PASS  1  logo geometry is defined once (no second copy in scripts or boards)
+  PASS  2  Petrol #0E6B73 is the primary brand colour   [#0E6B73]
+  PASS  3  Amber #F7BD2F is the accent, in both themes
+  PASS  3  amber is used only by accent.marker and the scanner frame (never a status colour)   [accent.marker, accent.markerInk, scanner.frame]
+  PASS  4  Warning #B54A00 is its own semantic colour   [#B54A00]
+  PASS  4  warning, success, error and amber are at least 15 degrees apart in hue   [warning/marker 18 deg, warning/error 21 deg]
+  PASS  5  Information is identical to Petrol (solid, on-solid, container, on-container, both themes)
+  PASS  6  Readex Pro for all three scripts
+  PASS  6  font licence verified (OFL 1.1) and local bundling is required, no runtime download
+  PASS  7  duration scale is 0 / 120 / 200 / 280 / 400 / 520 ms
+  PASS  7  only the lock curve overshoots, by 5% or less   [lock peak 1.030]
+  PASS  7  signature sequence hold is 700 ms and the whole flight ends by 2 s   [flight ends at 1580 ms]
+  PASS  8  wordmark is "Doxora", not localised, left to right
+  PASS  8  no Arabic (or other localised) brand name anywhere in the sources
+  PASS  8  every active lockup SVG spells the name "Doxora"   [doxora-lockup-horizontal-dark.svg, doxora-lockup-horizontal-light.svg, doxora-lockup-stacked.svg]
+  PASS     no extra accent hue: primitives are exactly green, marker, neutral, night, orange, petrol, red   [green,marker,neutral,night,orange,petrol,red]
+
+2. GENERATED FILES MATCH THE SOURCE
+  PASS  tokens.js colours equal the source, light and dark
+  PASS  tokens.css carries every colour token in both themes
+  PASS  tokens.js brand section equals the source (logo, wordmark, Android icon)
+  PASS  motion, radius and spacing tokens match
+
+3. CONTRAST, LIGHT AND DARK   (text and container pairs need 4.5:1; controls, outlines and icons need 3:1)
+
+  LIGHT
+  PASS  text.primary on bg.canvas  15.88:1  (needs 4.5)
+  PASS  text.secondary on bg.canvas  6.25:1  (needs 4.5)
+  PASS  text.primary on bg.surface  17.43:1  (needs 4.5)
+  PASS  text.secondary on bg.surface  6.86:1  (needs 4.5)
+  PASS  text.primary on bg.surfaceAlt  14.84:1  (needs 4.5)
+  PASS  text.secondary on bg.surfaceAlt  5.84:1  (needs 4.5)
+  PASS  text.tertiary on bg.canvas  4.62:1  (needs 4.5)
+  PASS  text.tertiary on bg.surface  5.07:1  (needs 4.5)
+  PASS  brand.primary on bg.canvas  5.68:1  (needs 4.5)
+  PASS  brand.primary on bg.surface  6.23:1  (needs 4.5)
+  PASS  brand.onPrimary on brand.primary  6.23:1  (needs 4.5)
+  PASS  brand.onPrimaryContainer on brand.primaryContainer  7.76:1  (needs 4.5)
+  PASS  brand.onHero on brand.hero  6.23:1  (needs 4.5)
+  PASS  accent.onMarker on accent.marker  9.63:1  (needs 4.5)
+  PASS  accent.onMarkerContainer on accent.markerContainer  9.97:1  (needs 4.5)
+  PASS  scanner.onChrome on scanner.chrome  16.32:1  (needs 4.5)
+  PASS  success.onSolid on success.solid  5.32:1  (needs 4.5)
+  PASS  success.onContainer on success.container  8.70:1  (needs 4.5)
+  PASS  success.solid on bg.canvas  4.85:1  (needs 4.5)
+  PASS  success.solid on bg.surface  5.32:1  (needs 4.5)
+  PASS  warning.onSolid on warning.solid  5.32:1  (needs 4.5)
+  PASS  warning.onContainer on warning.container  10.04:1  (needs 4.5)
+  PASS  warning.solid on bg.canvas  4.85:1  (needs 4.5)
+  PASS  warning.solid on bg.surface  5.32:1  (needs 4.5)
+  PASS  error.onSolid on error.solid  5.43:1  (needs 4.5)
+  PASS  error.onContainer on error.container  10.41:1  (needs 4.5)
+  PASS  error.solid on bg.canvas  4.95:1  (needs 4.5)
+  PASS  error.solid on bg.surface  5.43:1  (needs 4.5)
+  PASS  info.onSolid on info.solid  6.23:1  (needs 4.5)
+  PASS  info.onContainer on info.container  7.76:1  (needs 4.5)
+  PASS  info.solid on bg.canvas  5.68:1  (needs 4.5)
+  PASS  info.solid on bg.surface  6.23:1  (needs 4.5)
+  PASS  border.strong on bg.canvas  3.45:1  (needs 3)
+  PASS  border.strong on bg.surface  3.78:1  (needs 3)
+  PASS  border.strong on bg.surfaceAlt  3.22:1  (needs 3)
+  PASS  brand.primary on bg.canvas  5.68:1  (needs 3)
+  PASS  accent.markerInk on bg.canvas  3.88:1  (needs 3)
+  PASS  accent.markerInk on bg.surface  4.25:1  (needs 3)
+  PASS  text.tertiary on bg.surfaceStrong  3.84:1  (needs 3)
+  PASS  scanner.frame on scanner.chrome  11.06:1  (needs 3)
+
+  DARK
+  PASS  text.primary on bg.canvas  16.32:1  (needs 4.5)
+  PASS  text.secondary on bg.canvas  9.03:1  (needs 4.5)
+  PASS  text.primary on bg.surface  14.97:1  (needs 4.5)
+  PASS  text.secondary on bg.surface  8.29:1  (needs 4.5)
+  PASS  text.primary on bg.surfaceAlt  13.60:1  (needs 4.5)
+  PASS  text.secondary on bg.surfaceAlt  7.53:1  (needs 4.5)
+  PASS  text.tertiary on bg.canvas  6.88:1  (needs 4.5)
+  PASS  text.tertiary on bg.surface  6.31:1  (needs 4.5)
+  PASS  brand.primary on bg.canvas  9.20:1  (needs 4.5)
+  PASS  brand.primary on bg.surface  8.44:1  (needs 4.5)
+  PASS  brand.onPrimary on brand.primary  7.62:1  (needs 4.5)
+  PASS  brand.onPrimaryContainer on brand.primaryContainer  9.82:1  (needs 4.5)
+  PASS  brand.onHero on brand.hero  6.23:1  (needs 4.5)
+  PASS  accent.onMarker on accent.marker  9.63:1  (needs 4.5)
+  PASS  accent.onMarkerContainer on accent.markerContainer  9.24:1  (needs 4.5)
+  PASS  scanner.onChrome on scanner.chrome  16.32:1  (needs 4.5)
+  PASS  success.onSolid on success.solid  8.48:1  (needs 4.5)
+  PASS  success.onContainer on success.container  9.93:1  (needs 4.5)
+  PASS  success.solid on bg.canvas  9.77:1  (needs 4.5)
+  PASS  success.solid on bg.surface  8.96:1  (needs 4.5)
+  PASS  warning.onSolid on warning.solid  7.85:1  (needs 4.5)
+  PASS  warning.onContainer on warning.container  10.27:1  (needs 4.5)
+  PASS  warning.solid on bg.canvas  9.10:1  (needs 4.5)
+  PASS  warning.solid on bg.surface  8.35:1  (needs 4.5)
+  PASS  error.onSolid on error.solid  7.46:1  (needs 4.5)
+  PASS  error.onContainer on error.container  10.51:1  (needs 4.5)
+  PASS  error.solid on bg.canvas  8.29:1  (needs 4.5)
+  PASS  error.solid on bg.surface  7.60:1  (needs 4.5)
+  PASS  info.onSolid on info.solid  7.62:1  (needs 4.5)
+  PASS  info.onContainer on info.container  9.82:1  (needs 4.5)
+  PASS  info.solid on bg.canvas  9.20:1  (needs 4.5)
+  PASS  info.solid on bg.surface  8.44:1  (needs 4.5)
+  PASS  border.strong on bg.canvas  4.07:1  (needs 3)
+  PASS  border.strong on bg.surface  3.73:1  (needs 3)
+  PASS  border.strong on bg.surfaceAlt  3.39:1  (needs 3)
+  PASS  brand.primary on bg.canvas  9.20:1  (needs 3)
+  PASS  accent.markerInk on bg.canvas  11.06:1  (needs 3)
+  PASS  accent.markerInk on bg.surface  10.15:1  (needs 3)
+  PASS  text.tertiary on bg.surfaceStrong  4.87:1  (needs 3)
+  PASS  scanner.frame on scanner.chrome  11.06:1  (needs 3)
+
+  Decorative lines are intentionally below 3:1 and must not identify a control: border.default 1.29:1 light, 1.57:1 dark; border.subtle is a divider only.
+  PASS  camera hint pill: white text over the scrim on a pure white page, worst case  9.60:1   [blended background #404648]
+
+  Tightest pair: light text.tertiary on bg.canvas at 4.62:1 (needs 4.5)
+
+4. REDUCED MOTION
+  PASS  tokens define the reduced-motion rule and its Android source
+  PASS  engine honours prefers-reduced-motion and jumps demos to their end state
+  PASS  motion board has the reduced-motion control and a per-animation reduced behaviour table
+
+RESULT: ALL CHECKS PASSED
+
+Generated 2026-12-03 by tokens/verify-tokens.js

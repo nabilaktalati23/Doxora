@@ -1,0 +1,338 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doxora brand identity</title>
+<link rel="stylesheet" href="assets/doxora.css">
+<link rel="stylesheet" href="assets/board.css">
+<style>
+  .cv { position: relative; height: 560px; border-radius: 40px; background: #0E6B73; color: #fff; overflow: hidden; padding: 84px 120px; display: flex; flex-direction: column; justify-content: space-between; }
+  .cv > i { position: absolute; width: 64px; height: 64px; border: 0 solid rgba(255,255,255,.24); }
+  .cv .a { top: 30px; left: 30px; border-top-width: 7px; border-left-width: 7px; border-top-left-radius: 26px; }
+  .cv .b { top: 30px; right: 30px; border-top-width: 7px; border-right-width: 7px; border-top-right-radius: 26px; }
+  .cv .c { bottom: 30px; right: 30px; border-bottom-width: 7px; border-right-width: 7px; border-bottom-right-radius: 26px; }
+  .cv .d { bottom: 30px; left: 30px; border-bottom-width: 7px; border-left-width: 7px; border-bottom-left-radius: 26px; }
+  .cv-main { display: flex; align-items: center; gap: 36px; }
+  .cv-wm { font-size: 124px; font-weight: 600; letter-spacing: -.045em; line-height: 1; }
+  .cv-sub { font-size: 22px; opacity: .85; margin-top: 8px; letter-spacing: -.005em; }
+  .cv-foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; }
+  .cv-foot p { font-size: 44px; font-weight: 500; letter-spacing: -.03em; line-height: 1.12; max-width: 640px; }
+  .cv-foot small { font-size: 13.5px; opacity: .8; line-height: 1.6; text-align: end; }
+
+  .statement { font-size: 30px; font-weight: 500; letter-spacing: -.025em; line-height: 1.3; max-width: 960px; margin-top: 18px; }
+  .trait { padding-top: 18px; border-top: 3px solid #0E6B73; }
+  .trait b { display: block; font-size: 24px; font-weight: 600; letter-spacing: -.02em; }
+  .trait p { font-size: 13.5px; line-height: 1.6; color: #374C4E; margin-top: 8px; }
+  .trait p + p { color: #5F7274; margin-top: 6px; }
+  .voice td { vertical-align: top; }
+  .voice .ar { direction: rtl; text-align: right; font-size: 15px; line-height: 1.7; }
+  .verdict td:first-child { width: 230px; }
+  .vsw { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+  .vsw i { width: 34px; height: 34px; border-radius: 10px; flex: none; box-shadow: inset 0 0 0 1px rgba(15,28,30,.14); }
+  .vsw small { display: block; font-weight: 400; font-size: 12px; color: #4A5E60; }
+  .wheel { position: relative; width: 340px; height: 340px; margin: 26px auto 46px; }
+  .wheel .ring { position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(hsl(0 62% 52%), hsl(45 70% 52%), hsl(90 50% 46%), hsl(135 50% 40%), hsl(180 55% 40%), hsl(225 55% 52%), hsl(270 50% 52%), hsl(315 55% 52%), hsl(360 62% 52%)); -webkit-mask: radial-gradient(circle, transparent 98px, #000 99px); mask: radial-gradient(circle, transparent 98px, #000 99px); opacity: .28; }
+  .wheel .dot { position: absolute; width: 22px; height: 22px; margin: -11px 0 0 -11px; border-radius: 50%; box-shadow: 0 0 0 3px #fff, 0 2px 8px rgba(15,28,30,.3); }
+  .wheel .lbl { position: absolute; font-size: 12px; font-weight: 600; white-space: nowrap; transform: translate(-50%, -50%); color: #0F1C1E; }
+  .wheel .mid { position: absolute; inset: 112px; display: grid; place-items: center; text-align: center; font-size: 12px; line-height: 1.5; color: #4A5E60; }
+
+  .lk { display: flex; align-items: center; }
+  .lk .w { font-weight: 600; letter-spacing: -.03em; line-height: 1; }
+  .logo-bg { border-radius: 24px; display: grid; place-items: center; min-height: 190px; padding: 24px; }
+  .chk { background-color: #EEF2F2; background-image: linear-gradient(45deg, #DCE4E4 25%, transparent 25%, transparent 75%, #DCE4E4 75%), linear-gradient(45deg, #DCE4E4 25%, transparent 25%, transparent 75%, #DCE4E4 75%); background-size: 16px 16px; background-position: 0 0, 8px 8px; }
+  .opt { display: flex; flex-direction: column; align-items: center; gap: 12px; font-size: 12px; color: #4A5E60; }
+  .opt .ex { height: 100px; display: flex; align-items: flex-end; justify-content: center; }
+  .opt b { color: #0F1C1E; font-size: 13px; }
+  .dont { position: relative; display: flex; flex-direction: column; align-items: center; gap: 12px; font-size: 12.5px; color: #374C4E; text-align: center; line-height: 1.45; }
+  .dont .stage { position: relative; width: 100%; height: 150px; border-radius: 20px; background: #fff; box-shadow: inset 0 0 0 1px #D0DBD9; display: grid; place-items: center; overflow: hidden; }
+  .dont .x { position: absolute; top: 10px; inset-inline-end: 10px; width: 24px; height: 24px; border-radius: 50%; background: #C0392F; color: #fff; display: grid; place-items: center; }
+  .chk-d { background-color: #2B3C3F; background-image: linear-gradient(45deg, #364A4D 25%, transparent 25%, transparent 75%, #364A4D 75%), linear-gradient(45deg, #364A4D 25%, transparent 25%, transparent 75%, #364A4D 75%); background-size: 16px 16px; background-position: 0 0, 8px 8px; }
+  .mask { overflow: hidden; background: #0E6B73; display: block; }
+  .mask svg { display: block; }
+  .home-mock { position: relative; border-radius: 28px; padding: 30px 26px 24px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px 6px; }
+  .app { display: flex; flex-direction: column; align-items: center; gap: 7px; font-size: 11.5px; }
+  .app i { width: 56px; height: 56px; border-radius: 18px; display: grid; place-items: center; color: #fff; }
+  .app i.me { background: none; border-radius: 0; }
+
+  .sg { display: grid; grid-template-columns: 32px 32px 1.15fr 2fr; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #E1E8E7; font-size: 13px; }
+  .sg:last-child { border-bottom: 0; }
+  .sg .s { width: 32px; height: 32px; border-radius: 10px; box-shadow: inset 0 0 0 1px rgba(127,150,152,.45); }
+  .sg code { font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; font-weight: 600; }
+  .sg small { display: block; font-size: 11.5px; color: #4A5E60; font-family: var(--font); font-weight: 400; margin-top: 1px; }
+  .sg .d { color: #374C4E; line-height: 1.45; }
+  .sg-h { display: grid; grid-template-columns: 32px 32px 1.15fr 2fr; gap: 12px; font-size: 11.5px; font-weight: 600; color: #4A5E60; padding-bottom: 8px; border-bottom: 1px solid #D0DBD9; }
+  .ban { display: flex; align-items: flex-start; gap: 12px; padding: 14px 16px; border-radius: 16px; font-size: 13.5px; line-height: 1.5; }
+  .ban b { display: block; font-weight: 600; }
+  .prop { display: flex; height: 54px; border-radius: 16px; overflow: hidden; box-shadow: inset 0 0 0 1px #D0DBD9; }
+  .prop div { display: flex; align-items: flex-end; padding: 8px 10px; font-size: 11.5px; font-weight: 600; }
+  .cmp td .ok { color: #1E7B3A; font-weight: 600; }
+
+  .spec td { font-size: 14px; }
+  .scale-row { display: grid; grid-template-columns: 128px 1fr 1fr 1fr; gap: 18px; align-items: baseline; padding: 15px 0; border-bottom: 1px solid #E1E8E7; }
+  .scale-row:last-child { border-bottom: 0; }
+  .scale-row small { font-size: 11.5px; color: #4A5E60; line-height: 1.45; }
+  .scale-row .ar { direction: rtl; text-align: right; }
+  .keyline { position: relative; }
+  .ig { display: grid; grid-template-columns: repeat(12, 1fr); }
+  .ic-c { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 0 10px; }
+  .ic-c span { font-size: 10.5px; color: #4A5E60; }
+  .rad { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+  .rad i { display: block; background: #D6EAEB; box-shadow: inset 0 0 0 2px #0E6B73; }
+  .elv { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+  .elv i { display: block; width: 100%; height: 64px; border-radius: 20px; }
+</style>
+</head>
+<body>
+<main class="b-wrap" id="b"></main>
+<script src="tokens/tokens.js"></script>
+<script src="assets/icons.js"></script>
+<script src="assets/docart.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/screens.js"></script>
+<script>
+(function () {
+  const T = DOXORA_TOKENS, C = T.color, P = T.primitive;
+  const hx = (mode, n) => C[mode][n].value;
+  const lum = h => { const c = [1, 3, 5].map(i => parseInt(h.substr(i, 2), 16) / 255).map(v => v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4)); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
+  const cr = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+  const hue = h => { const [r, g, b] = [1, 3, 5].map(i => parseInt(h.substr(i, 2), 16) / 255); const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn; if (!d) return 0; let H = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; H *= 60; return Math.round(H < 0 ? H + 360 : H); };
+  const grade = (r, need) => r >= 7 ? 'AAA' : r >= need ? (need === 3 ? 'UI 3:1' : 'AA') : 'fail';
+  const hexU = h => h.toUpperCase();
+  const PET = P.petrol['700'], MRK = P.marker['500'];
+
+  /* glyph geometry comes from icons.js, the single definition */
+  const glyph = (spec, fg, bar) => '<g fill="none" stroke="' + fg + '" stroke-width="' + spec.stroke + '" stroke-linecap="round" stroke-linejoin="round">' + spec.paths.map(p => '<path d="' + p + '"/>').join('') + '</g><rect x="' + spec.bar[0] + '" y="' + spec.bar[1] + '" width="' + spec.bar[2] + '" height="' + spec.bar[3] + '" rx="' + spec.bar[3] / 2 + '" fill="' + bar + '"/>';
+  const place = (spec, fg, bar) => '<g transform="translate(54 54) scale(1.58) translate(-24 -24)">' + glyph(spec, fg, bar) + '</g>';
+  const lockup = (h, fg, o) => { o = o || {}; return '<div class="lk" style="gap:' + h * .3 + 'px">' + mark(h, o.mark) + '<span class="w" style="font-size:' + h * .86 + 'px;color:' + fg + '">Doxora</span></div>'; };
+  const rtlBar = () => '<div dir="rtl" lang="ar" style="width:100%"><div style="display:flex;align-items:center;gap:10px;height:52px"><span style="display:flex;align-items:center;gap:10px">' + mark(34) + '<span dir="ltr" style="font-size:22px;font-weight:600;letter-spacing:-.03em;color:#0F1C1E">Doxora</span></span><i style="flex:1"></i><span style="color:#0F1C1E;display:flex">' + I('gear', { size: 24 }) + '</span></div><div style="font-size:26px;font-weight:600;margin-top:8px">مساء الخير</div><div style="font-size:13.5px;color:#4A5E60;margin-top:2px;line-height:1.6">مستنداتك تبقى على هذا الهاتف</div></div>';
+  const stacked = (h, fg) => '<div style="display:flex;flex-direction:column;align-items:center;gap:' + h * .22 + 'px">' + mark(h) + '<span class="lk"><span class="w" style="font-size:' + h * .5 + 'px;color:' + fg + '">Doxora</span></span></div>';
+
+  let html = '';
+  const sec = (part, id, inner) => { html += '<section class="b-sec" data-part="' + part + '" id="' + id + '">' + inner + '</section>'; };
+
+  /* ===================== PART 1: cover, concept, palette verdict ===================== */
+  sec(1, 'cover',
+    '<div class="cv"><i class="a"></i><i class="b"></i><i class="c"></i><i class="d"></i>' +
+    '<div class="cv-main">' + mark(176, { bg: 'none' }) + '<div><div class="cv-wm">Doxora</div><div class="cv-sub">Brand identity guidelines</div></div></div>' +
+    '<div class="cv-foot"><p>The frame that finds your document.</p><small>Version 1.0, approved<br>3 December 2026<br>Android first. English, Türkçe, العربية</small></div></div>');
+
+  const trait = (w, a, b) => '<div class="trait"><b>' + w + '</b><p>' + a + '</p><p>' + b + '</p></div>';
+  sec(1, 'concept',
+    '<h2>Brand concept</h2><p class="statement">Doxora finds the edges of a page, holds the frame still, and keeps what is inside.</p>' +
+    '<p class="b-lead">That single gesture, framing, is the whole product: scan, crop, recognise, file. The identity is built from it. A scan frame with a D-shaped back is the mark. One highlighter bar means "found", and it is the only accent in the system.</p>' +
+    '<div class="b-g4 b-body" style="margin-top:36px">' +
+    trait('Precise', 'Edges are exact and so is the copy. Every number on screen is real.', 'Not clinical, and not cold.') +
+    trait('Calm', 'Quiet screens, one clear action, no decoration that does no work.', 'Not empty, and not boring.') +
+    trait('Private', 'Everything happens on the phone. Anything that leaves it needs a clear yes.', 'Not secretive, and not alarming.') +
+    trait('At home in three scripts', 'Arabic, Turkish and English are designed together from the first pixel.', 'Not English with translations.') + '</div>' +
+    '<div class="b-sub"><h3>How Doxora speaks</h3><p>Sentence case, plain verbs, no exclamation marks. A message says what happened and what to do next. The same sentence is written for each language, not translated word for word.</p>' +
+    '<div class="b-panel b-body" style="padding:8px 28px 14px"><table class="b-t voice"><tr><th style="width:130px"></th><th>English</th><th>Türkçe</th><th style="text-align:right">العربية</th></tr>' +
+    '<tr><td><b>Success</b></td><td>Saved to Files</td><td>Dosyalara kaydedildi</td><td class="ar">حُفظ في الملفات</td></tr>' +
+    '<tr><td><b>Error</b></td><td>Can\'t open this PDF. It is protected with a password.</td><td>Bu PDF açılamıyor. Parola korumalı.</td><td class="ar">تعذّر فتح ملف PDF. إنه محمي بكلمة مرور.</td></tr>' +
+    '<tr><td><b>Empty</b></td><td>No documents yet. Scan a page or import a PDF.</td><td>Henüz belge yok. Bir sayfa tarayın veya PDF aktarın.</td><td class="ar">لا توجد مستندات بعد. امسح صفحة أو استورد ملف PDF.</td></tr>' +
+    '<tr><td><b>Action</b></td><td>Scan document</td><td>Belge tara</td><td class="ar">مسح مستند</td></tr></table></div></div>');
+
+  /* hue wheel: separation proof */
+  const hues = [['Petrol', hx('light', 'brand.primary')], ['Success', hx('light', 'success.solid')], ['Marker', MRK], ['Warning', hx('light', 'warning.solid')], ['Error', hx('light', 'error.solid')]];
+  const wheel = '<div class="wheel"><div class="ring"></div>' + hues.map(h => {
+    const a = hue(h[1]) * Math.PI / 180, R = 148, x = 170 + R * Math.sin(a), y = 170 - R * Math.cos(a), Lr = R + 34, lx = 170 + Lr * Math.sin(a), ly = 170 - Lr * Math.cos(a);
+    return '<i class="dot" style="left:' + x + 'px;top:' + y + 'px;background:' + h[1] + '"></i><span class="lbl" style="left:' + lx + 'px;top:' + ly + 'px">' + h[0] + ' ' + hue(h[1]) + '°</span>';
+  }).join('') + '<div class="mid">Hue angles of the<br>five brand and<br>status colours</div></div>';
+  const oldGreen = '#1B7F54';
+  const verdictRow = (sw, name, tag, tagCls, why) => '<tr><td><div class="vsw"><i style="background:' + sw + '"></i><span>' + name + '</span></div></td><td><span class="b-tag ' + tagCls + '">' + tag + '</span></td><td>' + why + '</td></tr>';
+  sec(1, 'verdict',
+    '<h2>Petrol Teal and Marker: keep both, refine the system around them</h2><p style="margin-top:10px"><span class="b-tag keep">Approved 3 December 2026</span></p>' +
+    '<p class="b-lead">The two core colours work. What did not hold up under measurement was everything around them: the success green sat too close to petrol, and amber could not be both the brand accent and a warning. The fixes add one status colour and no new accent.</p>' +
+    '<div class="b-g2 b-body" style="grid-template-columns:1.55fr 1fr;align-items:start"><div class="b-panel" style="padding:10px 28px 16px"><table class="b-t verdict"><tr><th>Colour</th><th>Verdict</th><th>Why</th></tr>' +
+    verdictRow(PET, 'Petrol <small class="b-hex" style="display:block;font-weight:400;font-size:12px;color:#4A5E60">' + hexU(PET) + '</small>', 'Keep', 'keep', '6.2:1 with white, so it carries text and fills without darkening. Red is the colour people already associate with PDF; a deep blue-green keeps Doxora clearly apart.') +
+    verdictRow(MRK, 'Marker <small class="b-hex" style="display:block;font-weight:400;font-size:12px;color:#4A5E60">' + hexU(MRK) + '</small>', 'Keep, restrict', 'keep', 'One meaning only: <b>found</b>. Page edges, search matches, the scan trigger. 9.6:1 with its dark ink text. As text on light it is only 3.9:1, so it is never used that way.') +
+    verdictRow(P.neutral['50'], 'Neutrals <small class="b-hex" style="display:block;font-weight:400;font-size:12px;color:#4A5E60">' + hexU(P.neutral['50']) + ' to ' + hexU(P.night['950']) + '</small>', 'Keep', 'keep', 'Cool greys tinted toward petrol, never cream. Tertiary text sits at 4.6:1, so even the quietest text passes AA.') +
+    verdictRow(hx('light', 'success.solid'), 'Success <small class="b-hex" style="display:block;font-weight:400;font-size:12px;color:#4A5E60">' + hexU(hx('light', 'success.solid')) + '</small>', 'Refine', 'refine', 'Was ' + oldGreen + ', hue 154°, only 31° from petrol: a teal and a green that read alike. Now hue ' + hue(hx('light', 'success.solid')) + '°, ' + (185 - hue(hx('light', 'success.solid'))) + '° away.') +
+    verdictRow(hx('light', 'warning.solid'), 'Warning <small class="b-hex" style="display:block;font-weight:400;font-size:12px;color:#4A5E60">' + hexU(hx('light', 'warning.solid')) + '</small>', 'Add', 'refine', 'Amber cannot be both brand accent and warning: a "blurry page" notice would look like the scan frame. Burnt orange keeps them apart, and always comes with the triangle icon.') +
+    verdictRow(hx('light', 'error.solid'), 'Error <small class="b-hex" style="display:block;font-weight:400;font-size:12px;color:#4A5E60">' + hexU(hx('light', 'error.solid')) + '</small>', 'Keep', 'keep', '5.4:1 with white. Reserved for errors and destructive actions.') +
+    verdictRow(PET, 'Information', 'Reuse petrol', 'keep', 'No new hue. Information is told apart by its icon and wording, which is how people read it anyway.') +
+    verdictRow('#E6ECEC', 'Not adopted', 'Rejected', 'reject', 'A second accent colour, gradient fills, a separate blue for information, and amber for warnings.') +
+    '</table></div><div class="b-panel"><h3 style="font-size:15px">Why the hues matter</h3>' + wheel +
+    '<p class="b-note" style="margin-top:16px">Petrol and success are now 47° apart. Marker and warning are the closest pair at ' + (hue(hx('light', 'warning.solid')) ? Math.abs(hue(MRK) - hue(hx('light', 'warning.solid'))) : 0) + '°, so they differ in lightness as well, and the rule is firm: marker is never a status colour.</p></div></div>');
+
+  /* ===================== PART 2: logo system ===================== */
+  sec(2, 'logo',
+    '<h2>Logo system</h2><p class="b-lead">The scan frame, refined into one mark. It keeps the four corner brackets and the highlighter bar. The change is the back of the frame: left corners stay tight, right corners become generous arcs, so the frame quietly reads as a D. A plain scan frame is a generic icon; this one belongs to Doxora.</p>' +
+    '<div class="b-sub" style="margin-top:36px"><h3>Primary logo</h3><p>The horizontal lockup is the default. Use the stacked lockup where width is tight, and the mark alone for icons and avatars. The name is always written Doxora.</p>' +
+    '<div class="b-g2 b-body"><div class="b-panel logo-bg" style="background:#fff">' + lockup(84, '#0F1C1E') + '</div><div class="b-panel b-dark logo-bg">' + lockup(84, '#E7F0EF', { mark: { bg: '#111C1F', fg: '#5BC4CC' } }) + '</div></div>' +
+    '<div class="b-g3" style="margin-top:20px"><div class="b-panel logo-bg" style="background:#fff">' + stacked(88, '#0F1C1E') + '</div><div class="b-panel logo-bg" style="background:#F2F5F4;box-shadow:inset 0 0 0 1px #D0DBD9;padding:22px 26px">' + rtlBar() + '</div><div class="b-panel logo-bg" style="background:#F2F5F4;box-shadow:none">' + mark(120) + '</div></div>' +
+    '<p class="b-cap">The mark never mirrors in right-to-left layouts. The name stays Doxora in every interface language: never translated, never transliterated, and isolated as a left-to-right run inside Arabic text. Only the position of the lockup follows reading direction, as in the middle panel.</p></div>' +
+
+    '<div class="b-sub"><h3>Construction</h3><p>Everything sits on a 48-unit grid. The frame is 24 by 24. Left corners have a 2-unit radius, right corners 8. The stroke is 3.8 and the bar is 14 by 4, centred.</p>' +
+    '<div class="b-g2 b-body" style="grid-template-columns:560px 1fr;align-items:center"><div class="b-panel" style="padding:20px"><svg width="520" height="520" viewBox="0 0 48 48" style="font-family:var(--font)">' +
+    Array.from({ length: 13 }, (_, i) => '<path d="M' + i * 4 + ' 0V48M0 ' + i * 4 + 'H48" stroke="#D0DBD9" stroke-width=".12"/>').join('') +
+    '<rect width="48" height="48" rx="14" fill="' + PET + '" opacity=".06"/><rect x="12" y="12" width="24" height="24" fill="none" stroke="#0E6B73" stroke-width=".18" stroke-dasharray=".8 .6"/>' +
+    '<circle cx="28" cy="20" r="8" fill="none" stroke="#C0392F" stroke-width=".18" stroke-dasharray=".6 .5"/><circle cx="28" cy="28" r="8" fill="none" stroke="#C0392F" stroke-width=".18" stroke-dasharray=".6 .5"/>' +
+    '<circle cx="14" cy="14" r="2" fill="none" stroke="#C0392F" stroke-width=".18"/><circle cx="14" cy="34" r="2" fill="none" stroke="#C0392F" stroke-width=".18"/>' +
+    glyph(LOGO.std, PET, MRK).replace(/stroke="#0E6B73"/, 'stroke="#0E6B73" opacity=".9"') +
+    '<text x="37.6" y="11.1" font-size="1.7" fill="#C0392F" font-weight="600">R 8</text><text x="7" y="11.1" font-size="1.7" fill="#C0392F" font-weight="600">R 2</text>' +
+    '<text x="12" y="9.6" font-size="1.7" fill="#0E6B73" font-weight="600">24 x 24</text><text x="17.6" y="30.2" font-size="1.7" fill="#A86F00" font-weight="600">14 x 4</text>' +
+    '<text x="1.2" y="46.6" font-size="1.6" fill="#4A5E60">48 unit grid, stroke 3.8, round caps and joins</text></svg></div>' +
+    '<div><table class="b-t spec"><tr><th>Element</th><th>Value</th><th>Reason</th></tr>' +
+    '<tr><td>Frame</td><td class="num">24 x 24 in 48</td><td>Leaves room for the adaptive-icon safe zone.</td></tr>' +
+    '<tr><td>Left corners</td><td class="num">R 2</td><td>The straight spine of the D, like a page corner.</td></tr>' +
+    '<tr><td>Right corners</td><td class="num">R 8</td><td>The bowl of the D. The only thing that makes the frame ownable.</td></tr>' +
+    '<tr><td>Stroke</td><td class="num">3.8, round</td><td>Survives down to launcher size.</td></tr>' +
+    '<tr><td>Bar</td><td class="num">14 x 4, ' + hexU(MRK) + '</td><td>The line of text that was found. Always marker, or the one mono colour.</td></tr>' +
+    '<tr><td>Container</td><td class="num">R 14 of 48</td><td>A soft square. Android applies its own mask on top.</td></tr></table>' +
+    '<p class="b-note" style="margin-top:16px">Inside the app, the plain four-corner frame (all corners tight) is the UI language: the detection overlay, the Home scan card, empty states. The D-back belongs to the logo alone.</p></div></div></div>' +
+
+    '<div class="b-sub"><h3>Clear space and minimum size</h3><p>Keep clear space equal to the width of one bracket arm, a quarter of the mark, on every side. Below 24 dp the mark changes to its small-size form.</p>' +
+    '<div class="b-g3 b-body"><div class="b-panel" style="display:grid;place-items:center;min-height:250px"><div style="position:relative;padding:36px;outline:1.5px dashed #0E6B73;outline-offset:0;border-radius:6px">' + mark(144) + '<span style="position:absolute;top:6px;left:50%;transform:translateX(-50%);font-size:11.5px;font-weight:600;color:#0E6B73">1/4</span><span style="position:absolute;left:5px;top:50%;font-size:11.5px;font-weight:600;color:#0E6B73;transform:translateY(-50%)">1/4</span></div></div>' +
+    '<div class="b-panel" style="display:grid;place-items:center;min-height:250px"><div style="position:relative;padding:28px 36px;outline:1.5px dashed #0E6B73;border-radius:6px">' + lockup(52, '#0F1C1E') + '</div></div>' +
+    '<div class="b-panel"><table class="b-t spec"><tr><th>Use</th><th>Minimum</th></tr><tr><td>Mark, digital</td><td class="num">' + T.brand.logo.minSize.markDp + ' dp</td></tr><tr><td>Horizontal lockup</td><td class="num">' + T.brand.logo.minSize.horizontalLockupDp + ' dp wide</td></tr><tr><td>Notification icon</td><td class="num">' + T.brand.logo.minSize.notificationDp + ' dp, one colour</td></tr><tr><td>Print, mark</td><td class="num">' + T.brand.logo.minSize.printMarkMm + ' mm</td></tr></table></div></div></div>' +
+
+    '<div class="b-sub"><h3>Optical sizes</h3><p>Like type, the mark is redrawn for size. Below 41 px the strokes thicken and the brackets shorten so the gaps stay open. Below 25 px the one-colour form is used.</p>' +
+    '<div class="b-panel b-body"><div class="b-row" style="justify-content:space-between;align-items:flex-end">' +
+    [[96, 'Standard'], [64, 'Standard'], [48, 'Standard'], [40, 'Small'], [32, 'Small'], [24, 'Micro'], [16, 'Micro']].map(s => '<div class="opt"><div class="ex">' + mark(s[0]) + '</div><b>' + s[0] + ' px</b>' + s[1] + '</div>').join('') +
+    '<div class="opt"><div class="ex" style="gap:14px">' + mark(48, { optical: 96 }) + mark(48, { optical: 32 }) + '</div><b>Same 48 px</b>Standard, then small</div></div></div></div>' +
+
+    '<div class="b-sub"><h3>Light, dark and one-colour versions</h3><p>Pick the version that gives the highest contrast. On petrol the frame is white. On dark surfaces the frame takes the light petrol. In one colour the bar and the frame share it.</p>' +
+    '<div class="b-g6 b-body">' +
+    [['#FFFFFF', mark(84), 'On white'], ['#F2F5F4', mark(84, { bg: 'none', fg: PET }), 'On paper, glyph only'], [PET, mark(84, { bg: 'none' }), 'On petrol'], ['#0A1214', mark(84, { bg: '#111C1F', fg: '#5BC4CC' }), 'On dark'], ['#FFFFFF', mark(84, { bg: 'none', fg: '#0F1C1E', mono: true }), 'One colour, black'], ['#0A1214', mark(84, { bg: 'none', fg: '#FFFFFF', mono: true }), 'One colour, white']].map(b => '<div><div class="logo-bg" style="background:' + b[0] + ';min-height:150px;padding:14px;box-shadow:inset 0 0 0 1px #D0DBD9">' + b[1] + '</div><p class="b-cap">' + b[2] + '</p></div>').join('') + '</div></div>' +
+
+    '<div class="b-sub"><h3>Misuse</h3><p>Do not alter the mark. The few cases that come up most often:</p><div class="b-g6 b-body">' +
+    [['transform:scaleX(1.5)', 'Stretch or squash'], ['transform:rotate(14deg)', 'Rotate or tilt'], ['filter:drop-shadow(0 8px 6px rgba(0,0,0,.45))', 'Add shadows or glow'], ['transform:scaleX(-1)', 'Mirror for right-to-left'], ['', 'Recolour: amber frame', mark(84, { bg: '#0E6B73', fg: '#F7BD2F', bar: '#FFFFFF' })], ['', 'Low contrast background', mark(84, { bg: '#2B7F87' })]].map((d, i) =>
+      '<div class="dont"><div class="stage"' + (i === 5 ? ' style="background:#2B7F87"' : '') + '><span style="' + d[0] + ';display:block">' + (d[2] || mark(84)) + '</span><i class="x">' + I('close', { size: 14 }) + '</i></div>' + d[1] + '</div>').join('') + '</div></div>');
+
+  /* ===================== PART 3: app icon ===================== */
+  const circleMask = (spec, size, radius) => '<div class="mask" style="width:' + size + 'px;height:' + size + 'px;border-radius:' + radius + '"><svg width="' + size + '" height="' + size + '" viewBox="18 18 72 72"><rect x="0" y="0" width="108" height="108" fill="' + PET + '"/>' + place(spec, '#FFFFFF', MRK) + '</svg></div>';
+  const wall = (bg, fg, light) => {
+    const apps = [['#4C78D8', 'camera', 'Camera'], ['#3FA66B', 'image', 'Photos'], ['#D84C4C', 'file', 'Files'], ['#7A5CC8', 'search', 'Search'], ['#E08A2E', 'share', 'Share'],
+      ['#5B6B77', 'folder', 'Storage'], ['#2F9EA6', 'globe', 'Web'], ['ME', '', 'Doxora'], ['#C64F8A', 'lock', 'Vault'], ['#4C78D8', 'home', 'Home']];
+    return '<div class="home-mock" style="background:' + bg + ';color:' + fg + '">' + apps.map(a => a[0] === 'ME' ? '<div class="app"><i class="me">' + circleMask(LOGO.std, 56, '50%') + '</i><span style="font-weight:600">' + a[2] + '</span></div>' : '<div class="app"><i style="background:' + a[0] + '">' + I(a[1], { size: 26 }) + '</i><span>' + a[2] + '</span></div>').join('') + '</div>';
+  };
+  sec(3, 'icon',
+    '<h2>App icon</h2><p class="b-lead">Doxora ships as an Android adaptive icon: a plain petrol background layer and a foreground layer with the frame and the bar. The system masks it into whatever shape the launcher uses, so the artwork stays inside the 66 dp safe zone.</p>' +
+    '<div class="b-sub" style="margin-top:36px"><h3>Adaptive icon anatomy</h3><p>108 dp canvas, 72 dp visible window, 66 dp safe circle. The foreground glyph is 44 dp, with margin to spare in every mask.</p>' +
+    '<div class="b-g2 b-body" style="grid-template-columns:480px 1fr;align-items:center"><div class="b-panel" style="padding:24px"><svg width="432" height="432" viewBox="0 0 108 108" style="font-family:var(--font)"><rect width="108" height="108" fill="' + PET + '"/>' + place(LOGO.std, '#FFFFFF', MRK) +
+    '<rect x=".3" y=".3" width="107.4" height="107.4" fill="none" stroke="#FFFFFF" stroke-opacity=".5" stroke-width=".5"/><circle cx="54" cy="54" r="36" fill="none" stroke="#FFFFFF" stroke-width=".6" stroke-dasharray="2 1.5"/><circle cx="54" cy="54" r="33" fill="none" stroke="' + MRK + '" stroke-width=".7" stroke-dasharray="1.2 1.2"/>' +
+    '<text x="54" y="9" text-anchor="middle" font-size="4" fill="#fff" fill-opacity=".85">108 dp canvas</text><text x="54" y="96" text-anchor="middle" font-size="3.4" fill="#fff" fill-opacity=".9">white dashes: 72 dp visible window</text><text x="54" y="101.5" text-anchor="middle" font-size="3.4" fill="#F7BD2F">yellow dashes: 66 dp safe circle</text></svg></div>' +
+    '<div class="b-g3"><div><div class="b-panel" style="padding:14px"><svg width="100%" viewBox="0 0 108 108"><rect width="108" height="108" fill="' + PET + '"/></svg></div><p class="b-cap"><b>Background</b><br>Solid ' + hexU(PET) + '. One colour, so Android can recolour it.</p></div>' +
+    '<div><div class="b-panel chk-d" style="padding:14px"><svg width="100%" viewBox="0 0 108 108">' + place(LOGO.std, '#FFFFFF', MRK).replace(/stroke="#FFFFFF"/, 'stroke="#FFFFFF"') + '</svg></div><p class="b-cap"><b>Foreground</b><br>White frame, marker bar, transparent elsewhere. Shown on a checkerboard.</p></div>' +
+    '<div><div class="b-panel chk" style="padding:14px"><svg width="100%" viewBox="0 0 108 108">' + place(LOGO.std, '#0F1C1E', '#0F1C1E') + '</svg></div><p class="b-cap"><b>Monochrome</b><br>One-colour silhouette for Android 13 themed icons. The system tints it.</p></div></div></div></div>' +
+
+    '<div class="b-sub"><h3>Masks, themed icons and store</h3><p>The same two layers under each mask the launcher may use, then the themed (monochrome) icon on two system tints, and the full-bleed Play Store icon.</p>' +
+    '<div class="b-panel b-body"><div class="b-row" style="justify-content:space-between;align-items:flex-end">' +
+    '<div class="opt"><div class="ex">' + circleMask(LOGO.std, 96, '50%') + '</div>Circle</div><div class="opt"><div class="ex">' + circleMask(LOGO.std, 96, '30%') + '</div>Squircle</div><div class="opt"><div class="ex">' + circleMask(LOGO.std, 96, '18%') + '</div>Rounded square</div><div class="opt"><div class="ex">' + circleMask(LOGO.std, 96, '50% 50% 50% 8%') + '</div>Teardrop</div>' +
+    '<div class="opt"><div class="ex"><div class="mask" style="width:96px;height:96px;border-radius:30%;background:#D6EAEB"><svg width="96" height="96" viewBox="18 18 72 72">' + place(LOGO.std, '#0A4C52', '#0A4C52') + '</svg></div></div>Themed, light</div>' +
+    '<div class="opt"><div class="ex"><div class="mask" style="width:96px;height:96px;border-radius:30%;background:#12383D"><svg width="96" height="96" viewBox="18 18 72 72">' + place(LOGO.std, '#BDEBEE', '#BDEBEE') + '</svg></div></div>Themed, dark</div>' +
+    '<div class="opt"><div class="ex"><svg width="96" height="96" viewBox="0 0 108 108" style="box-shadow:0 0 0 1px #D0DBD9"><rect width="108" height="108" fill="' + PET + '"/>' + place(LOGO.std, '#FFFFFF', MRK) + '</svg></div>Play Store, 512 px</div></div>' +
+    '<p class="b-cap" style="margin-top:18px">Themed icon colours are generated by Android from the user\'s wallpaper; the two shown use Doxora\'s own tonal values only as an example.</p></div></div>' +
+
+    '<div class="b-sub"><h3>Small sizes and surfaces</h3><p>The mark has to survive the places it is smallest: the launcher beside other apps, the status bar, and the Android 12 splash.</p>' +
+    '<div class="b-g2 b-body" style="align-items:start"><div>' + wall('#D5DEDE', '#0F1C1E') + '<p class="b-cap">Launcher at actual size, among placeholder apps. Light wallpaper.</p></div><div>' + wall('#0F1A1C', '#E7F0EF') + '<p class="b-cap">Dark wallpaper.</p></div></div>' +
+    '<div class="b-g3" style="margin-top:20px"><div class="b-panel"><div class="b-row" style="gap:28px;align-items:flex-end">' + mark(72) + mark(56) + mark(48) + '</div><p class="b-cap">Actual-size marks at 72, 56 and 48 dp.</p></div>' +
+    '<div class="b-panel b-dark"><div class="b-row" style="background:#05090A;border-radius:12px;padding:10px 16px;gap:14px"><span style="font-size:13px">14:32</span><svg width="24" height="24" viewBox="0 0 48 48">' + glyph(LOGO.micro, '#FFFFFF', '#FFFFFF') + '</svg><i class="grow"></i><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M21 3v18H3z"/></svg></div><div style="display:grid;place-items:center;height:92px;margin-top:10px"><svg width="84" height="84" viewBox="0 0 48 48">' + glyph(LOGO.micro, '#FFFFFF', '#FFFFFF') + '</svg></div><p class="b-cap">Notification icon: 24 dp, white on transparent. Actual size in the status bar, and enlarged 3.5 times.</p></div>' +
+    '<div class="b-panel" style="background:#F2F5F4;box-shadow:inset 0 0 0 1px #D0DBD9"><div style="display:grid;place-items:center;height:130px"><svg width="130" height="130" viewBox="0 0 288 288"><circle cx="144" cy="144" r="96" fill="' + PET + '"/><g transform="translate(144 144) scale(2.6) translate(-24 -24)">' + glyph(LOGO.std, '#FFFFFF', MRK) + '</g></svg></div><p class="b-cap">Android 12 splash: 288 dp artwork inside a 192 dp circle, on the app\'s paper colour.</p></div></div></div>');
+
+  /* ===================== PART 4: colour system ===================== */
+  const group = (title, names, blurb) => '<div class="b-sub" style="margin-top:44px"><h3>' + title + '</h3>' + (blurb ? '<p>' + blurb + '</p>' : '') + '<div class="b-panel b-body" style="padding:18px 28px 10px"><div class="sg-h"><span>Light</span><span>Dark</span><span>Token and values</span><span>Where it is used</span></div>' +
+    names.map(n => { const l = C.light[n], d = C.dark[n]; const isA = !l.value.startsWith('#');
+      return '<div class="sg"><i class="s" style="background:' + l.value + '"></i><i class="s" style="background:' + d.value + '"></i><div><code>' + n + '</code><small class="b-hex">' + (isA ? l.value : hexU(l.value) + '  ·  ' + hexU(d.value)) + '</small></div><div class="d">' + l.description + '</div></div>'; }).join('') + '</div></div>';
+  const banner = (kind, mode, icon, text) => { const bgc = hx(mode, kind + '.container'), fgc = hx(mode, kind + '.onContainer'), ic = hx(mode, kind + '.solid'); return '<div class="ban" style="background:' + bgc + ';color:' + fgc + '"><span style="color:' + ic + ';flex:none">' + I(icon, { size: 22 }) + '</span><div><b>' + text[0] + '</b>' + text[1] + '</div></div>'; };
+  const pairs = [['text.primary', 'bg.canvas', 4.5, 'Body text on screen'], ['text.secondary', 'bg.canvas', 4.5, 'Metadata'], ['text.tertiary', 'bg.canvas', 4.5, 'Placeholders'], ['text.tertiary', 'bg.surface', 4.5, 'Placeholders in fields'], ['border.strong', 'bg.canvas', 3, 'Field and chip outlines'], ['border.strong', 'bg.surface', 3, 'Outlines inside surfaces'], ['border.strong', 'bg.surfaceAlt', 3, 'Outlines on tinted fills'],
+    ['brand.onPrimary', 'brand.primary', 4.5, 'Filled buttons'], ['brand.primary', 'bg.canvas', 4.5, 'Links and text buttons'], ['brand.onPrimaryContainer', 'brand.primaryContainer', 4.5, 'Tonal buttons, chips'], ['brand.onHero', 'brand.hero', 4.5, 'Home scan card'],
+    ['accent.onMarker', 'accent.marker', 4.5, 'Scan button, badges'], ['accent.onMarkerContainer', 'accent.markerContainer', 4.5, 'Search highlights'], ['accent.markerInk', 'bg.canvas', 3, 'Small icons, underlines'],
+    ['success.onSolid', 'success.solid', 4.5, 'Success fills'], ['success.onContainer', 'success.container', 4.5, 'Success banners'], ['warning.onSolid', 'warning.solid', 4.5, 'Warning fills'], ['warning.onContainer', 'warning.container', 4.5, 'Warning banners'],
+    ['error.onSolid', 'error.solid', 4.5, 'Destructive buttons'], ['error.onContainer', 'error.container', 4.5, 'Error banners'], ['scanner.onChrome', 'scanner.chrome', 4.5, 'Camera controls']];
+  const cmp = pairs.map(p => { const rl = cr(hx('light', p[0]), hx('light', p[1])), rd = cr(hx('dark', p[0]), hx('dark', p[1]));
+    return '<tr><td>' + p[3] + '</td><td><code style="font-family:ui-monospace,Consolas,monospace;font-size:12px">' + p[0] + ' on ' + p[1] + '</code></td><td class="num">' + (p[2] === 3 ? '3 : 1' : '4.5 : 1') + '</td><td class="num"><b>' + rl.toFixed(1) + ' : 1</b> <span class="b-tag ' + (rl >= p[2] ? 'yes' : 'no') + '">' + grade(rl, p[2]) + '</span></td><td class="num"><b>' + rd.toFixed(1) + ' : 1</b> <span class="b-tag ' + (rd >= p[2] ? 'yes' : 'no') + '">' + grade(rd, p[2]) + '</span></td></tr>'; }).join('');
+  const phoneSm = (mode) => '<div style="width:282px;height:597px"><div style="width:376px;height:796px;transform:scale(.75);transform-origin:0 0">' + Doxora.phone(Doxora.SCREENS.home('en', mode), 'en', mode) + '</div></div>';
+  sec(4, 'color',
+    '<h2>Colour system</h2><p class="b-lead">Two colours do the brand work: petrol for action, marker for what has been found. Everything else is a neutral or a status colour. Every value below is a token; nothing is chosen by eye in a screen. Light and dark are the same system with the same roles.</p>' +
+    '<div class="b-sub" style="margin-top:36px"><h3>Proportion</h3><p>Colour is rare. Most of any screen is neutral, petrol marks what you can act on, and marker appears only when something has been found.</p>' +
+    '<div class="b-g2 b-body"><div><div class="prop"><div style="width:62%;background:#F2F5F4;color:#4A5E60">Canvas</div><div style="width:18%;background:#FFFFFF;color:#4A5E60">Surface</div><div style="width:12%;background:#0F1C1E;color:#fff">Ink</div><div style="width:6%;background:#0E6B73;color:#fff"></div><div style="width:2%;background:#F7BD2F"></div></div><p class="b-cap">Light. About 62% canvas, 18% surface, 12% text, 6% petrol, 2% marker.</p></div>' +
+    '<div><div class="prop" style="box-shadow:none"><div style="width:62%;background:#0A1214;color:#A3B7B8">Canvas</div><div style="width:18%;background:#111C1F;color:#A3B7B8">Surface</div><div style="width:12%;background:#E7F0EF;color:#0A1214">Text</div><div style="width:6%;background:#5BC4CC"></div><div style="width:2%;background:#F7BD2F"></div></div><p class="b-cap">Dark. The same proportions, with petrol lightened to keep contrast.</p></div></div></div>' +
+    group('Primary: petrol', ['brand.primary', 'brand.onPrimary', 'brand.primaryContainer', 'brand.onPrimaryContainer', 'brand.hero', 'brand.onHero'], 'Actions, links, selection and the active tab. In dark the petrol is lightened, and the hero panel stays the same deep petrol in both themes.') +
+    group('Secondary: marker', ['accent.marker', 'accent.onMarker', 'accent.markerContainer', 'accent.onMarkerContainer', 'accent.markerInk'], 'One meaning: found. Use it for at most one thing per region. It is never a status colour and never body text on a light surface.') +
+    group('Backgrounds and surfaces', ['bg.canvas', 'bg.surface', 'bg.surfaceAlt', 'bg.surfaceStrong'], 'Cool neutrals tinted toward petrol. Depth comes from tone first, shadows last.') +
+    group('Text', ['text.primary', 'text.secondary', 'text.tertiary'], 'Three steps, all above 4.5:1 on the canvas.') +
+    group('Borders and dividers', ['border.strong', 'border.default', 'border.subtle'], 'One-dp lines. The strong outline identifies a control and meets 3:1 on every surface it touches. The default outline is decorative. The subtle line divides groups.') +
+    group('Status', ['success.solid', 'success.container', 'success.onContainer', 'warning.solid', 'warning.container', 'warning.onContainer', 'error.solid', 'error.container', 'error.onContainer', 'info.solid', 'info.container', 'info.onContainer'], 'Four meanings. Information deliberately reuses petrol. Every status carries an icon and a word, never colour alone.') +
+    group('Scanner chrome', ['scanner.chrome', 'scanner.onChrome', 'scanner.frame', 'scanner.frameLocked', 'scanner.scrim', 'overlay.scrim'], 'The camera screen is dark in both themes, so the live image is judged against a neutral frame.') +
+    '<div class="b-sub"><h3>Status in use</h3><p>Container, text and icon colours together, in light and dark.</p><div class="b-g2 b-body">' +
+    ['light', 'dark'].map(m => '<div class="b-panel theme-' + m + '" style="background:' + hx(m, 'bg.canvas') + ';display:flex;flex-direction:column;gap:10px;box-shadow:inset 0 0 0 1px ' + hx(m, 'border.default') + '">' + banner('success', m, 'checkCircle', ['Saved to Files', 'Rental agreement.pdf is ready to share.']) + banner('warning', m, 'alert', ['This page looks blurry', 'Retake it for better text recognition.']) + banner('error', m, 'alert', ['Can\'t open this PDF', 'It is protected with a password.']) + banner('info', m, 'globe', ['Recognising Arabic', 'The language pack downloads once, then works offline.']) + '</div>').join('') + '</div></div>' +
+    '<div class="b-sub"><h3>Contrast, computed</h3><p>Ratios are calculated from the token values on this page. Text needs 4.5:1; graphics such as icons and underlines need 3:1.</p><div class="b-panel b-body cmp" style="padding:10px 28px 14px"><table class="b-t"><tr><th>Use</th><th>Pair</th><th>Needs</th><th>Light</th><th>Dark</th></tr>' + cmp + '</table></div></div>' +
+    '<div class="b-sub"><h3>Light and dark, side by side</h3><p>The same Home screen on the same tokens. Document previews stay paper-white in dark mode and are only dimmed slightly, never inverted.</p><div class="b-row b-body" style="justify-content:center;gap:56px;align-items:flex-start">' + phoneSm('light') + phoneSm('dark') + '</div></div>');
+
+  /* ===================== PART 5: typography + iconography ===================== */
+  const st = T.typography.scale, ar = T.typography.arabic;
+  const sample = { display: ['Files', 'Dosyalar', 'الملفات'], title: ['Edit scan', 'Taramayı düzenle', 'تعديل المسح'], headline: ['Recent documents', 'Son belgeler', 'المستندات الأخيرة'], body: ['Rental agreement', 'Kira sözleşmesi', 'عقد الإيجار'], reading: ['Monthly rent is 18,500 TRY.', 'Aylık kira bedeli 18.500 TL.', 'الإيجار الشهري 18,500 ليرة.'], bodySmall: ['6 pages, 2.1 MB', '6 sayfa, 2,1 MB', '6 صفحات'], labelLarge: ['Save as PDF', 'PDF olarak kaydet', 'حفظ بصيغة PDF'], label: ['Last 7 days', 'Son 7 gün', 'آخر 7 أيام'], caption: ['Page 1 of 2', 'Sayfa 1 / 2', 'الصفحة 1 من 2'] };
+  const rows = Object.keys(st).map(k => { const s = st[k], a = s.size + ar.sizeDelta, al = Math.round(s.lineHeight * ar.lineHeightMultiplier);
+    const f = (txt, size, lh, cls) => '<span class="' + (cls || '') + '" style="font-size:' + size + 'px;line-height:' + lh + 'px;font-weight:' + s.weight + ';letter-spacing:' + (cls ? 0 : s.letterSpacing) + 'em">' + txt + '</span>';
+    return '<div class="scale-row"><small><b style="color:#0F1C1E;font-size:13px">' + k + '</b><br>' + s.size + ' / ' + s.lineHeight + ', ' + s.weight + '<br>Arabic ' + a + ' / ' + al + '</small>' + f(sample[k][0], s.size, s.lineHeight) + f(sample[k][1], s.size, s.lineHeight) + f(sample[k][2], a, al, 'ar') + '</div>'; }).join('');
+  const kl = '<svg width="300" height="300" viewBox="0 0 24 24" class="keyline"><rect width="24" height="24" fill="#fff"/>' + Array.from({ length: 25 }, (_, i) => '<path d="M' + i + ' 0V24M0 ' + i + 'H24" stroke="#D0DBD9" stroke-width=".04"/>').join('') +
+    '<rect x="2" y="2" width="20" height="20" fill="none" stroke="#0E6B73" stroke-width=".08" stroke-dasharray=".5 .4"/><circle cx="12" cy="12" r="10" fill="#D6EAEB" fill-opacity=".5" stroke="#0E6B73" stroke-width=".08"/><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="#0E6B73" stroke-width=".08"/><rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="#0E6B73" stroke-width=".08"/>' +
+    '<g class="ic" style="stroke:#0F1C1E;stroke-width:1.75;fill:none;stroke-linecap:round;stroke-linejoin:round">' + ICONS.merge + '</g></svg>';
+  sec(5, 'type',
+    '<h2>Typography</h2><p class="b-lead">Readex Pro, a single family designed with Arabic and Latin letterforms that share weight, height and rhythm. Turkish needs no workaround: the Latin Extended glyphs are part of the same family. One typeface across three scripts keeps the interface from ever looking like a guest language was added.</p>' +
+    '<div class="b-g2 b-body" style="grid-template-columns:1.1fr 1fr"><div class="b-panel" style="padding:36px"><div style="font-size:92px;font-weight:600;letter-spacing:-.045em;line-height:1">Doxora</div><div style="font-size:36px;font-weight:500;letter-spacing:-.02em;margin-top:24px">İstanbul, ığ şç öü ₺ 4.280,00</div><div style="font-size:42px;font-weight:500;margin-top:14px;direction:rtl;text-align:right;line-height:1.7">مساعد المستندات الذكي</div><div style="display:flex;gap:22px;margin-top:24px;font-size:19px"><span style="font-weight:400">Regular 400</span><span style="font-weight:500">Medium 500</span><span style="font-weight:600">Semibold 600</span><span style="font-weight:700">Bold 700</span></div><p style="margin-top:20px;margin-bottom:0;font-size:14px;line-height:1.8;letter-spacing:.02em;color:#374C4E">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz<br>0123456789 İıĞğŞşÇçÖöÜü</p><p dir="rtl" style="margin-top:4px;font-size:17px;line-height:1.8;color:#374C4E;text-align:right">أ ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي</p></div>' +
+    '<div class="b-panel b-dark" style="padding:28px 32px"><table class="b-t spec"><tr><th>Setting</th><th>Value</th></tr><tr><td>Family</td><td>' + T.typography.family.primary + '</td></tr><tr><td>Weights used</td><td class="num">400, 500, 600, 700</td></tr><tr><td>Latin sizes</td><td class="num">12 to 28 dp</td></tr><tr><td>Arabic</td><td>+1 dp size, +15% line height, no tracking, no italics</td></tr><tr><td>Numerals</td><td>Western 0 to 9 by default</td></tr><tr><td>Delivery</td><td>Bundled locally in the app; never downloaded at runtime</td></tr><tr><td>Licence</td><td>' + T.typography.family.licence.name + ', verified ' + T.typography.family.licence.verified + '. Ship the OFL text with the app.</td></tr></table></div></div>' +
+    '<div class="b-sub"><h3>Type scale</h3><p>Nine styles. The Arabic column is not the Latin size copied across: it runs one step larger with more leading, because Arabic letterforms carry more height above and below the line.</p><div class="b-panel b-body" style="padding:8px 32px"><div class="scale-row" style="padding:12px 0"><small>Token</small><small>English</small><small>Türkçe</small><small style="text-align:right">العربية</small></div>' + rows + '</div></div>' +
+    '<div class="b-sub"><h3>Three rules that are easy to get wrong</h3><div class="b-g3 b-body">' +
+    '<div class="b-panel"><b style="font-size:15px">Turkish casing is locale-aware</b><p class="b-note" style="margin-top:6px">Plain uppercasing turns i into I. Turkish needs İ.</p><div style="margin-top:14px;display:flex;gap:26px;font-size:24px;font-weight:600"><div><span lang="en" style="text-transform:uppercase">istanbul</span><br><span class="b-tag no" style="font-size:11px">wrong for Turkish</span></div><div><span lang="tr" style="text-transform:uppercase">istanbul</span><br><span class="b-tag yes" style="font-size:11px">correct</span></div></div></div>' +
+    '<div class="b-panel"><b style="font-size:15px">Arabic is never tracked</b><p class="b-note" style="margin-top:6px">Letter-spacing breaks the joins between letters.</p><div style="margin-top:14px;display:flex;gap:26px;font-size:26px;font-weight:600;direction:rtl;justify-content:flex-end"><div style="text-align:center"><span style="letter-spacing:.12em">مستندات</span><br><span class="b-tag no" style="font-size:11px">tracked</span></div><div style="text-align:center"><span>مستندات</span><br><span class="b-tag yes" style="font-size:11px">as drawn</span></div></div></div>' +
+    '<div class="b-panel"><b style="font-size:15px">Numbers and names stay together</b><p class="b-note" style="margin-top:6px">Latin names, sizes and figures inside Arabic text are isolated.</p><div style="margin-top:14px;font-size:20px;direction:rtl;text-align:right;line-height:1.9;font-weight:500">حجم الملف <bdi dir="ltr">5.8 MB</bdi><br>المورّد: <bdi dir="ltr">Atlas Market</bdi></div></div></div></div>');
+
+  const icNames = Object.keys(ICONS);
+  const icGrid = icNames.map(k => '<div class="ic-c">' + I(k, { size: 28 }) + '<span>' + k + '</span></div>').join('');
+  sec(5, 'icons',
+    '<h2>Iconography</h2><p class="b-lead">One custom outline set. It borrows its geometry from the logo: round caps, tight corners, and the scan frame as the signature glyph. Consistency matters more than any single icon.</p>' +
+    '<div class="b-g2 b-body" style="grid-template-columns:340px 1fr;align-items:start"><div class="b-panel" style="padding:20px">' + kl + '<p class="b-cap">24 dp grid with the four keylines: circle 20, square 18 by 16, portrait 14 by 18, landscape 18 by 16. Live area is 20 dp, with a 2 dp margin.</p></div>' +
+    '<div class="b-panel"><table class="b-t spec"><tr><th>Rule</th><th>Value</th></tr>' +
+    '<tr><td>Grid and live area</td><td class="num">24 dp, 20 dp live</td></tr><tr><td>Stroke</td><td class="num">1.75 dp, round caps, round joins</td></tr><tr><td>Corner radius</td><td class="num">2 to 3 dp on rectangles</td></tr>' +
+    '<tr><td>Style</td><td>Outline by default. The active state adds a 22% tonal fill, never a heavier stroke.</td></tr><tr><td>Sizes</td><td class="num">20, 24, 28 dp. Touch target always 48 dp.</td></tr>' +
+    '<tr><td>Colour</td><td>One colour per icon. Text colour by default, petrol when active, status colours only with a label.</td></tr>' +
+    '<tr><td>Signature</td><td>The scan frame appears in the scan and text-recognition icons, so the brand shows up where the work happens.</td></tr>' +
+    '<tr><td>Right-to-left</td><td>Mirror only arrows and chevrons that show direction. Never mirror a camera, a check, a rotation or a search glass.</td></tr></table></div></div>' +
+    '<div class="b-panel b-body" style="margin-top:20px;padding:20px 28px 12px"><div class="ig">' + icGrid + '</div></div>' +
+    '<div class="b-g3" style="margin-top:20px"><div class="b-panel"><div class="b-row" style="gap:22px;color:#0F1C1E">' + ['scan', 'ocr', 'merge', 'search'].map(k => I(k, { size: 28 })).join('') + '</div><p class="b-cap"><b>Consistent</b><br>One stroke weight, one corner treatment.</p></div>' +
+    '<div class="b-panel"><div class="b-row" style="gap:22px"><span style="color:#0F1C1E">' + I('home', { size: 28 }) + '</span><span style="color:#0E6B73">' + I('home', { size: 28, on: true }) + '</span><span class="b-tag">inactive, then active</span></div><p class="b-cap"><b>Active state</b><br>A tonal fill and the petrol colour.</p></div>' +
+    '<div class="b-panel"><div class="b-row" style="gap:18px"><span style="color:#0F1C1E">' + I('back', { size: 28 }) + '</span><span style="color:#0F1C1E" dir="rtl">' + I('back', { size: 28, cls: 'dir' }) + '</span><span style="color:#0F1C1E">' + I('camera', { size: 28 }) + '</span><span style="color:#0F1C1E" dir="rtl">' + I('camera', { size: 28, cls: 'dir' }) + '</span></div><p class="b-cap"><b>Mirroring</b><br>Back mirrors. Camera, with the same rule applied, stays.</p></div></div>');
+
+  /* ===================== PART 6: shape, spacing, elevation ===================== */
+  const radUse = T.radius.$use;
+  const rad = ['xs', 'sm', 'md', 'lg', 'xl', 'full'].map(k => '<div class="rad"><i style="width:84px;height:84px;border-radius:' + (k === 'full' ? 42 : T.radius[k]) + 'px"></i><b style="font-size:14px">' + k + ' <span class="b-hex" style="font-weight:400;color:#4A5E60">' + (k === 'full' ? 'full' : T.radius[k]) + '</span></b><span class="b-note" style="max-width:150px">' + radUse[k] + '</span></div>').join('');
+  const spKeys = Object.keys(T.spacing).filter(k => !k.startsWith('$'));
+  const sp = spKeys.map(k => '<div style="display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12px;color:#4A5E60"><div style="height:68px;display:flex;align-items:flex-end"><i style="display:block;width:' + Math.max(T.spacing[k], 2) + 'px;height:' + Math.max(T.spacing[k], 2) + 'px;background:#0E6B73;border-radius:3px"></i></div><b style="color:#0F1C1E">' + T.spacing[k] + '</b>space-' + k + '</div>').join('');
+  const eUse = T.elevation.$use;
+  const shadowCss = (arr) => arr.length ? arr.map(s => s.x + 'px ' + s.y + 'px ' + s.blur + 'px ' + s.spread + 'px ' + s.color).join(',') : 'none';
+  const elv = (mode, bg, fg) => '<div class="b-panel" style="background:' + bg + ';color:' + fg + ';box-shadow:none;padding:24px"><div class="elv">' + ['flat', 'raised', 'floating', 'modal'].map(k => '<div style="width:100%"><i style="background:' + (mode === 'light' ? '#fff' : '#111C1F') + ';' + (k === 'flat' ? 'box-shadow:inset 0 0 0 1px ' + (mode === 'light' ? '#D0DBD9' : '#27393C') : 'box-shadow:' + shadowCss(T.elevation[mode][k])) + '"></i><p style="font-size:12.5px;margin-top:8px"><b>' + k + '</b>  ' + eUse[k] + '</p></div>').join('') + '</div></div>';
+  const sz = T.size;
+  sec(6, 'shape',
+    '<h2>Shape, spacing and elevation</h2><p class="b-lead">Six radii, each with a job. A 4 dp grid. Depth that comes from tone first and shadow only for what floats. These are the rules that make screens look related without anyone copying a layout.</p>' +
+    '<div class="b-sub" style="margin-top:36px"><h3>Radius</h3><div class="b-panel b-body"><div class="b-row" style="justify-content:space-between;align-items:flex-start">' + rad + '</div><p class="b-note" style="margin-top:20px">Corners that match the container: a control inside a rounded surface uses the next smaller radius. The scan frame in the UI uses the xs radius on every corner.</p></div></div>' +
+    '<div class="b-sub"><h3>Spacing</h3><p>Related items sit 8 to 12 apart, groups 24, and the screen gutter is ' + sz.gutter + ' dp, or ' + sz.gutterWide + ' dp from ' + sz.wideBreakpoint + ' dp wide.</p><div class="b-panel b-body"><div class="b-row" style="justify-content:space-between;align-items:flex-end">' + sp + '</div></div></div>' +
+    '<div class="b-sub"><h3>Elevation</h3><p>Flat by default. Shadows are soft and offset downward, and are reserved for things that float over content. In dark mode they are deeper, because tone alone separates less.</p><div class="b-g2 b-body">' + elv('light', '#F2F5F4', '#0F1C1E') + elv('dark', '#0A1214', '#E7F0EF') + '</div></div>' +
+    '<div class="b-sub"><h3>Sizes</h3><div class="b-panel b-body" style="padding:10px 28px 14px"><table class="b-t spec"><tr><th>Token</th><th>dp</th><th>Token</th><th>dp</th><th>Token</th><th>dp</th></tr>' +
+    '<tr><td>touchTarget</td><td class="num">' + sz.touchTarget + '</td><td>appBar</td><td class="num">' + sz.appBar + '</td><td>button</td><td class="num">' + sz.button + '</td></tr>' +
+    '<tr><td>icon</td><td class="num">' + sz.icon + '</td><td>appBarLarge</td><td class="num">' + sz.appBarLarge + '</td><td>buttonLarge</td><td class="num">' + sz.buttonLarge + '</td></tr>' +
+    '<tr><td>iconSmall / iconLarge</td><td class="num">' + sz.iconSmall + ' / ' + sz.iconLarge + '</td><td>navBar</td><td class="num">' + sz.navBar + '</td><td>chip / field</td><td class="num">' + sz.chip + ' / ' + sz.field + '</td></tr>' +
+    '<tr><td>docThumb</td><td class="num">' + sz.docThumb.w + ' x ' + sz.docThumb.h + '</td><td>fab</td><td class="num">' + sz.fab + '</td><td>listRow</td><td class="num">' + sz.listRow + '</td></tr></table></div></div>');
+
+  const nav = '<nav>' + [['index', 'Overview'], ['brand', 'Brand'], ['motion', 'Motion'], ['tokens', 'Tokens'], ['home', 'Screens']].map(n => '<a href="' + n[0] + '.html"' + (n[0] === 'brand' ? ' class="on"' : '') + '>' + n[1] + '</a>').join('') + '</nav>';
+  document.getElementById('b').innerHTML = '<header class="b-head"><div class="b-id">' + mark(36) + 'Doxora brand identity</div>' + nav + '</header>' + html +
+    '<p class="b-foot">Version 1.0, approved 3 December 2026. Every colour, size and duration comes from tokens/doxora.tokens.json. All Turkish and Arabic interface copy is a proposal that needs a native-speaker review. The logo sources are editable SVG files in brand/svg/.</p>';
+
+  const only = new URLSearchParams(location.search).get('part');
+  if (only) { document.querySelectorAll('section.b-sec').forEach(s => { if (s.dataset.part !== only) s.remove(); }); document.querySelector('.b-foot').remove(); document.querySelector('.b-head').remove(); document.querySelector('.b-sec').style.marginTop = '0'; }
+  const setH = () => { document.documentElement.dataset.h = document.documentElement.scrollHeight; };
+  setH(); addEventListener('load', setH);
+  document.fonts.ready.then(() => { document.documentElement.dataset.fonts = [...document.fonts].filter(x => x.status === 'loaded' && /Readex/.test(x.family)).map(x => /U\+0?600\b/i.test(x.unicodeRange) ? 'arabic' : /U\+0?100\b/i.test(x.unicodeRange) ? 'latin-ext' : /U\+0?102\b/i.test(x.unicodeRange) ? 'vietnamese' : 'latin').join(','); setH(); });
+})();
+</script>
+</body>
+</html>
+
+
+
+
+
+

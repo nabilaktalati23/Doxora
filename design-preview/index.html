@@ -1,0 +1,315 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doxora design direction</title>
+<link rel="stylesheet" href="assets/doxora.css">
+<style>
+  .ov { width: 1400px; margin: 0 auto; padding: 48px 56px 80px; color: #0F1C1E; }
+  .ov-head { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .ov-id { display: flex; align-items: center; gap: 22px; }
+  .ov-id h1 { font-size: 54px; font-weight: 600; letter-spacing: -.035em; line-height: 1; }
+  .ov-id p { font-size: 17px; color: #3F5456; margin-top: 8px; }
+  .ov nav { display: flex; gap: 4px; font-size: 13px; font-weight: 500; }
+  .ov nav a { padding: 8px 13px; border-radius: 11px; color: #35494B; text-decoration: none; }
+  .ov nav a.on { background: #0E6B73; color: #fff; }
+  .lede { max-width: 760px; font-size: 15.5px; line-height: 1.6; color: #2F4345; margin-top: 30px; }
+  .sec { margin-top: 84px; }
+  .sec h2 { font-size: 26px; font-weight: 600; letter-spacing: -.02em; }
+  .sec > p { max-width: 720px; font-size: 14.5px; line-height: 1.6; color: #3F5456; margin-top: 8px; }
+  .sec h3 { font-size: 15px; font-weight: 600; }
+  .shots { display: flex; justify-content: space-between; margin-top: 34px; }
+  .gitem { display: block; width: 188px; color: inherit; text-decoration: none; }
+  .gscale { width: 188px; height: 398px; }
+  .gin { width: 376px; height: 796px; transform: scale(.5); transform-origin: 0 0; }
+  .gitem b { display: block; margin-top: 16px; font-size: 14.5px; font-weight: 600; }
+  .gitem span { display: block; font-size: 12.5px; color: #3F5456; margin-top: 3px; line-height: 1.45; }
+
+  .brand-grid { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 28px; margin-top: 34px; }
+  .tile { border-radius: 28px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; min-height: 280px; }
+  .t-paper { background: #F2F5F4; box-shadow: inset 0 0 0 1px #D0DBD9; }
+  .t-ink { background: #0A1214; color: #E7F0EF; }
+  .t-petrol { background: #0E6B73; color: #fff; }
+  .tile small { font-size: 13px; line-height: 1.5; opacity: .85; display: block; max-width: 300px; }
+  .row-ic { display: flex; align-items: center; gap: 18px; }
+  .lockup { display: flex; align-items: center; gap: 14px; }
+  .lockup span { font-size: 34px; font-weight: 600; letter-spacing: -.03em; }
+  .circ { width: 84px; height: 84px; border-radius: 50%; background: #0E6B73; display: grid; place-items: center; overflow: hidden; }
+  .squi { width: 84px; height: 84px; border-radius: 28px; background: #0E6B73; display: grid; place-items: center; }
+  .themed { width: 84px; height: 84px; border-radius: 50%; background: #BFE3E5; display: grid; place-items: center; }
+  .motif { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 28px; }
+  .mv { border-radius: 22px; background: #fff; box-shadow: inset 0 0 0 1px #D0DBD9; padding: 18px; display: flex; flex-direction: column; gap: 14px; }
+  .mv .stage { height: 132px; border-radius: 14px; position: relative; overflow: hidden; display: grid; place-items: center; }
+  .mv b { font-size: 13.5px; font-weight: 600; }
+  .mv span { font-size: 12.5px; color: #3F5456; line-height: 1.45; }
+
+  .pal { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 34px; }
+  .pal > div { border-radius: 28px; padding: 24px; }
+  .pal h3 { margin-bottom: 16px; }
+  .sw-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .swc { border-radius: 16px; overflow: hidden; box-shadow: inset 0 0 0 1px rgba(127,150,152,.35); }
+  .swc i { display: block; height: 58px; }
+  .swc div { padding: 8px 10px 10px; font-size: 12px; line-height: 1.4; }
+  .swc b { display: block; font-size: 12.5px; font-weight: 600; }
+  .swc em { font-style: normal; opacity: .75; font-variant-numeric: tabular-nums; }
+  .pairs { margin-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; font-size: 12.5px; }
+  .pairs div { display: flex; align-items: center; gap: 10px; }
+  .pairs i { width: 34px; height: 26px; border-radius: 8px; display: grid; place-items: center; font-style: normal; font-size: 13px; font-weight: 700; flex: none; }
+  .pairs span { opacity: .85; }
+
+  .type { display: grid; grid-template-columns: 1.15fr 1fr; gap: 28px; margin-top: 34px; }
+  .specimen { border-radius: 28px; background: #fff; box-shadow: inset 0 0 0 1px #D0DBD9; padding: 36px; }
+  .specimen .big { font-size: 84px; font-weight: 600; letter-spacing: -.04em; line-height: 1; }
+  .specimen .tr { font-size: 34px; font-weight: 500; letter-spacing: -.02em; margin-top: 26px; }
+  .specimen .ar { font-size: 38px; font-weight: 500; margin-top: 18px; line-height: 1.6; direction: rtl; text-align: right; }
+  .specimen .wts { display: flex; gap: 22px; margin-top: 26px; font-size: 20px; }
+  .specimen .gl { margin-top: 22px; font-size: 15px; color: #3F5456; line-height: 1.7; letter-spacing: .02em; }
+  .scale { border-radius: 28px; background: #fff; box-shadow: inset 0 0 0 1px #D0DBD9; padding: 12px 28px; }
+  .sc-r { display: grid; grid-template-columns: 92px 1fr; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid #E1E8E7; }
+  .sc-r:last-child { border: 0; }
+  .sc-r small { font-size: 12px; color: #4A5E60; }
+  .sc-r div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .sc-r .ar { direction: rtl; }
+  .rules { margin-top: 22px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .rules div { font-size: 13px; line-height: 1.55; color: #2F4345; padding: 16px 18px; border-radius: 18px; background: #fff; box-shadow: inset 0 0 0 1px #D0DBD9; }
+  .rules b { display: block; font-size: 13.5px; margin-bottom: 3px; }
+
+  .icons { margin-top: 34px; border-radius: 28px; background: #fff; box-shadow: inset 0 0 0 1px #D0DBD9; padding: 26px 28px 18px; }
+  .ig { display: grid; grid-template-columns: repeat(11, 1fr); gap: 4px 0; }
+  .ic-c { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 0 12px; color: #0F1C1E; }
+  .ic-c span { font-size: 11px; color: #4A5E60; }
+  .ic-c.m span { color: #0E6B73; font-weight: 600; }
+  .ic-c.m span::after { content: " (mirrors)"; font-weight: 500; }
+  .ic-note { margin-top: 12px; padding-top: 14px; border-top: 1px solid #E1E8E7; display: flex; gap: 34px; font-size: 12.5px; color: #3F5456; }
+
+  .comp { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 34px; }
+  .panel { border-radius: 30px; padding: 30px 30px 34px; background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 14px; line-height: 1.4; display: flex; flex-direction: column; gap: 26px; box-shadow: inset 0 0 0 1px var(--outline); }
+  .panel h4 { font-size: 12.5px; font-weight: 600; color: var(--ink-2); margin-bottom: 11px; }
+  .panel .rowf { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .panel .search, .panel .seg, .panel .field { margin-inline: 0; margin-bottom: 0; }
+  .panel .lrow { padding-inline: 0; }
+  .panel .chips { padding-inline: 0; flex-wrap: wrap; }
+  .panel .sl-row { padding: 0; }
+  .btn.off { background: var(--surface-2); color: var(--ink-3); }
+  .snack { display: flex; align-items: center; gap: 14px; padding: 13px 16px; border-radius: 14px; background: #1B2B2E; color: #E7F0EF; font-size: 14px; box-shadow: var(--shadow-2); }
+  .snack b { margin-inline-start: auto; font-weight: 600; color: #F7BD2F; }
+  .snack svg { color: #5FD083; }
+  .theme-dark .snack { background: #DCEBEA; color: #0F1C1E; }
+  .theme-dark .snack b { color: #0A5E65; }
+  .theme-dark .snack svg { color: #1B7F54; }
+  .dlg { padding: 22px 22px 14px; border-radius: 26px; background: var(--surface); box-shadow: var(--shadow-2), 0 0 0 1px var(--outline-soft); }
+  .dlg h5 { font-size: 18px; font-weight: 600; letter-spacing: -.01em; }
+  .dlg p { font-size: 14px; color: var(--ink-2); margin-top: 8px; line-height: 1.5; }
+  .dlg .acts { display: flex; justify-content: flex-end; gap: 6px; margin-top: 18px; }
+  .btn.danger { background: var(--err); color: #fff; font-weight: 600; }
+  .theme-dark .btn.danger { color: #2A0A07; }
+  .sheetx { border-radius: 28px 28px 0 0; background: var(--surface); box-shadow: var(--shadow-up), 0 0 0 1px var(--outline-soft); padding: 10px 14px 6px; }
+  .grabber { width: 36px; height: 4px; border-radius: 2px; background: var(--outline); margin: 0 auto 12px; }
+  .sheetx .sh-t { font-size: 16px; font-weight: 600; padding: 0 6px 6px; }
+  .sh-r { display: flex; align-items: center; gap: 14px; height: 52px; padding-inline: 6px; font-size: 15px; font-weight: 500; }
+  .sh-r i { width: 36px; height: 36px; border-radius: 12px; display: grid; place-items: center; background: var(--primary-tint); color: var(--on-primary-tint); }
+  .prog .ph { display: flex; justify-content: space-between; font-size: 13.5px; margin-bottom: 9px; }
+  .prog .ph b { font-weight: 500; }
+  .prog .ph span { color: var(--primary); font-weight: 600; }
+  .prog .bar { height: 6px; border-radius: 3px; background: var(--surface-3); overflow: hidden; }
+  .prog .bar i { display: block; height: 100%; width: 25%; border-radius: 3px; background: var(--primary); }
+  .sk { display: flex; align-items: center; gap: 14px; }
+  .sk i { display: block; border-radius: 8px; background: var(--surface-2); }
+  .states { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .state { border-radius: 22px; background: var(--surface); box-shadow: 0 0 0 1px var(--outline-soft); padding: 22px 18px 20px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .state b { font-size: 15px; font-weight: 600; margin-top: 8px; }
+  .state span { font-size: 13px; color: var(--ink-2); line-height: 1.45; max-width: 220px; }
+  .state .btn { margin-top: 10px; height: 44px; font-size: 14px; }
+  .ill { position: relative; width: 92px; height: 92px; color: var(--primary); display: grid; place-items: center; }
+  .ill svg { position: absolute; inset: 0; }
+  .ill .mp { width: 40px; height: 52px; border-radius: 5px; background: #fff; box-shadow: 0 0 0 1px var(--outline); padding: 9px 7px; display: flex; flex-direction: column; gap: 5px; }
+  .ill .mp i { display: block; height: 3px; border-radius: 2px; background: #C6CBCD; }
+  .ill .mp i:first-child { background: var(--accent); width: 60%; }
+  .erric { width: 56px; height: 56px; border-radius: 50%; background: var(--err-tint); color: var(--err); display: grid; place-items: center; }
+
+  .flow { display: grid; grid-template-columns: 330px 1fr; gap: 40px; margin-top: 34px; align-items: center; }
+  .flow ul { list-style: none; display: flex; flex-direction: column; gap: 16px; }
+  .flow li { font-size: 14px; line-height: 1.55; color: #2F4345; }
+  .flow li b { display: block; font-size: 14.5px; color: #0F1C1E; }
+  .steps { display: flex; align-items: flex-start; justify-content: space-between; }
+  .step { width: 136px; }
+  .step .sc { width: 136px; height: 288px; }
+  .step .sc > div { width: 376px; height: 796px; transform: scale(.362); transform-origin: 0 0; }
+  .step .lab { display: flex; align-items: center; gap: 9px; margin-top: 14px; font-size: 13.5px; font-weight: 600; }
+  .step .lab i { width: 24px; height: 24px; border-radius: 8px; background: #0E6B73; color: #fff; display: grid; place-items: center; font-style: normal; font-size: 12.5px; }
+  .arrow { align-self: center; margin-top: -40px; color: #7F9496; }
+  .navmap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 30px; }
+  .navmap div { border-radius: 20px; background: #fff; box-shadow: inset 0 0 0 1px #D0DBD9; padding: 18px 20px; font-size: 13px; line-height: 1.55; color: #2F4345; }
+  .navmap b { display: block; font-size: 14.5px; color: #0F1C1E; margin-bottom: 4px; }
+
+  .rtl { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 34px; }
+  .rtl > div { border-radius: 28px; background: #fff; box-shadow: inset 0 0 0 1px #D0DBD9; padding: 26px 28px; }
+  .mir { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 14px; }
+  .mir div { display: flex; flex-direction: column; align-items: center; gap: 10px; font-size: 12px; color: #4A5E60; }
+  .mir .pair { display: flex; flex-direction: row; gap: 8px; align-items: center; }
+  .mir .pair span { width: 46px; height: 46px; border-radius: 14px; background: #F2F5F4; display: grid; place-items: center; color: #0F1C1E; }
+  .mir .pair span[dir=rtl] { background: #D6EAEB; color: #0A4C52; }
+  .bidi { margin-top: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .bidi p { padding: 12px 14px; border-radius: 14px; background: #F2F5F4; font-size: 16px; direction: rtl; text-align: start; line-height: 1.8; }
+  .bidi small { display: block; font-size: 12px; color: #4A5E60; direction: ltr; margin-bottom: 3px; }
+  .bidi .bad { background: #F8DDD9; }
+  .mo { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 30px; }
+  .mo div { border-radius: 20px; background: #fff; box-shadow: inset 0 0 0 1px #D0DBD9; padding: 18px 20px; font-size: 13px; line-height: 1.55; color: #2F4345; }
+  .mo b { display: block; font-size: 14.5px; color: #0F1C1E; margin-bottom: 4px; }
+  .scales { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 28px; margin-top: 34px; }
+  .scales > div { border-radius: 28px; background: #fff; box-shadow: inset 0 0 0 1px #D0DBD9; padding: 26px 28px; }
+  .sp { display: flex; align-items: flex-end; gap: 14px; margin-top: 18px; }
+  .sp div { display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 11.5px; color: #4A5E60; }
+  .sp i { display: block; background: #0E6B73; border-radius: 3px; }
+  .rd { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+  .rd div { display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 11.5px; color: #4A5E60; }
+  .rd i { display: block; width: 52px; height: 52px; background: #D6EAEB; box-shadow: inset 0 0 0 1.5px #0E6B73; }
+  .el { display: flex; flex-direction: column; gap: 14px; margin-top: 18px; }
+  .el div { display: flex; align-items: center; justify-content: space-between; font-size: 12.5px; color: #3F5456; background: #F2F5F4; padding: 12px 14px; border-radius: 16px; }
+  .el i { display: block; width: 130px; height: 38px; border-radius: 12px; background: #fff; }
+  .foot-n { margin-top: 70px; padding-top: 22px; border-top: 1px solid #C9D4D3; font-size: 12.5px; color: #4A5E60; line-height: 1.6; max-width: 760px; }
+</style>
+</head>
+<body>
+<main class="ov" id="ov"></main>
+<script src="tokens/tokens.js"></script>
+<script src="assets/icons.js"></script>
+<script src="assets/docart.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/screens.js"></script>
+<script>
+(function () {
+  const D = Doxora;
+  const lum = function (h) { const c = [1, 3, 5].map(function (i) { return parseInt(h.substr(i, 2), 16) / 255; }).map(function (v) { return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
+  const cr = function (a, b) { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+  const grade = function (r) { return r >= 7 ? 'AAA' : r >= 4.5 ? 'AA' : r >= 3 ? 'UI' : 'fail'; };
+
+  /* ---------- gallery ---------- */
+  const G = [['home', 0, 'Home', 'Scan first, tools and recents below'], ['scanner', 0, 'Scanner', 'Edge detection and auto-capture'], ['editor', 0, 'Editing', 'Crop, perspective, enhance, reorder'],
+    ['tools', 1, 'PDF tools', 'Four groups, one flow per tool'], ['library', 1, 'Library', 'Search inside documents'], ['ocr', 2, 'OCR', 'Per-paragraph text direction']];
+  const gallery = G.map(function (g) {
+    return '<a class="gitem" href="' + g[0] + '.html"><div class="gscale"><div class="gin">' + D.render(g[0], g[1]) + '</div></div><b>' + g[2] + '</b><span>' + g[3] + '</span></a>';
+  }).join('');
+
+  /* ---------- brand ---------- */
+  const adaptive = function (s) { return mark(s, { bg: 'transparent' }); };
+  const brand =
+    '<div class="tile t-paper"><div class="lockup">' + mark(72) + '<span>Doxora</span></div><div class="row-ic" style="margin-top:34px">' +
+    '<div class="squi">' + adaptive(60) + '</div><div class="circ">' + adaptive(60) + '</div>' +
+    '<div class="themed">' + mark(58, { mono: true, fg: '#0A4C52' }) + '</div></div>' +
+    '<small style="color:#2F4345;margin-top:22px">Launcher icon on squircle and circle masks, and the monochrome version Android tints from the wallpaper. The mark is the scan frame with one highlighter bar.</small></div>' +
+    '<div class="tile t-ink"><div class="lockup">' + mark(56) + '<span style="font-size:28px">Doxora</span></div>' +
+    '<div style="margin:26px 0"><svg width="100%" height="120" viewBox="0 0 300 120">' + quadSVG([[30, 16], [262, 8], [276, 104], [16, 112]], { len: 22 }) + '</svg></div>' +
+    '<small>On dark, amber carries the identity. It is reserved for what the app has found: page edges, search matches and the scan trigger.</small></div>' +
+    '<div class="tile t-petrol"><div style="position:relative;height:118px;border-radius:18px"><i class="br a" style="position:absolute;top:0;left:0;width:30px;height:30px;border:0 solid rgba(255,255,255,.55);border-top-width:3px;border-left-width:3px;border-top-left-radius:12px"></i><i style="position:absolute;top:0;right:0;width:30px;height:30px;border:0 solid rgba(255,255,255,.55);border-top-width:3px;border-right-width:3px;border-top-right-radius:12px"></i><i style="position:absolute;bottom:0;right:0;width:30px;height:30px;border:0 solid rgba(255,255,255,.55);border-bottom-width:3px;border-right-width:3px;border-bottom-right-radius:12px"></i><i style="position:absolute;bottom:0;left:0;width:30px;height:30px;border:0 solid rgba(255,255,255,.55);border-bottom-width:3px;border-left-width:3px;border-bottom-left-radius:12px"></i>' +
+    '<div style="position:absolute;inset:0;display:grid;place-items:center"><div style="width:64px;height:64px;border-radius:22px;background:#F7BD2F;color:#2A1D00;display:grid;place-items:center">' + I('scan', { size: 30 }) + '</div></div></div>' +
+    '<small style="margin-top:26px">Petrol is the working colour: actions, selection and links. The mark is the same frame with a D-shaped back, and one highlighter bar.</small></div>';
+
+  /* ---------- palette ---------- */
+  const PL = [['Paper', '#F2F5F4', 'Screen ground'], ['Surface', '#FFFFFF', 'Lists, fields, sheets'], ['Ink', '#0F1C1E', 'Primary text'], ['Ink 2', '#4A5E60', 'Secondary text'],
+    ['Petrol', '#0E6B73', 'Actions, selection'], ['Petrol tint', '#D6EAEB', 'Tonal buttons, active tab'], ['Marker', '#F7BD2F', 'Found, scan, matches'], ['Signal red', '#C0392F', 'Destructive only']];
+  const PD = [['Ink ground', '#0A1214', 'Screen ground'], ['Surface', '#111C1F', 'Lists, fields, sheets'], ['Mist', '#E7F0EF', 'Primary text'], ['Mist 2', '#A3B7B8', 'Secondary text'],
+    ['Petrol light', '#5BC4CC', 'Actions, selection'], ['Petrol deep', '#12383D', 'Tonal buttons, active tab'], ['Marker', '#F7BD2F', 'Found, scan, matches'], ['Coral', '#FF8A80', 'Destructive only']];
+  const sw = function (arr, text) {
+    return '<div class="sw-grid">' + arr.map(function (c) {
+      const fg = lum(c[1]) > .45 ? '#0F1C1E' : '#fff';
+      return '<div class="swc"><i style="background:' + c[1] + '"></i><div style="background:' + (text === 'dark' ? '#0F1C1E' : '#fff') + ';color:' + (text === 'dark' ? '#E7F0EF' : '#0F1C1E') + '"><b>' + c[0] + '</b><em>' + c[1] + '</em><br><span style="opacity:.7">' + c[2] + '</span></div></div>';
+    }).join('') + '</div>';
+  };
+  const pair = function (fg, bg, label, ch) {
+    const r = cr(fg, bg);
+    return '<div><i style="background:' + bg + ';color:' + fg + '">' + (ch || 'Aa') + '</i><span>' + label + ' <b>' + r.toFixed(1) + ':1</b> ' + grade(r) + '</span></div>';
+  };
+  const palette =
+    '<div style="background:#fff;box-shadow:inset 0 0 0 1px #D0DBD9"><h3>Light</h3>' + sw(PL, 'light') + '<div class="pairs">' +
+    pair('#0F1C1E', '#F2F5F4', 'Ink on paper') + pair('#4A5E60', '#F2F5F4', 'Ink 2 on paper') + pair('#FFFFFF', '#0E6B73', 'White on petrol') + pair('#0A4C52', '#D6EAEB', 'On tint') + pair('#2A1D00', '#F7BD2F', 'Ink on marker') + pair('#0E6B73', '#F2F5F4', 'Petrol links') + '</div></div>' +
+    '<div style="background:#0A1214;color:#E7F0EF"><h3>Dark</h3>' + sw(PD, 'dark') + '<div class="pairs">' +
+    pair('#E7F0EF', '#0A1214', 'Mist on ink') + pair('#A3B7B8', '#0A1214', 'Mist 2 on ink') + pair('#00282C', '#5BC4CC', 'On petrol light') + pair('#BDEBEE', '#12383D', 'On tint') + pair('#2A1D00', '#F7BD2F', 'Ink on marker') + pair('#5BC4CC', '#0A1214', 'Petrol links') + '</div></div>';
+
+  /* ---------- type ---------- */
+  const SC = [['Display', 29, 600, 'Files', 'Dosyalar', 'الملفات'], ['Title', 20, 600, 'Edit scan', 'Taramayı düzenle', 'تعديل المسح'], ['Heading', 16, 600, 'Recent', 'Son belgeler', 'الأخيرة'],
+    ['Body', 14.5, 400, 'Rental agreement', 'Kira sözleşmesi', 'عقد الإيجار'], ['Label', 13.5, 500, 'Merge PDFs', 'PDF\'leri birleştir', 'دمج ملفات PDF'], ['Caption', 12, 400, '6 pages, 2.1 MB', '6 sayfa, 2,1 MB', '6 صفحات']];
+  const scale = SC.map(function (r) {
+    return '<div class="sc-r"><small>' + r[0] + ' ' + r[1] + '</small><div><span style="font-size:' + r[1] + 'px;font-weight:' + r[2] + '">' + r[3] + '</span><span style="font-size:' + r[1] + 'px;font-weight:' + r[2] + '">' + r[4] + '</span><span class="ar" style="font-size:' + (r[1] + 1) + 'px;font-weight:' + r[2] + '">' + r[5] + '</span></div></div>';
+  }).join('');
+
+  /* ---------- icons ---------- */
+  const MIRROR = { back: 1, chev: 1 };
+  const icons = Object.keys(ICONS).map(function (k) { return '<div class="ic-c' + (MIRROR[k] ? ' m' : '') + '">' + I(k, { size: 28 }) + '<span>' + k + '</span></div>'; }).join('');
+
+  /* ---------- components ---------- */
+  function panel(T) {
+    const lang = 'en';
+    return '<div class="panel theme-' + T + '" dir="ltr" lang="en">' +
+      '<div><h4>Buttons</h4><div class="rowf"><div class="btn btn-primary">' + I('download', { size: 20 }) + 'Save as PDF</div><div class="btn btn-tonal">' + I('share', { size: 20 }) + 'Share</div><div class="btn btn-text">Cancel</div><div class="btn off">Merge</div></div></div>' +
+      '<div><h4>Search, filter, segment</h4><div class="search">' + I('search', { size: 22 }) + '<span>Search names and document text</span></div>' +
+      '<div class="chips" style="margin-top:12px"><div class="chip on">' + I('check', { size: 16 }) + 'PDF</div><div class="chip">Images</div><div class="chip">Scans</div><div class="chip">Last 7 days</div></div>' +
+      '<div class="seg" style="margin-top:12px"><span>Light</span><span class="on">Balanced</span><span>Strong</span></div></div>' +
+      '<div><h4>Document row</h4>' + D.lrow('en', 'contract') + D.lrow('en', 'invoice') + '</div>' +
+      '<div><h4>Controls</h4><div class="sw-row"><span>Remove shadows</span><i class="sw on"></i></div><div class="sl-row"><span>Contrast</span><div class="sl"><i style="width:64%"></i><b style="inset-inline-start:64%"></b></div><em>+24</em></div></div>' +
+      '<div><h4>Progress and loading</h4><div class="prog"><div class="ph"><b>Processing page 3 of 12</b><span>Cancel</span></div><div class="bar"><i></i></div></div>' +
+      '<div class="sk" style="margin-top:18px"><i style="width:48px;height:64px"></i><div style="flex:1"><i style="height:12px;width:62%;margin-bottom:9px"></i><i style="height:10px;width:38%"></i></div></div></div>' +
+      '<div><h4>Feedback</h4><div class="snack">' + I('checkCircle', { size: 22 }) + 'Saved to Files<b>Share</b></div></div>' +
+      '<div><h4>Dialog, for permanent deletes only</h4><div class="dlg"><h5>Delete 2 files permanently?</h5><p>They will be removed from this phone. This cannot be undone.</p><div class="acts"><div class="btn btn-text">Cancel</div><div class="btn danger">Delete</div></div></div></div>' +
+      '<div><h4>Bottom sheet</h4><div class="sheetx"><div class="grabber"></div><div class="sh-t">Share as</div><div class="sh-r"><i>' + I('file', { size: 20 }) + '</i>PDF document</div><div class="sh-r"><i>' + I('image', { size: 20 }) + '</i>Images</div><div class="sh-r"><i>' + I('ocr', { size: 20 }) + '</i>Text only</div></div></div>' +
+      '<div><h4>Empty and error</h4><div class="states"><div class="state"><div class="ill">' + brackets(92, 'currentColor', 4) + '<div class="mp"><i></i><i></i><i></i></div></div><b>No documents yet</b><span>Scan a page or import a PDF to start.</span><div class="btn btn-primary">' + I('scan', { size: 20 }) + 'Scan document</div></div>' +
+      '<div class="state"><div class="erric">' + I('alert', { size: 26 }) + '</div><b>Can\'t open this PDF</b><span>It is protected with a password.</span><div class="btn btn-tonal">Enter password</div></div></div></div>' +
+      '</div>';
+  }
+
+  /* ---------- flow ---------- */
+  const ph = function (html, L, T, o) { return D.phone(html, L, T, o); };
+  const stepPhones = [
+    ph(D.SCREENS.home('en', 'light'), 'en', 'light'),
+    ph(D.SCREENS.scanner('en', 'dark', 'detected'), 'en', 'dark', { sb: '#fff', gp: '#fff' }),
+    ph(D.SCREENS.editor('en', 'light', 'crop'), 'en', 'light'),
+    ph(D.SCREENS.editor('en', 'light', 'pages'), 'en', 'light')];
+  const stepLabels = ['Scan', 'Shutter', 'Done', 'Save'];
+  const arrow = '<svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  const steps = stepPhones.map(function (h, i) {
+    return (i ? arrow : '') + '<div class="step"><div class="sc"><div>' + h + '</div></div><div class="lab"><i>' + (i + 1) + '</i>' + stepLabels[i] + '</div></div>';
+  }).join('');
+
+  /* ---------- RTL ---------- */
+  const mir = [['back', 'Back', 1], ['chev', 'Forward', 1], ['camera', 'Camera', 0], ['rotate', 'Rotate', 0], ['check', 'Confirm', 0]].map(function (x) {
+    return '<div><div class="pair"><span dir="ltr">' + I(x[0], { size: 24, cls: x[2] ? 'dir' : '' }) + '</span><span dir="rtl">' + I(x[0], { size: 24, cls: x[2] ? 'dir' : '' }) + '</span></div>' + x[1] + '<small style="color:' + (x[2] ? '#0E6B73' : '#7F9496') + ';font-weight:600">' + (x[2] ? 'mirrors' : 'stays') + '</small></div>';
+  }).join('');
+
+  /* ---------- scales ---------- */
+  const sp = [4, 8, 12, 16, 24, 32, 48].map(function (n) { return '<div><i style="width:' + n + 'px;height:' + n + 'px"></i>' + n + '</div>'; }).join('');
+  const rd = [[6, 'thumb'], [12, 'tile'], [16, 'button'], [20, 'group'], [28, 'sheet'], [26, 'hero'], [999, 'pill']].map(function (r) { return '<div><i style="border-radius:' + (r[0] === 999 ? 26 : r[0]) + 'px"></i>' + r[1] + ' ' + (r[0] === 999 ? 'full' : r[0]) + '</div>'; }).join('');
+
+  document.getElementById('ov').innerHTML =
+    '<header class="ov-head"><div class="ov-id">' + mark(76) + '<div><h1>Doxora</h1><p>Smart Document &amp; PDF Assistant</p></div></div>' + D.navLinks('index') + '</header>' +
+    '<p class="lede">Design direction for the Android app: a private, offline-first scanner and PDF workbench that treats Arabic, Turkish and English as equals. These are static previews built in HTML and SVG. They are design artifacts, not application code. Each screen is shown in light and dark and in all three languages; the camera chrome stays dark in both themes, by design.</p>' +
+    '<section class="sec"><h2>Six screens</h2><p>Open any screen for the full set of states. One dominant action per screen, plain rows instead of card grids, and the interface language never decides how a document is read.</p><div class="shots">' + gallery + '</div></section>' +
+    '<section class="sec"><h2>Identity: the scan frame</h2><p>Four corner brackets are the one idea the whole product is built from. They are the icon, the frame around the primary action, the detection overlay on the camera, and the empty-state illustration.</p><div class="brand-grid">' + brand + '</div></section>' +
+    '<section class="sec"><h2>Colour</h2><p>A deep petrol for work, a marker yellow for what the app has found, and cool neutrals tinted toward the brand. Text pairs are computed here, not asserted.</p><div class="pal">' + palette + '</div></section>' +
+    '<section class="sec"><h2>Typography</h2><p>Readex Pro, one variable family designed with matching Latin and Arabic letterforms, so Turkish and English never look like guests in an Arabic interface. Bundled in the app; nothing is downloaded at runtime.</p>' +
+    '<div class="type"><div class="specimen"><div class="big">Doxora</div><div class="tr">İstanbul, ığ şç öü ₺ 4.280,00</div><div class="ar">مساعد المستندات الذكي</div><div class="wts"><span style="font-weight:300">Light</span><span style="font-weight:400">Regular</span><span style="font-weight:500">Medium</span><span style="font-weight:600">Semibold</span><span style="font-weight:700">Bold</span></div><div class="gl">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789 İıĞğŞşÇçÖöÜü</div></div>' +
+    '<div class="scale">' + scale + '</div></div>' +
+    '<div class="rules"><div><b>Arabic is set, not translated</b>Line height 1.55 to 1.95 against 1.4 for Latin, one size step up, no letter-spacing, no uppercase, no italics.</div><div><b>Numerals stay Western</b>0 to 9 everywhere, matching file names and printed documents. Arabic-Indic digits can be an opt-in setting later.</div><div><b>Turkish casing is locale-aware</b>i becomes İ and ı becomes I. Plain uppercasing would break names and search.</div></div></section>' +
+    '<section class="sec"><h2>Iconography</h2><p>One custom set on a 24 px grid: 1.75 px stroke, round caps and joins, outlined by default and tonally filled when active. Glyphs marked "mirrors" flip in right-to-left layouts.</p><div class="icons"><div class="ig">' + icons + '</div><div class="ic-note"><span>24 px grid, 1.75 px stroke</span><span>Tap target 48 px around every icon</span><span>Active state fills with 22% of the icon colour</span></div></div></section>' +
+    '<section class="sec"><h2>Components, light and dark</h2><p>The same set in both themes. Dialogs are kept for permanent deletes; everything else is a sheet or an inline state, and ordinary deletes use undo.</p><div class="comp">' + panel('light') + panel('dark') + '</div></section>' +
+    '<section class="sec"><h2>Navigation and the four-tap scan</h2><p>Scanning is an action, not a destination, so it is never a tab. Home, Tools and Files are the three places people actually go.</p>' +
+    '<div class="flow"><ul><li><b>Scan to saved PDF in four taps</b>Defaults carry the work: auto-detected edges, the Auto filter, an automatic file name. Rename afterwards, from the confirmation.</li><li><b>Auto-capture</b>The shutter ring fills while the page holds still. Hands-free capture also serves people who cannot aim the shutter.</li></ul><div class="steps">' + steps + '</div></div>' +
+    '<div class="navmap"><div><b>Home</b>Scan first, then tools and recent documents. The Scan button follows you to Files as a floating action.</div><div><b>Tools</b>Nine tools in four groups. Each opens one single-purpose flow and returns the result to Files.</div><div><b>Files</b>Browse by date, search names and the text inside documents, select several to merge or share.</div></div></section>' +
+    '<section class="sec"><h2>Right-to-left</h2><p>Layout direction follows the interface language. Document content never does: paper stays physical, and each OCR paragraph takes its own direction from its text.</p>' +
+    '<div class="rtl"><div><h3>What mirrors</h3><p style="font-size:13px;color:#3F5456;margin-top:4px;line-height:1.5">Navigation, lists, sliders, page order and reading order flip. Left of each pair is left-to-right; right is right-to-left.</p><div class="mir">' + mir + '</div></div>' +
+    '<div><h3>Mixed Arabic and Latin</h3><p style="font-size:13px;color:#3F5456;margin-top:4px;line-height:1.5">File names, sizes and numbers are wrapped as isolated left-to-right runs, so a size never reads as "MB 5.8".</p><div class="bidi"><p class="bad"><small>Without isolation: the unit jumps in front of the number</small>حجم الملف 5.8 MB</p><p><small>With isolation: number and unit stay one run</small>حجم الملف <bdi dir="ltr">5.8 MB</bdi></p></div></div></div></section>' +
+    '<section class="sec"><h2>Shape, space and motion</h2><p>A 4-point grid, a small set of radii with a job each, and depth that is mostly tonal. Shadows are reserved for what floats.</p>' +
+    '<div class="scales"><div><h3>Spacing</h3><div class="sp">' + sp + '</div><p style="margin-top:26px;font-size:13px;line-height:1.6;color:#3F5456">Screen gutter 16, or 20 from 600 dp. Related items sit 8 to 12 apart, groups 24. Touch targets are never below 48.</p></div><div><h3>Radius</h3><div class="rd">' + rd + '</div></div><div><h3>Elevation</h3><div class="el"><div>Flat, 1 px outline<i style="box-shadow:inset 0 0 0 1px #D0DBD9"></i></div><div>Floating, sheets and FAB<i style="box-shadow:0 10px 28px rgba(15,28,30,.2),0 2px 6px rgba(15,28,30,.1)"></i></div></div></div></div>' +
+    '<div class="mo"><div><b>Answer the touch</b>150 to 250 ms, ease-out. Motion shows what changed: a thumbnail flying into the stack, a row lifting while dragged.</div><div><b>One moment per screen</b>The detection quad snapping to the page edges. Everything else stays still.</div><div><b>Direction follows reading</b>Slides and sheets mirror in right-to-left. Camera and document pixels never do.</div><div><b>Respect reduce-motion</b>Transitions become cross-fades. Progress stays determinate wherever the work is measurable.</div></div></section>' +
+    '<p class="foot-n">All documents, names, amounts and addresses on these screens are synthetic demonstration content. Readex Pro loads from Google Fonts for these previews; the shipped app bundles it. Colour values and sizes are starting points to validate on a physical device in both themes.</p>';
+  document.documentElement.dataset.h = document.documentElement.scrollHeight;
+  addEventListener('load', function () { document.documentElement.dataset.h = document.documentElement.scrollHeight; });
+})();
+</script>
+</body>
+</html>
+
+
+
+
+
