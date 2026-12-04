@@ -4,11 +4,11 @@
 
 | Field | Value |
 |---|---|
-| Document version | 1.0.7 (phase structure approved 2026-12-03; budgets and thresholds marked **proposed** remain proposed) |
+| Document version | 1.0.8 (phase structure approved 2026-12-03; budgets and thresholds marked **proposed** remain proposed) |
 | Last updated | 2026-12-04 |
-| Current phase | Phase 0, Project safety and baseline: in progress (P0-T1 to P0-T5, P0-T7 and P0-T8 done; P0-T6 remains) |
-| Current task | P0-T8, Local check script: **done**, tested (record under Phase 0; commit hash recorded in the next update). Waiting for your approval of the next task. |
-| Next task | Not yet chosen. Remaining Phase 0 task: P0-T6 (private remote; needs your choice of host). Or P1-T1, Language foundation (scope approved on 2026-12-03, see Phase 1). |
+| Current phase | Phase 0, Project safety and baseline: all tasks (P0-T1 to P0-T8) and acceptance criteria met; awaiting your approval to close |
+| Current task | P0-T6, Off-machine backup: **done**, verified by a fresh clone from GitHub (record under Phase 0; commit hash recorded in the next update). Waiting for your approval to close Phase 0. |
+| Next task | Not yet chosen. Phase 0 is ready to close. Then P1-T1, Language foundation (scope approved on 2026-12-03, see Phase 1), when you approve. |
 | Reference device | TECNO CM5 (retail name CAMON 40), Android 16 (API 36), arm64-v8a, about 7.5 GiB RAM, 4 KB memory pages. Verified over `adb` and `flutter devices` on 2026-12-04. |
 | Released versions | None |
 
@@ -229,7 +229,7 @@ Verified from the repository, the toolchain and the connected environment on **2
 | Backend | A Python package skeleton of 18 empty `__init__.py` files (`api/v1/endpoints`, `core`, `models`, `ocr/{engines,extractors,languages}`, `processing/{image,pdf,scanner}`, `repositories`, `schemas`, `services`, `utils`). No `requirements.txt`, no `pyproject.toml`, no `main.py`. The virtual environment contains only `pip`. `backend/tests/` is empty. | `backend/` |
 | Documentation | `docs/ARCHITECTURE.md` is a short pointer to this roadmap and the decision records; `docs/decisions/0000-template.md` is the decision record template (both added by P0-T5) | `docs/` |
 | Design assets | Approved identity and motion system as HTML boards and PNG exports; 105-check token verification passing; 15 logo SVG sources (1 withdrawn proposal archived) | `design-preview/` |
-| Version control | Git 2.55.0. Repository initialised on branch `main`. **Initial commit contains the 228 baseline files plus this roadmap.** A repository-local author identity was set on 2026-12-03; global Git configuration is unchanged. A root `.gitignore` covers Flutter, Dart, Python, Android, signing material and secrets. A root `.gitattributes` sets the LF line-ending policy (P0-T4). | `git status`, `.gitignore`, `.gitattributes` |
+| Version control | Git 2.55.0. Branch `main`, backed up to a private GitHub repository `Doxora` (remote `origin`, verified by a fresh clone on 2026-12-04). **Initial commit `7f489d0` contains the 228 baseline files plus this roadmap.** A repository-local author identity was set on 2026-12-03; global Git configuration is unchanged. A root `.gitignore` covers Flutter, Dart, Python, Android, signing material and secrets. A root `.gitattributes` sets the LF line-ending policy (P0-T4). | `git status`, `.gitignore`, `.gitattributes` |
 
 ### 6.2 Toolchain and environment
 
@@ -463,6 +463,7 @@ Backend tasks use `ruff format --check`, `ruff check` and `pytest`. `tools/check
 - Milestones are tagged: `m1-foundation`, `m2-decisions`, `m3-mvp-alpha`, `m4-beta`, `v1.0.0`.
 - Secrets, keystores, `.env` files and local properties are never committed (enforced by `.gitignore`, verified by a scan in Phase 0).
 - No force-push, no history rewriting, once a remote exists.
+- The private GitHub repository `Doxora` (remote `origin`) is the off-machine backup. Commits are pushed with a plain `git push` only after you approve them, and the repository stays private; making it public needs your explicit approval and a review of the history (see the P0-T6 record).
 
 ### 9.5 Decision records
 
@@ -541,7 +542,7 @@ Every phase lists the same nine items. Acceptance criteria are numbered (for exa
 
 | | |
 |---|---|
-| Status | **In progress.** Initial commit `7f489d0` on `main` (baseline plus roadmap, repository-local identity); fresh-clone build verified (P0-T2); line-ending policy added in `d5da8fe` (P0-T4); decision-record template and architecture pointer added (P0-T5); reference device verified (P0-T7); local check script added (P0-T8); only P0-T6 remains. |
+| Status | **All tasks and acceptance criteria met; awaiting your approval to close.** Initial commit `7f489d0` (baseline plus roadmap, repository-local identity); fresh-clone build verified (P0-T2); line-ending policy `d5da8fe` (P0-T4); decision-record template and architecture pointer `ad9bb54` (P0-T5); off-machine backup on a private GitHub remote (P0-T6); reference device verified `84dbd8f` (P0-T7); local check script `5762808` (P0-T8). |
 | Size | S |
 | Depends on | Nothing |
 
@@ -555,10 +556,10 @@ Every phase lists the same nine items. Acceptance criteria are numbered (for exa
 | P0-T2 | Fresh-clone verification: clone to a temporary folder, then `flutter pub get`, `flutter analyze`, `flutter test`, `flutter build apk --debug`. Proves Gradle wrapper files (ignored by the Flutter template) regenerate and nothing required was left out | Done 2026-12-03: all four commands exit 0 (record below) |
 | P0-T3 | Include this roadmap in the initial commit (approved 2026-12-03, replaces the earlier plan for a second commit) | Done with P0-T1 |
 | P0-T4 | Decide the line-ending policy and add a root `.gitattributes` (system config sets `core.autocrlf=true`) | Done 2026-12-03, commit `d5da8fe` (D-03 decided; record below) |
-| P0-T5 | Add `docs/decisions/0000-template.md` and turn `docs/ARCHITECTURE.md` into a short pointer to section 8 | Done 2026-12-04 (record below) |
-| P0-T6 | Choose and configure a private remote for off-machine backup (D-01); push | Proposed |
-| P0-T7 | Reference-device readiness: connect the TECNO CM5 with USB debugging, confirm `flutter devices` lists it, record model, Android version, ABI and RAM; decide on a second test device or emulator (D-27) | Done 2026-12-04 for the device record (below); D-27 stays OPEN |
-| P0-T8 | Add a local check script (`tools/check.ps1`) that runs the standard verification for mobile and backend | Done 2026-12-04 (record below) |
+| P0-T5 | Add `docs/decisions/0000-template.md` and turn `docs/ARCHITECTURE.md` into a short pointer to section 8 | Done 2026-12-04, commit `ad9bb54` (record below) |
+| P0-T6 | Choose and configure a private remote for off-machine backup (D-01); push | Done 2026-12-04: private GitHub repository `Doxora`, verified by a fresh clone (record below) |
+| P0-T7 | Reference-device readiness: connect the TECNO CM5 with USB debugging, confirm `flutter devices` lists it, record model, Android version, ABI and RAM; decide on a second test device or emulator (D-27) | Done 2026-12-04, commit `84dbd8f`, for the device record (below); D-27 stays OPEN |
+| P0-T8 | Add a local check script (`tools/check.ps1`) that runs the standard verification for mobile and backend | Done 2026-12-04, commit `5762808` (record below) |
 
 **Technical implementation details.** Plain Git. First commit message: "Initial commit: untouched Flutter starter app, backend skeleton, docs and design-preview assets", with the attribution line. The Gradle wrapper (`gradlew`, `gradlew.bat`, `gradle-wrapper.jar`) is ignored by the Flutter template and regenerated by the tooling; the pinned version in `gradle-wrapper.properties` is tracked. The empty `backend/tests/` directory cannot be tracked by Git; a placeholder file is added only when backend work begins.
 
@@ -667,6 +668,26 @@ Notes:
 3. The script runs under `-ExecutionPolicy Bypass` for its own process only; no system or user policy was changed.
 4. After the tests, `git status` shows no change under `mobile/` or `backend/`. The injected file existed only in a throwaway clone.
 5. Temporary directories, all kept: `dx-p0t8c` (clone with the injected file) and `dx-p0t8-backend` (stub and mini-repo tests), in addition to those listed under P0-T4.
+
+**Verification record, P0-T6 (2026-12-04).** The backup is a private GitHub repository named `Doxora`, added as remote `origin` over HTTPS. It was created empty with `gh repo create --private`, with no README, licence or generated files. `gh` was already authenticated; no credential was typed or pasted into chat, and global Git configuration is unchanged. The push was a plain `git push -u origin main`: no force, no history rewrite. The three task commits were built from exact roadmap snapshots, and the final working tree was proven byte-identical (SHA-256) to the files before they were split.
+
+| Check | Result |
+|---|---|
+| Review before pushing | 6 commits, 232 tracked files. No forbidden path in any commit (`.venv`, builds, `local.properties`, keystores, `.env`, signing files, APKs, caches). Secret-pattern scan of every commit: 0 matches. The `mobile/`, `backend/` and `design-preview/` trees were identical before and after the three task commits. Largest file about 3 MB. |
+| Commits uploaded | `7f489d0`, `86f63e8`, `d5da8fe` (existing, unchanged), then `ad9bb54` (P0-T5, 3 files), `84dbd8f` (P0-T7, 1 file), `5762808` (P0-T8, 2 files). |
+| Push | Exit 0, `[new branch] main -> main`, tracking set; `main` level with `origin/main`. |
+| Remote HEAD against local HEAD | Both `5762808dd0bafcad342983904f158e4a99ceb259`. GitHub lists 6 commits on `main` and the same tree hash as local. |
+| Visibility | `PRIVATE` (`isPrivate: true`) before and after the push. |
+| Fresh clone from GitHub | Same `HEAD` and tree hash; `git ls-tree -r` identical to local (232 paths, identical blob hashes); `git fsck --full` clean; no ignored or excluded folder present; text files LF as set by P0-T4. |
+
+Notes:
+
+1. **P0-AC4 and P0-AC5 are met.** The scans covered every commit, not only the current tree. With P0-AC1 to AC3 and AC6, all Phase 0 acceptance criteria are met; Phase 0 closes on your approval.
+2. **Accepted disclosures in the history.** Commit metadata contains the author email, and the P0-T2 record (commit `86f63e8`) contains a Windows temporary path with the user name. You accepted this on 2026-12-04 on the condition that the repository stays private. History is not rewritten once a remote exists (section 9.4). Revisit this before the repository is ever made public.
+3. No token, device serial or credential appears in any committed file.
+4. Push authentication used the system's Git Credential Manager; no credential helper was added to the configuration.
+5. This roadmap update (1.0.8) is not committed, so it is not on GitHub yet.
+6. Temporary directory, kept: `dx-p0t6clone` (the fresh clone from GitHub), in addition to those listed above.
 
 ---
 
@@ -1441,7 +1462,7 @@ Every row is OPEN until a decision record exists in `docs/decisions/`.
 
 | ID | Decision | Options | How it will be decided | Needed by |
 |---|---|---|---|---|
-| D-01 | Git author identity (**DECIDED 2026-12-03**, repository-local), off-machine backup (OPEN), hosted CI (OPEN) | Private remote host; local scripts or hosted CI | Your choice | Phase 0 |
+| D-01 | Git author identity (**DECIDED 2026-12-03**, repository-local), off-machine backup (**DECIDED 2026-12-04**: private GitHub repository `Doxora`, remote `origin`), hosted CI (OPEN) | Hosted CI, or local scripts only (`tools/check.ps1`) | Your choice | Phase 0 |
 | D-02 | Branch and commit workflow | As in section 9.4 | Your approval | Phase 0 |
 | D-03 | Line endings | **DECIDED 2026-12-03.** Root `.gitattributes` with `* text=auto eol=lf`, CRLF for `.bat` and `.cmd`, explicit binary types; `core.autocrlf` untouched; existing files not normalized. Evidence: P0-T2 (seven files flagged in a CRLF checkout) and P0-T4 (clean with the policy). Decision record still to be written (`docs/decisions/` and its template exist since P0-T5). | Your approval (given) | Phase 0 |
 | D-04 | Application ID | For example a reverse-domain name you control; permanent after publication | Your input | Phase 2 |
@@ -1550,7 +1571,7 @@ Native Android libraries (OpenCV, a Tesseract binding, a PDFBox port, ONNX Runti
 | R9 | Arabic or Turkish copy errors reach users | Medium | Medium | Native review (D-30); store text review | 1, 11 |
 | R10 | Data loss from file and database inconsistency | Low | High | Write order, reconciliation at start-up, tests, no destructive edits | 5 |
 | R11 | Scope creep (organising, intelligence, backend) | High | Medium | One task at a time; deferrals recorded; gates | Every phase |
-| R12 | Loss of the only copy of the project | Medium | High | Commit now; private remote (D-01) | 0 |
+| R12 | Loss of the only copy of the project | Medium | High | Done in P0-T6: commits on a private GitHub remote, verified by a fresh clone. Keep pushing after every approved task. | 0 |
 | R13 | Design drift between previews and app | Medium | Medium | One token source; parity and guard tests | 2 |
 | R14 | Business model decided late changes permissions or disclosures | Medium | Medium | Decide D-23 before Phase 11 | 11 |
 
@@ -1617,6 +1638,7 @@ Consequences: (what becomes easier, what becomes harder, what to watch)
 | 2026-12-03 | Line-ending policy: `git add --renormalize .` changes no tracked file; a fresh LF checkout stays clean after `flutter pub get` | Temporary clones, `git add --renormalize`, `git check-attr` (Phase 0 record) |
 | 2026-12-04 | Reference device identity and capabilities: model, Android 16 (API 36), `arm64-v8a`, RAM, memory page size | `flutter devices`, `adb devices -l`, `adb shell getprop`, `/proc/meminfo` (Phase 0 record) |
 | 2026-12-04 | `tools/check.ps1` runs the standard verification and detects a failing step | Seven test scenarios in the project and in throwaway copies (Phase 0 record) |
+| 2026-12-04 | Off-machine backup: remote head equals local head, repository is PRIVATE, a fresh clone has the same tree and blobs | `git ls-remote`, `gh repo view`, `gh api`, a fresh clone and `git fsck` (Phase 0 record) |
 | 2026-12-03 | Design tokens consistent with approved decisions; contrast in light and dark; reduced-motion support | `design-preview/tokens/verify-tokens.js`: 105 checks, 0 failures |
 
 Not verified during roadmap research (timed out or not applicable): Maven Central listings for OpenCV, a Tesseract Android binding and a PDFBox port; Arabic support in ML Kit text recognition; whether `pdfrx` can manipulate pages; Drift full-text search behaviour on Android; the default digit style of `intl` for Arabic. Each is assigned to a spike or task above.
@@ -1637,6 +1659,7 @@ Not verified during roadmap research (timed out or not applicable): Maven Centra
 | Need | Path |
 |---|---|
 | This roadmap | `docs/DOXORA_DEVELOPMENT_ROADMAP.md` |
+| Off-machine backup | Private GitHub repository `Doxora`, remote `origin`, branch `main` |
 | Tokens (source of truth) | `design-preview/tokens/doxora.tokens.json` |
 | Brand board | `design-preview/brand.html` |
 | Motion board | `design-preview/motion.html` |
@@ -1658,3 +1681,4 @@ Not verified during roadmap research (timed out or not applicable): Maven Centra
 | 2026-12-04 | 1.0.5 | P0-T5 done: `docs/decisions/0000-template.md` added, `docs/ARCHITECTURE.md` replaced by a pointer to the roadmap and the decision records. Sections 6.1, 8.6, D-03 and Appendix B made consistent. Remaining Phase 0 tasks: P0-T6 to P0-T8. |
 | 2026-12-04 | 1.0.6 | P0-T7 done: reference device verified from the device itself (TECNO CM5, Android 16 / API 36, arm64-v8a, about 7.5 GiB RAM, 4 KB pages). Finding added to D-27: a way to test 16 KB pages is needed. Remaining Phase 0 tasks: P0-T6 and P0-T8. |
 | 2026-12-04 | 1.0.7 | P0-T8 done: `tools/check.ps1` added and tested (real runs plus failure and stub scenarios). Section 9.3 and the repository layout updated. Only P0-T6 remains in Phase 0. |
+| 2026-12-04 | 1.0.8 | P0-T6 done: private GitHub repository `Doxora` created and six commits pushed (`7f489d0` to `5762808`); backup verified by a fresh clone. Commit hashes recorded for P0-T5, P0-T7 and P0-T8. P0-AC4 and P0-AC5 evidenced. D-01 backup decided, R12 mitigated, section 9.4 updated. All Phase 0 criteria are met; Phase 0 awaits your approval to close. |
