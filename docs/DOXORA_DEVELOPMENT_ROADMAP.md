@@ -4,11 +4,11 @@
 
 | Field | Value |
 |---|---|
-| Document version | 1.0.3 (phase structure approved 2026-12-03; budgets and thresholds marked **proposed** remain proposed) |
-| Last updated | 2026-12-03 |
-| Current phase | Phase 0, Project safety and baseline: in progress (P0-T1 to P0-T4 done; P0-T5 to P0-T8 remain) |
-| Current task | P0-T4, Line-ending policy: **done**, verified in a fresh clone (record under Phase 0; commit hash recorded in the next update). Waiting for your approval of the next task. |
-| Next task | Not yet chosen. Remaining Phase 0 tasks: P0-T5 (decision template and `ARCHITECTURE.md` pointer), P0-T6 (private remote), P0-T7 (reference device), P0-T8 (check script). Or P1-T1, Language foundation (scope approved on 2026-12-03, see Phase 1). |
+| Document version | 1.0.5 (phase structure approved 2026-12-03; budgets and thresholds marked **proposed** remain proposed) |
+| Last updated | 2026-12-04 |
+| Current phase | Phase 0, Project safety and baseline: in progress (P0-T1 to P0-T5 done; P0-T6 to P0-T8 remain) |
+| Current task | P0-T5, Decision template and architecture pointer: **done**, files verified (record under Phase 0; commit hash recorded in the next update). Waiting for your approval of the next task. |
+| Next task | Not yet chosen. Remaining Phase 0 tasks: P0-T6 (private remote), P0-T7 (reference device), P0-T8 (check script). Or P1-T1, Language foundation (scope approved on 2026-12-03, see Phase 1). |
 | Reference device | TECNO CM5, Android 16 (API 36), arm64. Not connected at the time of writing. |
 | Released versions | None |
 
@@ -227,9 +227,9 @@ Verified from the repository, the toolchain and the connected environment on **2
 | Android build toolchain | AGP 9.3.1, Gradle 9.5.0, Kotlin plugin 2.4.20, Java 17 source and target, flags `android.newDsl=false` and `android.builtInKotlin=false` | `settings.gradle.kts`, `gradle-wrapper.properties`, `gradle.properties` |
 | Platform folders | `ios/`, `macos/`, `linux/`, `windows/`, `web/` exist but are not product targets | `mobile/` |
 | Backend | A Python package skeleton of 18 empty `__init__.py` files (`api/v1/endpoints`, `core`, `models`, `ocr/{engines,extractors,languages}`, `processing/{image,pdf,scanner}`, `repositories`, `schemas`, `services`, `utils`). No `requirements.txt`, no `pyproject.toml`, no `main.py`. The virtual environment contains only `pip`. `backend/tests/` is empty. | `backend/` |
-| Documentation | `docs/ARCHITECTURE.md` exists and is empty (0 bytes) | `docs/` |
+| Documentation | `docs/ARCHITECTURE.md` is a short pointer to this roadmap and the decision records; `docs/decisions/0000-template.md` is the decision record template (both added by P0-T5) | `docs/` |
 | Design assets | Approved identity and motion system as HTML boards and PNG exports; 105-check token verification passing; 15 logo SVG sources (1 withdrawn proposal archived) | `design-preview/` |
-| Version control | Git 2.55.0. Repository initialised on branch `main`. **Initial commit contains the 228 baseline files plus this roadmap.** A repository-local author identity was set on 2026-12-03; global Git configuration is unchanged. A root `.gitignore` covers Flutter, Dart, Python, Android, signing material and secrets. | `git status`, `.gitignore` |
+| Version control | Git 2.55.0. Repository initialised on branch `main`. **Initial commit contains the 228 baseline files plus this roadmap.** A repository-local author identity was set on 2026-12-03; global Git configuration is unchanged. A root `.gitignore` covers Flutter, Dart, Python, Android, signing material and secrets. A root `.gitattributes` sets the LF line-ending policy (P0-T4). | `git status`, `.gitignore`, `.gitattributes` |
 
 ### 6.2 Toolchain and environment
 
@@ -375,10 +375,11 @@ A stateless FastAPI service: it receives images with an explicit language list, 
 ```
 Doxora/
   .gitignore                      exists
+  .gitattributes                  exists (LF policy)
   docs/
     DOXORA_DEVELOPMENT_ROADMAP.md this file
-    ARCHITECTURE.md               exists (empty); filled as decisions land
-    decisions/                    decision records (ADRs), numbered
+    ARCHITECTURE.md               exists: short pointer to this roadmap and the records
+    decisions/                    exists: 0000-template.md; records numbered from 0001
     RELEASE_RUNBOOK.md            Phase 11
   design-preview/                 exists: approved identity, tokens, boards
   mobile/                         exists (Flutter starter)
@@ -539,7 +540,7 @@ Every phase lists the same nine items. Acceptance criteria are numbered (for exa
 
 | | |
 |---|---|
-| Status | **In progress.** Initial commit `7f489d0` on `main` (baseline plus roadmap, repository-local identity); fresh-clone build verified (P0-T2); line-ending policy added (P0-T4); P0-T5 to P0-T8 remain. |
+| Status | **In progress.** Initial commit `7f489d0` on `main` (baseline plus roadmap, repository-local identity); fresh-clone build verified (P0-T2); line-ending policy added in `d5da8fe` (P0-T4); decision-record template and architecture pointer added (P0-T5); P0-T6 to P0-T8 remain. |
 | Size | S |
 | Depends on | Nothing |
 
@@ -552,8 +553,8 @@ Every phase lists the same nine items. Acceptance criteria are numbered (for exa
 | P0-T1 | Create the initial commit of the staged baseline (228 files) together with this roadmap, using a repository-local identity | Done 2026-12-03, commit `7f489d0` |
 | P0-T2 | Fresh-clone verification: clone to a temporary folder, then `flutter pub get`, `flutter analyze`, `flutter test`, `flutter build apk --debug`. Proves Gradle wrapper files (ignored by the Flutter template) regenerate and nothing required was left out | Done 2026-12-03: all four commands exit 0 (record below) |
 | P0-T3 | Include this roadmap in the initial commit (approved 2026-12-03, replaces the earlier plan for a second commit) | Done with P0-T1 |
-| P0-T4 | Decide the line-ending policy and add a root `.gitattributes` (system config sets `core.autocrlf=true`) | Done 2026-12-03 (D-03 decided; record below) |
-| P0-T5 | Add `docs/decisions/0000-template.md` and turn `docs/ARCHITECTURE.md` into a short pointer to section 8 | Proposed |
+| P0-T4 | Decide the line-ending policy and add a root `.gitattributes` (system config sets `core.autocrlf=true`) | Done 2026-12-03, commit `d5da8fe` (D-03 decided; record below) |
+| P0-T5 | Add `docs/decisions/0000-template.md` and turn `docs/ARCHITECTURE.md` into a short pointer to section 8 | Done 2026-12-04 (record below) |
 | P0-T6 | Choose and configure a private remote for off-machine backup (D-01); push | Proposed |
 | P0-T7 | Reference-device readiness: connect the TECNO CM5 with USB debugging, confirm `flutter devices` lists it, record model, Android version, ABI and RAM; decide on a second test device or emulator (D-27) | Proposed |
 | P0-T8 | Add a local check script at the repository root that runs the standard verification for mobile and backend | Proposed |
@@ -612,6 +613,16 @@ Notes:
 1. The project has no commit containing `.gitattributes` yet, so the policy commit was simulated in temporary clones with a throwaway commit and a placeholder identity. The file tested is byte-identical to the project's file (SHA-256 match).
 2. **Not normalized.** 100 working-tree files in the project (85 under `mobile/`, 15 under `design-preview/`) are still CRLF or mixed. Git treats them as clean. They become LF only through a deliberate re-checkout, which needs separate approval and is not planned.
 3. Temporary directories, all under the user temp folder and all kept: `dx-p0t2` (P0-T2 clone), `dx-p0t4` and `dx-p0t4b` (first experiment), `dx-p0t4c` and `dx-p0t4d` (verification).
+
+**Verification record, P0-T5 (2026-12-04).** Only `docs/` was changed. P0-AC6 is met.
+
+| Check | Result |
+|---|---|
+| `docs/decisions/0000-template.md` | Created: 40 lines, LF. Follows Appendix B (status, date, context, options considered, decision, consequences) and adds a register ID, phase, approval and a roadmap follow-up checklist. |
+| `docs/ARCHITECTURE.md` | Was 0 bytes; now 26 lines, LF. A map to roadmap sections 4, 7, 8, 8.3, 8.4, 8.6, 9.5, 13 and 14 and to the decision records. It repeats no architecture content, so it cannot drift from section 8. |
+| Links | 13 relative links and anchors checked against the roadmap's headings and the file system: 13 resolve. The only unresolved path in the template is the placeholder `NNNN-short-title.md`, by design. |
+| Consistency edits in this file | Section 6.1 (documentation and version-control rows), section 8.6 (layout), D-03 note, Appendix B (points to the maintained template). |
+| Not done | P0-T6, P0-T7 and P0-T8. No decision record has been written yet; the Phase 4 spikes produce the first ones. |
 
 ---
 
@@ -1388,7 +1399,7 @@ Every row is OPEN until a decision record exists in `docs/decisions/`.
 |---|---|---|---|---|
 | D-01 | Git author identity (**DECIDED 2026-12-03**, repository-local), off-machine backup (OPEN), hosted CI (OPEN) | Private remote host; local scripts or hosted CI | Your choice | Phase 0 |
 | D-02 | Branch and commit workflow | As in section 9.4 | Your approval | Phase 0 |
-| D-03 | Line endings | **DECIDED 2026-12-03.** Root `.gitattributes` with `* text=auto eol=lf`, CRLF for `.bat` and `.cmd`, explicit binary types; `core.autocrlf` untouched; existing files not normalized. Evidence: P0-T2 (seven files flagged in a CRLF checkout) and P0-T4 (clean with the policy). Decision record to be written when `docs/decisions/` exists (P0-T5). | Your approval (given) | Phase 0 |
+| D-03 | Line endings | **DECIDED 2026-12-03.** Root `.gitattributes` with `* text=auto eol=lf`, CRLF for `.bat` and `.cmd`, explicit binary types; `core.autocrlf` untouched; existing files not normalized. Evidence: P0-T2 (seven files flagged in a CRLF checkout) and P0-T4 (clean with the policy). Decision record still to be written (`docs/decisions/` and its template exist since P0-T5). | Your approval (given) | Phase 0 |
 | D-04 | Application ID | For example a reverse-domain name you control; permanent after publication | Your input | Phase 2 |
 | D-05 | Developer account type | Personal (closed test of 12 testers for 14 days required) or organization | Your choice | Phase 8 |
 | D-06 | Minimum Android version | 24 (Flutter default) or higher | Spike S5 | Phase 4 |
@@ -1536,6 +1547,8 @@ Roadmap changes:     <sections and change-log line>
 
 ## Appendix B: Decision record template
 
+The maintained template is `docs/decisions/0000-template.md`. The block below is its minimal form.
+
 ```
 # NNNN Title
 Status: proposed | accepted | superseded by NNNN
@@ -1595,3 +1608,5 @@ Not verified during roadmap research (timed out or not applicable): Maven Centra
 | 2026-12-03 | 1.0.1 | Phase structure approved. Executive summary added. Roadmap folded into the initial commit (P0-T3 merged into P0-T1). Repository-local Git identity set; the global configuration is unchanged. |
 | 2026-12-03 | 1.0.2 | Initial commit `7f489d0` recorded. P0-T2 fresh-clone verification done: pub get, analyze, test and debug build all exit 0 (about 15 minutes for the first clean build). Line-ending evidence added to D-03. |
 | 2026-12-03 | 1.0.3 | P0-T4 done: root `.gitattributes` added (LF policy, `.bat` and `.cmd` CRLF, binary types). D-03 decided. Verified: renormalize changes no tracked file; a fresh checkout stays clean after `flutter pub get`. Existing working files not normalized. |
+| 2026-12-04 | 1.0.4 | P0-T4 committed as `d5da8fe`; version, status block and Phase 0 progress made consistent. Remaining Phase 0 tasks: P0-T5 to P0-T8. |
+| 2026-12-04 | 1.0.5 | P0-T5 done: `docs/decisions/0000-template.md` added, `docs/ARCHITECTURE.md` replaced by a pointer to the roadmap and the decision records. Sections 6.1, 8.6, D-03 and Appendix B made consistent. Remaining Phase 0 tasks: P0-T6 to P0-T8. |
