@@ -1,0 +1,68 @@
+### mean time per page (ms): Arabic clean | Arabic photo | all pages of the setting | slowest page
+E:base              3740    3007    1740    5560
+E:psm6              3662    3781    1836    5389
+E:psm4              3577    3167    1738    5437
+E:scale1.5          4034    4394    2287    6238
+E:bgnorm            3674    3534    1827    5452
+E:otsu              1664    3626    1773    5118
+E:bgnorm+otsu       2106    3728    2072    5308
+E:unsharp           3631    3555    1840    5488
+E:psm6+scale1.5     3952    4359    2197    6122
+F:grayscale         3395    2947    2129    4952
+F:blackWhite        3549    3380    2280    5257
+F:magicColor        3388    2110    1871    5137
+
+### examples: wrong words of the truth in each setting
+--- mx2
+  base       7 wrong: تعليمات النظام ->  |  -> 11 | 11 ->  | الشركة، -> الشركة؛ | REQ-2026-00481، -> 456-2026-00481]؛
+  psm6       7 wrong: تعليمات النظام ->  |  -> 11 | 11 ->  | الشركة، -> الشركة؛ | REQ-2026-00481، -> 456-2026-00481]؛
+  unsharp    7 wrong: تعليمات النظام ->  |  -> 11 | 11 ->  | الشركة، -> AS pill | REQ-2026-00481، -> 50-2026-00481؛
+  bgnorm     7 wrong: تعليمات النظام ->  |  -> 11 | 11 ->  | الشركة، -> الشركة؛ | REQ-2026-00481، -> “REQ-2026-00481
+--- ar3
+  base      10 wrong: إشعار فتح حساب ->  | المحترم/ة، -> المحترم/ة. | فتح -> cud | TR33 ->  | 1005 -> 7833 26 8413 6457
+  psm6      10 wrong: إشعار فتح حساب ->  | المحترم/ة، -> المحترم/ة. | TR33 ->  | 1005 -> 7833 26 8413 6457 | 6457 8413 26، -> 1005.
+  unsharp   11 wrong: إشعار فتح حساب ->  | المحترم/ة، -> المحترم/ة. | طلب فتح -> cud GLb | TR33 ->  | 1005 -> 7833 26 8413 6457
+  bgnorm    10 wrong: إشعار فتح حساب ->  | المحترم/ة، -> المحترم/ة. | فتح -> cud | TR33 ->  | 1005 -> 7833 26 8413 6457
+--- ar1_photo
+  base      13 wrong: عقد إيجار سكني إنه ->  | يؤجر -> يوجر | البناء رقم 24، شار -> awe | ن تاريخ “8 i |  -> كى | تبدأ من تاريخ استل -> ac AS ويدفع تأميئا
+  psm6      22 wrong: سكني إنه -> سكنى al | مارس -> cle | 2026 تم -> 6 # | الخطيب، -> الخطيب. | بالمؤجر، -> بالمؤجر؛
+  unsharp   20 wrong: عقد إيجار سكني -> é 7 7. . 3 8 & م ا | تم -> ثم | من: السيد أحمد محم -> منة السيا ا ا يب و | يؤجر -> يوجر | 24، شارع الاستقلال -> 24 شا لول الاستقلا
+  bgnorm    35 wrong: عقد إيجار سكني ->  | في -> 3 | الموافق -> الموافة | تم -> 3 | أحمد -> امد
+--- ar4_photo
+  base      28 wrong: الخطيب، -> الخطيب؛ | فيما -> Las | بالمؤجر، والسيدة ل -> ce pally YY! | 24، شارع الاستقلال -> 24؛ شار ع الاستقلا | إسطنبول، -> إسطنبول؛
+  psm6      25 wrong: أحكام -> احكام | الموافق -> المو افق | أحمد -> deal | الخطيب، -> الخطيب» | فيما -> Le
+  unsharp   37 wrong: الأحد -> الاحد | مارس -> oe | الاتفاق -> GEN! | الخطيب، -> الخطيب؛ | فيما -> Las
+  bgnorm    26 wrong: في -> فر ي | عشر -> ple | تم الاتفاق بين كل  -> ثم الا YY! | 24، شارع الاستقلال -> 24؛ شار ع الاستقلا | إسطنبول، -> إسطنبول؛
+--- ar2_photo
+  base      14 wrong: تعلن -> obs | الحي -> الي | المياه -> لمياه | القادم، -> القادم | الكرام ادخار -> al Sl !365
+  psm6      14 wrong:  -> ا << هه | تعلن -> obs | الحي -> الي | المياه -> لمياه | القادم، -> القادم
+  unsharp   15 wrong: إعلان هام للسكان -> \ علان ها م للسكا  | الحي -> الي | المياه -> لياه | القادم، -> القادم. | ادخار -> اذخار
+  bgnorm    12 wrong:  -> وف ا اا ا | الحي -> yall | المياه -> لمياه | القادم، -> القادم ٠ | ادخار -> !183
+--- en1_photo
+  base       0 wrong: 
+  psm6       0 wrong: 
+  unsharp    1 wrong: days. -> days,
+  bgnorm     1 wrong: days. -> days,
+--- mx1
+  base       2 wrong: الكرام، -> İl | مارس، -> مارس.
+  psm6       4 wrong: السادة السكان الكر ->  | مارس، -> مارس. |  -> İl السادة السكان . | 15.00. -> 
+  unsharp    2 wrong: الكرام، -> ol İl | مارس، -> مارس.
+  bgnorm     2 wrong: الكرام، -> İl | مارس، -> مارس.
+
+### numbers, codes and Latin words of the page that came out wrong (not exact), per setting
+  mx2  base     missing: ['7A4K-92QX.', 'REQ-2026-00481']
+  mx2  psm6     missing: ['7A4K-92QX.', 'REQ-2026-00481']
+  mx2  unsharp  missing: ['7A4K-92QX.', 'REQ-2026-00481']
+  mx2  bgnorm   missing: ['7A4K-92QX.']
+  ar2  base     missing: []
+  ar2  psm6     missing: []
+  ar2  unsharp  missing: ['0212']
+  ar2  bgnorm   missing: []
+  ar3  base     missing: ['TR33']
+  ar3  psm6     missing: ['TR33']
+  ar3  unsharp  missing: ['TR33']
+  ar3  bgnorm   missing: ['TR33']
+  mx1  base     missing: []
+  mx1  psm6     missing: ['15.00.']
+  mx1  unsharp  missing: []
+  mx1  bgnorm   missing: []

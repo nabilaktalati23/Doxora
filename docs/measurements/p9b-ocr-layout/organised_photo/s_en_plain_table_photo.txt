@@ -1,0 +1,11 @@
+Price List
+
+Prices below are in US dollars and include delivery within the city. Orders above 500 dollars receive a five percent discount.
+
+Item	Code	Unit price	Stock
+Desk lamp	DL-100	24.90	120
+Office chair	OC-220	139.00	35
+Monitor arm	MA-310	58.50	74
+Cable set	CS-050	9.75	300
+
+For bulk orders please contact the sales Office at sales@example.com.

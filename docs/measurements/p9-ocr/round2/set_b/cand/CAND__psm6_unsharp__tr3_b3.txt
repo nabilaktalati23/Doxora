@@ -1,0 +1,10 @@
+Fatura Özeti
+Abone No: 1234567890
+Dönem: 01.02.2026 - 28.02.2026
+ii Önceki bakiye: 312,40 TL
+3 Bu dönem tüketim bedeli: 187,65 TL
+iii Toplam ödenecek tutar: 500,05 TL
+Yi Son ödeme tarihi: 15.03.2026
+e Ödemenizi banka şubelerinden, internet bankacılığından veya otomatik ödeme talimatıyla
+: i Yapabilirsiniz. Gecikme hâlinde yasal gecikme faizi uygulanır. Şikâyet ve önerileriniz için müşteri
+hizmetlerimizi arayınız.

@@ -1,0 +1,7 @@
+name: ocr_compare_tool
+description: Corpus degradation and scoring for the OCR engine comparison (spike only, never imported by mobile/).
+publish_to: none
+environment:
+  sdk: ^3.14.0
+dependencies:
+  image: 4.13.1

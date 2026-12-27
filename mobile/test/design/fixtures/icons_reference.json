@@ -1,0 +1,893 @@
+{
+ "_about": "Reference geometry of the 48 icons of design-preview/assets/icons.js. Tight bounds of every icon: measured by Google Chrome 158.0.8127.89 (headless) from the original SVG markup, by walking 800 points along each shape (getPointAtLength). Length of every shape: computed exactly from the original markup by an independent reader (a Python script: straight lines, sampled Beziers, circular arcs by the endpoint-to-centre conversion of the SVG specification). Chrome getTotalLength was not used for lengths: at the size of the grid it measures curves coarsely (a circle of radius 3.3 comes out 2.5% short). Everything is in grid units (24 by 24). The tests compare the generated Dart paths with these numbers. Made on 2026-12-05.",
+ "icons": {
+  "scan": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 27.708
+    },
+    {
+     "tag": "path",
+     "length": 8.0
+    }
+   ],
+   "bounds": [
+    4,
+    4,
+    20,
+    20
+   ]
+  },
+  "ocr": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 27.708
+    },
+    {
+     "tag": "path",
+     "length": 12.4
+    }
+   ],
+   "bounds": [
+    4,
+    4,
+    20,
+    20
+   ]
+  },
+  "camera": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 57.5074
+    },
+    {
+     "tag": "circle",
+     "length": 20.7345
+    }
+   ],
+   "bounds": [
+    3,
+    6,
+    21,
+    19.0
+   ]
+  },
+  "image": {
+   "shapes": [
+    {
+     "tag": "rect",
+     "length": 58.8496
+    },
+    {
+     "tag": "circle",
+     "length": 10.0531
+    },
+    {
+     "tag": "path",
+     "length": 21.7309
+    }
+   ],
+   "bounds": [
+    3.5,
+    4.5,
+    20.5,
+    19.5
+   ]
+  },
+  "file": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 54.8468
+    },
+    {
+     "tag": "path",
+     "length": 11.0
+    }
+   ],
+   "bounds": [
+    6,
+    3.5,
+    19,
+    20.5
+   ]
+  },
+  "merge": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 37.6269
+    }
+   ],
+   "bounds": [
+    7,
+    4,
+    17,
+    19.9932
+   ]
+  },
+  "split": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 43.1534
+    }
+   ],
+   "bounds": [
+    4.5066,
+    4,
+    19.5,
+    19.9859
+   ]
+  },
+  "compress": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 43.9706
+    }
+   ],
+   "bounds": [
+    4.55,
+    3.5,
+    19.5,
+    20.475
+   ]
+  },
+  "rotate": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 41.2353
+    },
+    {
+     "tag": "path",
+     "length": 8.4
+    }
+   ],
+   "bounds": [
+    4.4992,
+    4,
+    19.5,
+    19.5073
+   ]
+  },
+  "rotateL": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 41.2353
+    },
+    {
+     "tag": "path",
+     "length": 8.4
+    }
+   ],
+   "bounds": [
+    4.5,
+    4,
+    19.5007,
+    19.5073
+   ]
+  },
+  "reorder": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 46.9706
+    }
+   ],
+   "bounds": [
+    5.0216,
+    4.5,
+    19,
+    19.4892
+   ]
+  },
+  "extract": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 40.9248
+    },
+    {
+     "tag": "path",
+     "length": 19.8995
+    }
+   ],
+   "bounds": [
+    5.5,
+    3.5,
+    20.5,
+    20.5
+   ]
+  },
+  "img2pdf": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 54.8468
+    },
+    {
+     "tag": "path",
+     "length": 11.0
+    },
+    {
+     "tag": "circle",
+     "length": 6.2832
+    },
+    {
+     "tag": "path",
+     "length": 11.3155
+    }
+   ],
+   "bounds": [
+    6,
+    3.5,
+    19,
+    20.5
+   ]
+  },
+  "pdf2img": {
+   "shapes": [
+    {
+     "tag": "rect",
+     "length": 46.708
+    },
+    {
+     "tag": "path",
+     "length": 22.7124
+    },
+    {
+     "tag": "circle",
+     "length": 7.5398
+    },
+    {
+     "tag": "path",
+     "length": 16.5309
+    }
+   ],
+   "bounds": [
+    3.5,
+    4.5,
+    20.5,
+    20.5
+   ]
+  },
+  "searchPdf": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 37.9906
+    },
+    {
+     "tag": "path",
+     "length": 11.0
+    },
+    {
+     "tag": "circle",
+     "length": 18.8496
+    },
+    {
+     "tag": "path",
+     "length": 3.677
+    }
+   ],
+   "bounds": [
+    6,
+    3.5,
+    20.1,
+    21
+   ]
+  },
+  "search": {
+   "shapes": [
+    {
+     "tag": "circle",
+     "length": 40.8407
+    },
+    {
+     "tag": "path",
+     "length": 6.364
+    }
+   ],
+   "bounds": [
+    4.5,
+    4.5,
+    20.5,
+    20.5
+   ]
+  },
+  "sliders": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 24.0
+    },
+    {
+     "tag": "circle",
+     "length": 12.5664
+    },
+    {
+     "tag": "circle",
+     "length": 12.5664
+    }
+   ],
+   "bounds": [
+    4,
+    5,
+    20,
+    19
+   ]
+  },
+  "more": {
+   "shapes": [
+    {
+     "tag": "circle",
+     "length": 9.4248
+    },
+    {
+     "tag": "circle",
+     "length": 9.4248
+    },
+    {
+     "tag": "circle",
+     "length": 9.4248
+    }
+   ],
+   "bounds": [
+    10.5,
+    4,
+    13.5,
+    20
+   ]
+  },
+  "close": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 33.9411
+    }
+   ],
+   "bounds": [
+    6,
+    6,
+    18,
+    18
+   ]
+  },
+  "back": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 31.8848
+    }
+   ],
+   "bounds": [
+    5.0101,
+    5.5079,
+    19,
+    18.5
+   ]
+  },
+  "chev": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 16.9706
+    }
+   ],
+   "bounds": [
+    9.5,
+    6,
+    15.5,
+    18
+   ]
+  },
+  "chevDown": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 16.9706
+    }
+   ],
+   "bounds": [
+    6,
+    9.5,
+    18,
+    15.5
+   ]
+  },
+  "check": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 19.799
+    }
+   ],
+   "bounds": [
+    5,
+    7.5,
+    19,
+    16.9975
+   ]
+  },
+  "flash": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 49.5552
+    }
+   ],
+   "bounds": [
+    6.0021,
+    3.5,
+    17.4979,
+    20.5
+   ]
+  },
+  "auto": {
+   "shapes": [
+    {
+     "tag": "circle",
+     "length": 53.4071
+    },
+    {
+     "tag": "path",
+     "length": 20.8517
+    }
+   ],
+   "bounds": [
+    3.5,
+    3.5,
+    20.5,
+    20.5
+   ]
+  },
+  "share": {
+   "shapes": [
+    {
+     "tag": "circle",
+     "length": 14.4513
+    },
+    {
+     "tag": "circle",
+     "length": 14.4513
+    },
+    {
+     "tag": "circle",
+     "length": 14.4513
+    },
+    {
+     "tag": "path",
+     "length": 16.1245
+    }
+   ],
+   "bounds": [
+    4.2,
+    3.5,
+    19.8,
+    20.5
+   ]
+  },
+  "copy": {
+   "shapes": [
+    {
+     "tag": "rect",
+     "length": 39.708
+    },
+    {
+     "tag": "path",
+     "length": 28.781
+    }
+   ],
+   "bounds": [
+    4,
+    4,
+    20,
+    20
+   ]
+  },
+  "download": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 37.7279
+    }
+   ],
+   "bounds": [
+    5.0407,
+    4,
+    19,
+    19.5
+   ]
+  },
+  "edit": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 44.6507
+    },
+    {
+     "tag": "path",
+     "length": 4.2426
+    }
+   ],
+   "bounds": [
+    4.5,
+    4.3794,
+    19.6206,
+    19.5
+   ]
+  },
+  "trash": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 66.1862
+    }
+   ],
+   "bounds": [
+    5,
+    4.5,
+    18.9819,
+    19.8
+   ]
+  },
+  "home": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 51.1898
+    },
+    {
+     "tag": "path",
+     "length": 13.6
+    }
+   ],
+   "bounds": [
+    4.5,
+    4.5033,
+    19.5,
+    19.8
+   ]
+  },
+  "tools": {
+   "shapes": [
+    {
+     "tag": "rect",
+     "length": 22.9097
+    },
+    {
+     "tag": "rect",
+     "length": 22.9097
+    },
+    {
+     "tag": "rect",
+     "length": 22.9097
+    },
+    {
+     "tag": "path",
+     "length": 13.0
+    }
+   ],
+   "bounds": [
+    4,
+    4,
+    20,
+    20
+   ]
+  },
+  "folder": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 57.3396
+    }
+   ],
+   "bounds": [
+    3.5,
+    5.5,
+    20.5,
+    19.5
+   ]
+  },
+  "gear": {
+   "shapes": [
+    {
+     "tag": "circle",
+     "length": 16.9646
+    },
+    {
+     "tag": "circle",
+     "length": 37.0708
+    },
+    {
+     "tag": "circle",
+     "length": 48.3805
+    }
+   ],
+   "bounds": [
+    4.3,
+    4.3,
+    19.7,
+    19.7
+   ]
+  },
+  "lock": {
+   "shapes": [
+    {
+     "tag": "rect",
+     "length": 40.708
+    },
+    {
+     "tag": "path",
+     "length": 15.9956
+    }
+   ],
+   "bounds": [
+    5.5,
+    4.5,
+    18.5,
+    20
+   ]
+  },
+  "plus": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 28.0
+    }
+   ],
+   "bounds": [
+    5.035,
+    5,
+    19,
+    19
+   ]
+  },
+  "sort": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 30.0
+    }
+   ],
+   "bounds": [
+    4,
+    7,
+    19.975,
+    17
+   ]
+  },
+  "grid": {
+   "shapes": [
+    {
+     "tag": "rect",
+     "length": 22.9097
+    },
+    {
+     "tag": "rect",
+     "length": 22.9097
+    },
+    {
+     "tag": "rect",
+     "length": 22.9097
+    },
+    {
+     "tag": "rect",
+     "length": 22.9097
+    }
+   ],
+   "bounds": [
+    4,
+    4,
+    20,
+    20
+   ]
+  },
+  "list": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 33.0
+    },
+    {
+     "tag": "circle",
+     "length": 6.2832
+    },
+    {
+     "tag": "circle",
+     "length": 6.2832
+    },
+    {
+     "tag": "circle",
+     "length": 6.2832
+    }
+   ],
+   "bounds": [
+    3.8,
+    5.5,
+    20,
+    18.5
+   ]
+  },
+  "crop": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 52.2832
+    }
+   ],
+   "bounds": [
+    3.5654,
+    3.5,
+    20.5,
+    20.5
+   ]
+  },
+  "adjust": {
+   "shapes": [
+    {
+     "tag": "circle",
+     "length": 50.2655
+    },
+    {
+     "tag": "path",
+     "length": 41.1327
+    }
+   ],
+   "bounds": [
+    4.0,
+    4,
+    20,
+    20.0
+   ]
+  },
+  "filters": {
+   "shapes": [
+    {
+     "tag": "circle",
+     "length": 30.1593
+    },
+    {
+     "tag": "circle",
+     "length": 30.1593
+    },
+    {
+     "tag": "circle",
+     "length": 30.1593
+    }
+   ],
+   "bounds": [
+    4.2,
+    4.7,
+    19.8,
+    19.8
+   ]
+  },
+  "drag": {
+   "shapes": [
+    {
+     "tag": "circle",
+     "length": 8.7965
+    },
+    {
+     "tag": "circle",
+     "length": 8.7965
+    },
+    {
+     "tag": "circle",
+     "length": 8.7965
+    },
+    {
+     "tag": "circle",
+     "length": 8.7965
+    },
+    {
+     "tag": "circle",
+     "length": 8.7965
+    },
+    {
+     "tag": "circle",
+     "length": 8.7965
+    }
+   ],
+   "bounds": [
+    7.6,
+    5.6,
+    16.4,
+    18.4
+   ]
+  },
+  "globe": {
+   "shapes": [
+    {
+     "tag": "circle",
+     "length": 53.4071
+    },
+    {
+     "tag": "path",
+     "length": 55.008
+    }
+   ],
+   "bounds": [
+    3.5,
+    3.5,
+    20.5,
+    20.5
+   ]
+  },
+  "alert": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 51.7125
+    },
+    {
+     "tag": "path",
+     "length": 4.3
+    }
+   ],
+   "bounds": [
+    3.6063,
+    4.2,
+    20.3937,
+    19.8
+   ]
+  },
+  "checkCircle": {
+   "shapes": [
+    {
+     "tag": "circle",
+     "length": 53.4071
+    },
+    {
+     "tag": "path",
+     "length": 11.0363
+    }
+   ],
+   "bounds": [
+    3.5,
+    3.5,
+    20.5,
+    20.5
+   ]
+  },
+  "moon": {
+   "shapes": [
+    {
+     "tag": "path",
+     "length": 49.0088
+    }
+   ],
+   "bounds": [
+    4.4321,
+    4.5083,
+    19.5,
+    19.5679
+   ]
+  },
+  "sun": {
+   "shapes": [
+    {
+     "tag": "circle",
+     "length": 23.8761
+    },
+    {
+     "tag": "path",
+     "length": 15.9196
+    }
+   ],
+   "bounds": [
+    3.5197,
+    3.5,
+    20.4996,
+    20.4998
+   ]
+  }
+ }
+}

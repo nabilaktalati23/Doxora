@@ -1,0 +1,78 @@
+
+##### SET 1: the original 12 pages and their 11 photographs (same pages as step A)
+policy                              Arabic clean        Arabic photo       English clean       English photo         Mixed clean         Mixed photo       Turkish clean       Turkish photo   worse-than-base pages
+always base                      5.0 /  10.4        28.9 /  39.0         0.0 /   0.0         0.0 /   0.0         5.6 /   8.9         6.3 /  14.0         0.2 /   0.7         0.3 /   2.0       0 of 23
+always psm6                      5.3 /   9.9        11.9 /  22.4         0.0 /   0.0         1.7 /   1.4        11.7 /  15.2         4.6 /  10.5         0.2 /   0.7         0.6 /   2.5       7 of 23
+always unsharp                   5.5 /  12.5        16.6 /  32.1         0.0 /   0.0         0.1 /   0.7         6.5 /  10.7         6.1 /  15.8         0.2 /   0.7         0.3 /   1.5       7 of 23
+always bgnorm                    5.6 /  11.2        21.0 /  33.9         0.0 /   0.0         0.1 /   0.7         6.1 /   8.9         6.3 /  14.0         0.2 /   0.7         0.4 /   2.2       9 of 23
+always psm6+unsharp              5.7 /  12.3        14.0 /  23.6         0.0 /   0.0         1.0 /   2.1        12.9 /  16.1         4.3 /  12.3         0.2 /   0.7         0.6 /   2.0       11 of 23
+always psm6+bgnorm               5.5 /  11.2        29.3 /  60.4         0.0 /   0.0        17.2 /  31.2        12.2 /  15.2        22.6 /  54.4         0.2 /   0.7         7.8 /  20.9       13 of 23
+always bgnorm+unsharp            5.0 /  10.9        14.5 /  25.7         0.0 /   0.0         0.1 /   0.7         5.3 /   9.8         6.3 /  14.0         0.2 /   0.7         0.8 /   3.0       8 of 23
+AGREE3 base/psm6/unsharp         5.0 /  10.4        12.8 /  24.6         0.0 /   0.0         0.0 /   0.0         5.6 /   8.9         6.3 /  14.0         0.2 /   0.7         0.3 /   2.0       0 of 23
+AGREE4 + bgnorm                  4.8 /  10.1        12.8 /  24.6         0.0 /   0.0         0.0 /   0.0         5.6 /   8.9         6.3 /  14.0         0.2 /   0.7         0.3 /   2.0       0 of 23
+AGREE7 all seven                 4.7 /  10.9         8.7 /  18.2         0.0 /   0.0         0.1 /   0.7         5.6 /   8.9         6.3 /  14.0         0.2 /   0.7         0.3 /   1.7       4 of 23
+ORACLE of the 7 (ceiling)        4.4 /   9.9         7.9 /  16.9         0.0 /   0.0         0.0 /   0.0         4.8 /   8.9         4.3 /  12.3         0.2 /   0.7         0.3 /   1.5       0 of 23
+(each cell: CER % / WER %)
+
+##### SET 2: independent set, 12 pages x 3 other degradations
+policy                            Arabic (b1-b3)     Turkish (b1-b3)     English (b1-b3)       Mixed (b1-b3)           Arabic b1           Arabic b2           Arabic b3   worse-than-base pages
+always base                     65.9 /  76.2        41.2 /  48.3        37.7 /  40.0        60.0 /  71.1        61.7 /  81.2        92.9 /  94.2        43.2 /  53.2       0 of 36
+always psm6                     40.3 /  67.5        29.4 /  46.4        35.9 /  56.9        40.5 /  77.1        25.8 /  60.9        74.3 /  97.3        20.7 /  44.4       9 of 36
+always unsharp                  68.1 /  78.2        45.5 /  53.2        42.2 /  45.4        53.4 /  64.0        62.4 /  78.1        91.8 /  93.6        50.0 /  62.9       13 of 36
+always bgnorm                   31.1 /  48.1        14.5 /  21.5        13.8 /  19.9        25.7 /  38.4        48.4 /  73.3        18.7 /  33.2        26.3 /  37.9       12 of 36
+always psm6+unsharp             40.8 /  65.2        30.5 /  41.0        31.1 /  68.1        47.9 / 100.3        30.4 /  65.5        73.0 /  89.5        18.9 /  40.6       10 of 36
+always psm6+bgnorm              47.1 /  89.0        12.4 /  37.0        20.0 /  38.4        31.0 /  65.2        71.1 / 125.1        18.8 /  42.2        51.4 /  99.7       18 of 36
+always bgnorm+unsharp           36.1 /  56.8        16.8 /  25.7        18.0 /  25.0        31.2 /  43.5        50.6 /  75.6        18.3 /  29.1        39.6 /  65.8       17 of 36
+AGREE3 base/psm6/unsharp        63.9 /  73.7        40.1 /  46.8        37.7 /  41.0        44.4 /  52.7        56.5 /  74.1        92.9 /  94.2        42.2 /  52.9       1 of 36
+AGREE4 + bgnorm                 59.0 /  68.6        34.3 /  39.8        37.7 /  40.7        51.9 /  61.9        56.5 /  74.1        91.8 /  93.5        28.7 /  38.3       0 of 36
+AGREE7 all seven                38.9 /  53.6        29.3 /  39.4         0.7 /   3.9         8.9 /  21.1        44.4 /  64.4        49.8 /  61.8        22.5 /  34.5       3 of 36
+ORACLE of the 7 (ceiling)       19.6 /  42.2         1.0 /   6.6         0.5 /   3.2         7.2 /  19.9        24.7 /  57.7        18.2 /  32.9        15.9 /  36.1       0 of 36
+(each cell: CER % / WER %)
+
+##### time per page (ms, mean) and peak RSS of the tool; confidence of the engine (mean)
+set 1 peak RSS during the run: 378 MB
+setting            Arabic  Turkish  English    Mixed     all  conf Arabic
+base                 3278      791      566     1485    1707         86.0
+psm6                 3601      739      530     1409    1785         86.1
+unsharp              3535      823      596     1504    1815         85.5
+bgnorm               3570      791      566     1449    1804         86.4
+psm6+unsharp         3499      772      550     1477    1774         86.1
+psm6+bgnorm          4308      797      592     1882    2124         79.6
+bgnorm+unsharp       3638      843      606     1485    1857         86.1
+set 2 peak RSS during the run: 385 MB
+setting            Arabic  Turkish  English    Mixed     all  conf Arabic
+base                 1946      659      485     1056    1125         79.3
+psm6                 3983      731      581     2262    2045         64.2
+unsharp              1966      697      505     1125    1159         79.0
+bgnorm               3587      841      633     1625    1852         78.0
+psm6+unsharp         3870      711      761     2940    2144         63.7
+psm6+bgnorm          6034      924      697     2336    2825         65.8
+bgnorm+unsharp       3726      869      613     1711    1919         77.4
+
+##### set 1 against set 2, Arabic photographs, CER % / WER %: does the choice hold on pictures it was not chosen on?
+policy                            set 1 (4 photos)     set 2 (12 pictures)
+always base                         28.9 /  39.0          65.9 /  76.2
+always psm6                         11.9 /  22.4          40.3 /  67.5
+always unsharp                      16.6 /  32.1          68.1 /  78.2
+always bgnorm                       21.0 /  33.9          31.1 /  48.1
+always psm6+unsharp                 14.0 /  23.6          40.8 /  65.2
+always psm6+bgnorm                  29.3 /  60.4          47.1 /  89.0
+always bgnorm+unsharp               14.5 /  25.7          36.1 /  56.8
+AGREE3 base/psm6/unsharp            12.8 /  24.6          63.9 /  73.7
+AGREE4 + bgnorm                     12.8 /  24.6          59.0 /  68.6
+AGREE7 all seven                     8.7 /  18.2          38.9 /  53.6
+ORACLE of the 7 (ceiling)            7.9 /  16.9          19.6 /  42.2
+
+per Arabic page of set 2: CER % of base | psm6 | unsharp | AGREE3 choice
+  ar1_b1     88.3 |  42.1 |  91.7 | base ->  88.3
+  ar1_b2     87.7 |  69.6 |  83.3 | base ->  87.7
+  ar1_b3     96.3 |  42.1 |  92.4 | unsharp ->  92.4
+  ar2_b1     33.8 |  10.9 |  14.5 | psm6 ->  10.9
+  ar2_b2     79.7 |  67.2 |  79.8 | base ->  79.7
+  ar2_b3      3.1 |  27.1 |   5.2 | base ->   3.1
+  ar3_b1     43.4 |  12.9 |  39.4 | unsharp ->  39.4
+  ar3_b2    100.0 |  74.4 | 100.0 | base -> 100.0
+  ar3_b3      9.2 |   9.2 |  12.6 | base ->   9.2
+  ar4_b1     66.0 |  28.2 |  77.1 | base ->  66.0
+  ar4_b2    100.0 |  80.8 | 100.0 | base -> 100.0
+  ar4_b3     43.1 |   8.5 |  60.6 | base ->  43.1

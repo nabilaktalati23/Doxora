@@ -1,0 +1,43 @@
+START 12 pages, rss 155 MB
+PAGE ar1 1654x2340 decode 431 ms read 4507 ms cer 5.5 conf 87 rss 295 MB
+PAGE ar1_photo 1654x2340 decode 152 ms read 2490 ms cer 66.8 conf 75 rss 348 MB
+PAGE ar2 1654x2340 decode 149 ms read 3472 ms cer 3.8 conf 88 rss 348 MB
+PAGE ar2_photo 1654x2340 decode 119 ms read 3469 ms cer 6.9 conf 87 rss 343 MB
+PAGE ar3 1654x2340 decode 118 ms read 2964 ms cer 8.4 conf 88 rss 349 MB
+PAGE ar3_photo 1654x2340 decode 142 ms read 2867 ms cer 12.4 conf 87 rss 351 MB
+PAGE ar4 1654x2340 decode 125 ms read 6253 ms cer 3.8 conf 89 rss 349 MB
+PAGE ar4_photo 1654x2340 decode 144 ms read 5030 ms cer 22.1 conf 87 rss 352 MB
+PAGE en1 1654x2340 decode 113 ms read 992 ms cer 0.0 conf 95 rss 337 MB
+PAGE en1_photo 1654x2340 decode 127 ms read 819 ms cer 0.0 conf 94 rss 331 MB
+PAGE en2 1654x2340 decode 121 ms read 457 ms cer 0.0 conf 95 rss 334 MB
+PAGE en2_photo 1654x2340 decode 131 ms read 494 ms cer 0.0 conf 95 rss 337 MB
+PAGE mx1 1654x2340 decode 120 ms read 2084 ms cer 2.0 conf 92 rss 363 MB
+PAGE mx1_photo 1654x2340 decode 140 ms read 1370 ms cer 6.3 conf 91 rss 355 MB
+PAGE mx2 1654x2340 decode 119 ms read 2056 ms cer 9.4 conf 88 rss 363 MB
+PAGE tr1 1654x2340 decode 136 ms read 1097 ms cer 0.0 conf 95 rss 344 MB
+PAGE tr1_photo 1654x2340 decode 132 ms read 1019 ms cer 0.0 conf 94 rss 334 MB
+PAGE tr2 1654x2340 decode 116 ms read 819 ms cer 0.3 conf 94 rss 336 MB
+PAGE tr2_photo 1654x2340 decode 127 ms read 875 ms cer 0.4 conf 94 rss 342 MB
+PAGE tr3 1654x2340 decode 129 ms read 524 ms cer 0.0 conf 95 rss 345 MB
+PAGE tr3_photo 1654x2340 decode 138 ms read 562 ms cer 0.0 conf 95 rss 338 MB
+PAGE tr4 1654x2340 decode 129 ms read 1178 ms cer 0.4 conf 95 rss 339 MB
+PAGE tr4_photo 1654x2340 decode 146 ms read 1269 ms cer 0.6 conf 93 rss 342 MB
+PDF 12 pages, 4128514 bytes
+PDFPAGE 1 ar1 1654x2339 render 115 ms read 4138 ms cer 5.5 rss 346 MB
+PDFPAGE 2 ar2 1654x2339 render 111 ms read 3422 ms cer 3.0 rss 350 MB
+PDFPAGE 3 ar3 1654x2339 render 108 ms read 3022 ms cer 9.5 rss 357 MB
+PDFPAGE 4 ar4 1654x2339 render 109 ms read 5971 ms cer 2.0 rss 348 MB
+PDFPAGE 5 en1 1654x2339 render 107 ms read 941 ms cer 0.0 rss 320 MB
+PDFPAGE 6 en2 1654x2339 render 130 ms read 458 ms cer 0.0 rss 324 MB
+PDFPAGE 7 mx1 1654x2339 render 129 ms read 2020 ms cer 3.3 rss 345 MB
+PDFPAGE 8 mx2 1654x2339 render 108 ms read 2089 ms cer 8.3 rss 337 MB
+PDFPAGE 9 tr1 1654x2339 render 111 ms read 1059 ms cer 0.0 rss 318 MB
+PDFPAGE 10 tr2 1654x2339 render 110 ms read 813 ms cer 0.4 rss 323 MB
+PDFPAGE 11 tr3 1654x2339 render 104 ms read 516 ms cer 0.0 rss 327 MB
+PDFPAGE 12 tr4 1654x2339 render 136 ms read 1138 ms cer 0.3 rss 304 MB
+PDFTOTAL 27185 ms, rss 342 -> 304 MB
+CANCEL asked at 308 ms, answer "cancelled" after 4587 ms
+CANCEL then read again: 1432 characters
+SEARCH 35 of 36 found the right document (97 %), 26 ms in all; misses ar2:وتفهمكم
+END peak rss 393 MB
+

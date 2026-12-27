@@ -1,0 +1,2 @@
+tap 'Araçlar\nSekme 3 / 3' at 900,2326
+NOT FOUND: Metin çıkar

@@ -1,0 +1,314 @@
+t=16s pss_kb=237634 rss_kb=370058
+t=22s pss_kb=238776 rss_kb=373186
+t=29s pss_kb=238729 rss_kb=373138
+t=35s pss_kb=238729 rss_kb=373138
+t=42s pss_kb=238728 rss_kb=373138
+t=42s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=51s pss_kb=238816 rss_kb=373226
+t=57s pss_kb=238700 rss_kb=373110
+t=64s pss_kb=226880 rss_kb=361290
+t=70s pss_kb=226880 rss_kb=361290
+t=77s pss_kb=226881 rss_kb=361290
+t=77s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=86s pss_kb=227004 rss_kb=361414
+t=92s pss_kb=226889 rss_kb=361298
+t=99s pss_kb=226885 rss_kb=361294
+t=106s pss_kb=226884 rss_kb=361294
+t=112s pss_kb=226885 rss_kb=361294
+t=112s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=121s pss_kb=226885 rss_kb=361294
+t=128s pss_kb=226773 rss_kb=361182
+t=134s pss_kb=226769 rss_kb=361178
+t=141s pss_kb=226768 rss_kb=361178
+t=147s pss_kb=226769 rss_kb=361178
+t=147s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=156s pss_kb=226888 rss_kb=361298
+t=163s pss_kb=226773 rss_kb=361182
+t=169s pss_kb=226768 rss_kb=361178
+t=176s pss_kb=226566 rss_kb=361178
+t=182s pss_kb=226549 rss_kb=361178
+t=182s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=192s pss_kb=226669 rss_kb=361298
+t=198s pss_kb=226548 rss_kb=361182
+t=205s pss_kb=226544 rss_kb=361178
+t=211s pss_kb=226544 rss_kb=361178
+t=217s pss_kb=226544 rss_kb=361178
+t=217s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=227s pss_kb=226732 rss_kb=361366
+t=233s pss_kb=226552 rss_kb=361186
+t=240s pss_kb=226548 rss_kb=361182
+t=246s pss_kb=226550 rss_kb=361094
+t=253s pss_kb=226546 rss_kb=361090
+t=253s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=262s pss_kb=226650 rss_kb=361194
+t=268s pss_kb=226532 rss_kb=361078
+t=275s pss_kb=226528 rss_kb=361074
+t=281s pss_kb=226528 rss_kb=361074
+t=288s pss_kb=226528 rss_kb=361074
+t=288s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=297s pss_kb=225624 rss_kb=360170
+t=303s pss_kb=225508 rss_kb=360054
+t=310s pss_kb=225504 rss_kb=360050
+t=316s pss_kb=225504 rss_kb=360050
+t=323s pss_kb=225504 rss_kb=360050
+t=323s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=332s pss_kb=225624 rss_kb=360170
+t=338s pss_kb=225508 rss_kb=360054
+t=345s pss_kb=225504 rss_kb=360050
+t=351s pss_kb=225504 rss_kb=360050
+t=358s pss_kb=225504 rss_kb=360050
+t=358s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=367s pss_kb=225624 rss_kb=360170
+t=373s pss_kb=225508 rss_kb=360054
+t=380s pss_kb=225504 rss_kb=360050
+t=387s pss_kb=225464 rss_kb=360050
+t=393s pss_kb=225464 rss_kb=360050
+t=393s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=402s pss_kb=225440 rss_kb=360026
+t=409s pss_kb=225321 rss_kb=359910
+t=415s pss_kb=225317 rss_kb=359906
+t=422s pss_kb=225317 rss_kb=359906
+t=428s pss_kb=225317 rss_kb=359906
+t=428s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=437s pss_kb=225437 rss_kb=360026
+t=444s pss_kb=225321 rss_kb=359910
+t=450s pss_kb=225317 rss_kb=359906
+t=457s pss_kb=225317 rss_kb=359906
+t=463s pss_kb=225348 rss_kb=359794
+t=463s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=473s pss_kb=225428 rss_kb=359874
+t=479s pss_kb=225308 rss_kb=359754
+t=486s pss_kb=225213 rss_kb=359722
+t=492s pss_kb=225210 rss_kb=359722
+t=499s pss_kb=225210 rss_kb=359722
+t=499s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=508s pss_kb=225373 rss_kb=359842
+t=515s pss_kb=225257 rss_kb=359726
+t=521s pss_kb=225253 rss_kb=359722
+t=528s pss_kb=225253 rss_kb=359722
+t=534s pss_kb=225253 rss_kb=359722
+t=534s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=543s pss_kb=225385 rss_kb=359854
+t=550s pss_kb=225273 rss_kb=359742
+t=556s pss_kb=225253 rss_kb=359722
+t=563s pss_kb=225253 rss_kb=359722
+t=569s pss_kb=225253 rss_kb=359722
+t=569s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=578s pss_kb=225373 rss_kb=359842
+t=585s pss_kb=225257 rss_kb=359726
+t=591s pss_kb=225253 rss_kb=359722
+t=598s pss_kb=225253 rss_kb=359722
+t=605s pss_kb=225176 rss_kb=359722
+t=605s state: RUN Masa
+Sekme 1 / 3 | Dosyalar
+Sekme 2 / 3 | Araçlar
+Sekme 3 / 3
+t=614s pss_kb=225193 rss_kb=359842
+t=620s pss_kb=225077 rss_kb=359726
+t=627s pss_kb=225073 rss_kb=359722
+t=633s pss_kb=225073 rss_kb=359722
+t=640s pss_kb=176023 rss_kb=310452
+t=640s state: STOP: foreground is com.whatsapp, not touching the phone
+FOREGROUND-LOST
+t=647s pss_kb=176121 rss_kb=309604
+t=653s pss_kb=175542 rss_kb=308468
+t=660s pss_kb=174998 rss_kb=307672
+t=666s pss_kb=173252 rss_kb=305384
+t=673s pss_kb=173788 rss_kb=304764
+t=673s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=680s pss_kb=173786 rss_kb=304764
+t=686s pss_kb=173786 rss_kb=304764
+t=693s pss_kb=173798 rss_kb=304776
+t=700s pss_kb=173798 rss_kb=304776
+t=706s pss_kb=173548 rss_kb=303252
+t=706s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=713s pss_kb=173548 rss_kb=303252
+t=720s pss_kb=174122 rss_kb=302456
+t=726s pss_kb=174123 rss_kb=302456
+t=733s pss_kb=174108 rss_kb=302368
+t=739s pss_kb=174108 rss_kb=302368
+t=739s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=746s pss_kb=174123 rss_kb=302384
+t=753s pss_kb=174123 rss_kb=302384
+t=759s pss_kb=162031 rss_kb=290292
+t=766s pss_kb=162031 rss_kb=290292
+t=772s pss_kb=162067 rss_kb=290328
+t=772s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=779s pss_kb=162068 rss_kb=290328
+t=786s pss_kb=161960 rss_kb=290220
+t=792s pss_kb=161950 rss_kb=289432
+t=799s pss_kb=161960 rss_kb=287680
+t=805s pss_kb=161927 rss_kb=277596
+t=805s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=812s pss_kb=161939 rss_kb=277608
+t=819s pss_kb=161659 rss_kb=277336
+t=825s pss_kb=157544 rss_kb=273228
+t=832s pss_kb=157544 rss_kb=273228
+t=839s pss_kb=157544 rss_kb=273228
+t=839s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=845s pss_kb=157544 rss_kb=273228
+t=852s pss_kb=157544 rss_kb=273228
+t=858s pss_kb=157544 rss_kb=273228
+t=865s pss_kb=157544 rss_kb=273228
+t=872s pss_kb=157544 rss_kb=273228
+t=872s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=878s pss_kb=157257 rss_kb=272948
+t=885s pss_kb=152405 rss_kb=268100
+t=892s pss_kb=152404 rss_kb=268100
+t=898s pss_kb=152405 rss_kb=268100
+t=905s pss_kb=152335 rss_kb=268020
+t=905s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=911s pss_kb=152336 rss_kb=268020
+t=918s pss_kb=152329 rss_kb=268020
+t=924s pss_kb=152329 rss_kb=268020
+t=931s pss_kb=152274 rss_kb=268020
+t=938s pss_kb=152273 rss_kb=268020
+t=938s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=944s pss_kb=151897 rss_kb=267648
+t=951s pss_kb=151897 rss_kb=267648
+t=958s pss_kb=151611 rss_kb=256176
+t=964s pss_kb=151631 rss_kb=256200
+t=971s pss_kb=151635 rss_kb=256208
+t=971s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=977s pss_kb=151635 rss_kb=256212
+t=984s pss_kb=151635 rss_kb=256220
+t=991s pss_kb=151635 rss_kb=256224
+t=997s pss_kb=151635 rss_kb=256228
+t=1004s pss_kb=151247 rss_kb=255884
+t=1004s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=1011s pss_kb=151247 rss_kb=255892
+t=1017s pss_kb=151247 rss_kb=255896
+t=1024s pss_kb=151247 rss_kb=255904
+t=1030s pss_kb=151247 rss_kb=255904
+t=1037s pss_kb=151247 rss_kb=255912
+t=1037s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=1044s pss_kb=151246 rss_kb=255916
+t=1050s pss_kb=151246 rss_kb=255920
+t=1057s pss_kb=151246 rss_kb=255924
+t=1063s pss_kb=151070 rss_kb=255756
+t=1070s pss_kb=151070 rss_kb=255760
+t=1070s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=1077s pss_kb=151070 rss_kb=255768
+t=1083s pss_kb=151070 rss_kb=255772
+t=1090s pss_kb=151070 rss_kb=255780
+t=1096s pss_kb=151070 rss_kb=255784
+t=1103s pss_kb=151070 rss_kb=255788
+t=1103s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=1110s pss_kb=151070 rss_kb=255792
+t=1116s pss_kb=151070 rss_kb=255800
+t=1123s pss_kb=150958 rss_kb=255692
+t=1129s pss_kb=150958 rss_kb=255692
+t=1136s pss_kb=150958 rss_kb=255692
+t=1136s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=1143s pss_kb=150958 rss_kb=255700
+t=1149s pss_kb=150958 rss_kb=255700
+t=1156s pss_kb=150958 rss_kb=255704
+t=1162s pss_kb=150958 rss_kb=255708
+t=1169s pss_kb=150958 rss_kb=255712
+t=1169s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=1176s pss_kb=150958 rss_kb=255716
+t=1182s pss_kb=150862 rss_kb=255624
+t=1189s pss_kb=150862 rss_kb=255628
+t=1196s pss_kb=150862 rss_kb=255628
+t=1202s pss_kb=150862 rss_kb=255628
+t=1202s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=1209s pss_kb=150874 rss_kb=255652
+t=1215s pss_kb=150874 rss_kb=255656
+t=1222s pss_kb=150874 rss_kb=255664
+t=1229s pss_kb=150874 rss_kb=255664
+t=1235s pss_kb=150853 rss_kb=255672
+t=1235s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=1242s pss_kb=148116 rss_kb=238772
+t=1248s pss_kb=148023 rss_kb=238692
+t=1255s pss_kb=148000 rss_kb=238700
+t=1261s pss_kb=147914 rss_kb=237960
+t=1268s pss_kb=147597 rss_kb=234812
+t=1268s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=1275s pss_kb=147597 rss_kb=234824
+t=1281s pss_kb=147596 rss_kb=234828
+t=1288s pss_kb=147596 rss_kb=234836
+t=1294s pss_kb=147596 rss_kb=234840
+t=1301s pss_kb=147596 rss_kb=234844
+t=1301s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=1308s pss_kb=147596 rss_kb=234848
+t=1314s pss_kb=147596 rss_kb=234856
+t=1321s pss_kb=147596 rss_kb=234856
+t=1327s pss_kb=147596 rss_kb=234860
+t=1334s pss_kb=147596 rss_kb=234864
+t=1334s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST
+t=1341s pss_kb=147596 rss_kb=232828
+t=1347s pss_kb=147596 rss_kb=232828
+t=1354s pss_kb=147596 rss_kb=232832
+t=1360s pss_kb=147596 rss_kb=232836
+t=1367s pss_kb=147596 rss_kb=232844
+t=1367s state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST

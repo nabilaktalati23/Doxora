@@ -1,0 +1,25 @@
+START 12 pages, rss 147 MB
+AUTO ar1 read 3334 ms cer 5.54 conf 87 rss 271 MB
+AUTO ar1_photo read 3998 ms cer 14.67 conf 80 rss 344 MB
+AUTO ar2 read 3009 ms cer 3.81 conf 88 rss 349 MB
+AUTO ar2_photo read 3169 ms cer 7.63 conf 85 rss 344 MB
+AUTO ar3 read 2658 ms cer 8.38 conf 88 rss 352 MB
+AUTO ar3_photo read 2497 ms cer 29.82 conf 88 rss 351 MB
+AUTO ar4 read 5337 ms cer 3.82 conf 89 rss 350 MB
+AUTO ar4_photo read 4131 ms cer 28.10 conf 86 rss 352 MB
+AUTO en1 read 673 ms cer 0.00 conf 95 rss 318 MB
+AUTO en1_photo read 713 ms cer 0.17 conf 94 rss 338 MB
+AUTO en2 read 420 ms cer 0.00 conf 95 rss 340 MB
+AUTO en2_photo read 440 ms cer 0.00 conf 95 rss 334 MB
+AUTO mx1 read 1556 ms cer 2.03 conf 92 rss 349 MB
+AUTO mx1_photo read 1055 ms cer 6.35 conf 91 rss 356 MB
+AUTO mx2 read 1730 ms cer 9.44 conf 88 rss 356 MB
+AUTO tr1 read 844 ms cer 0.00 conf 95 rss 327 MB
+AUTO tr1_photo read 911 ms cer 0.00 conf 94 rss 345 MB
+AUTO tr2 read 718 ms cer 0.29 conf 94 rss 336 MB
+AUTO tr2_photo read 734 ms cer 0.58 conf 94 rss 342 MB
+AUTO tr3 read 472 ms cer 0.00 conf 95 rss 345 MB
+AUTO tr3_photo read 497 ms cer 0.00 conf 94 rss 335 MB
+AUTO tr4 read 1023 ms cer 0.35 conf 95 rss 339 MB
+AUTO tr4_photo read 1045 ms cer 0.71 conf 93 rss 336 MB
+END peak rss 380 MB

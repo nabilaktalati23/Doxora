@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.document_app"
+    namespace = "com.doxora.app"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -15,8 +15,7 @@ android {
     }
 
     defaultConfig {
-        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.document_app"
+        applicationId = "com.doxora.app"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
@@ -42,6 +41,14 @@ kotlin {
     compilerOptions {
         jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
     }
+}
+
+dependencies {
+    // Tesseract 5.5 for the on-device text reading (Phase 9, record 0014). The
+    // library is only published on JitPack, so the checked file is kept in
+    // `libs/` (sha-256 in `libs/SHA256SUMS`) and the build needs no extra
+    // repository.
+    implementation(files("libs/tesseract4android-4.9.0.aar"))
 }
 
 flutter {

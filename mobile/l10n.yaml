@@ -1,0 +1,8 @@
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+nullable-getter: false
+format: true
+# The generated localizationsDelegates list references the deprecated SDK
+# delegates. app.dart does not use that list; it uses the material_ui delegates.
+header: "// ignore_for_file: deprecated_member_use"

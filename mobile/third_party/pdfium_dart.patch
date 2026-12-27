@@ -1,0 +1,13 @@
+--- a/hook/build.dart
++++ b/hook/build.dart
+@@ -13,6 +13,10 @@
+ void main(List<String> args) async {
+   await build(args, (input, output) async {
+     if (!input.config.buildCodeAssets) return;
++    // DOXORA PATCH (see third_party/README.md): only Android needs PDFium here. The
++    // Windows host that runs `flutter test` has no C toolchain, and the unit tests
++    // use fakes. The Android path below is unchanged, SHA-256 check included.
++    if (input.config.code.targetOS != OS.android) return;
+ 
+     // Process-wide PDFium gate: a tiny dylib whose statics are shared across
+     // Flutter engines in one OS process. Built on every platform, including iOS

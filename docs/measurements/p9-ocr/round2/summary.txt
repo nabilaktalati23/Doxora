@@ -1,0 +1,3 @@
+set A finished: peak PSS sampled 292 MB; last line: END peak rss 393 MB
+set B finished: peak PSS sampled 303 MB; last line: END peak rss 401 MB
+ALLDONE

@@ -120,7 +120,7 @@ if ($runMobile) {
         Invoke-Step 'mobile: flutter pub get' $mobileDir { flutter pub get }
         $pubGetOk = $script:lastStepOk
         if ($pubGetOk) {
-            Invoke-Step 'mobile: dart format (check only)' $mobileDir { dart format --output=none --set-exit-if-changed . }
+            Invoke-Step 'mobile: dart format (check only)' $mobileDir { dart format --output=none --set-exit-if-changed lib test tool }  # not third_party/: other people's code, kept as it is
             Invoke-Step 'mobile: flutter analyze' $mobileDir { flutter analyze }
             Invoke-Step 'mobile: flutter test' $mobileDir { flutter test }
         }

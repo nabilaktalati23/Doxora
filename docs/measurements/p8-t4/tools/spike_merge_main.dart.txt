@@ -1,0 +1,286 @@
+// Spike for P8-T4 (outside the repository): memory, time, temp disk and cancel
+// behaviour of merging PDFs with pdfrx 3.2.0 / pdfrx_engine 0.10.0.
+// One scenario per process (scenario.txt), so VmHWM is the peak of that scenario.
+import 'dart:async';
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter/widgets.dart';
+import 'package:path_provider/path_provider.dart';
+import 'package:pdfrx/pdfrx.dart';
+
+const parentPath = '/sdcard/Android/data/com.doxora.spike.merge_spike/files';
+const dirPath = '$parentPath/data';
+
+int _kb(String text, String key) {
+  final m = RegExp('^$key:\\s+(\\d+) kB', multiLine: true).firstMatch(text);
+  return m == null ? -1 : int.parse(m.group(1)!);
+}
+
+Map<String, double> mem() {
+  final status = File('/proc/self/status').readAsStringSync();
+  double pss = -1;
+  try {
+    pss = _kb(File('/proc/self/smaps_rollup').readAsStringSync(), 'Pss') / 1024;
+  } catch (_) {}
+  return {
+    'rss': _kb(status, 'VmRSS') / 1024,
+    'hwm': _kb(status, 'VmHWM') / 1024,
+    'pss': pss,
+  };
+}
+
+double _treeMb(Directory d) {
+  var total = 0;
+  try {
+    if (!d.existsSync()) return 0;
+    for (final e in d.listSync(recursive: true, followLinks: false)) {
+      if (e is File) {
+        try {
+          total += e.lengthSync();
+        } catch (_) {}
+      }
+    }
+  } catch (_) {}
+  return total / 1048576;
+}
+
+class Sampler {
+  Sampler(this.outPath);
+  final String outPath;
+  Timer? _t;
+  double peakRss = 0, peakPss = 0, peakTmp = 0, peakOut = 0;
+  void start() {
+    reset();
+    _t = Timer.periodic(const Duration(milliseconds: 120), (_) => tick());
+  }
+
+  void reset() {
+    peakRss = peakPss = peakTmp = peakOut = 0;
+  }
+
+  void tick() {
+    final m = mem();
+    if (m['rss']! > peakRss) peakRss = m['rss']!;
+    if (m['pss']! > peakPss) peakPss = m['pss']!;
+    final tmp = _treeMb(Directory.systemTemp);
+    if (tmp > peakTmp) peakTmp = tmp;
+    final f = File(outPath);
+    final o = f.existsSync() ? f.lengthSync() / 1048576 : 0.0;
+    if (o > peakOut) peakOut = o;
+  }
+
+  void stop() => _t?.cancel();
+}
+
+final _sw = Stopwatch()..start();
+late String scenario;
+late Sampler sampler;
+
+void log(String stage, [Map<String, Object?> extra = const {}]) {
+  sampler.tick();
+  final m = mem();
+  final line = jsonEncode({
+    'scenario': scenario,
+    'stage': stage,
+    't_s': double.parse((_sw.elapsedMilliseconds / 1000).toStringAsFixed(2)),
+    'rss_mb': m['rss']!.round(),
+    'pss_mb': m['pss']!.round(),
+    'hwm_mb': m['hwm']!.round(),
+    'stagePeakRss_mb': sampler.peakRss.round(),
+    'stagePeakPss_mb': sampler.peakPss.round(),
+    'stagePeakTmp_mb': sampler.peakTmp.round(),
+    'stagePeakOut_mb': sampler.peakOut.round(),
+    ...extra,
+  });
+  sampler.reset();
+  File('$dirPath/results.txt').writeAsStringSync('$line\n', mode: FileMode.append);
+  // ignore: avoid_print
+  print('SPIKE $line');
+}
+
+Future<PdfDocument> openDoc(String name, {String? password}) {
+  var asked = false;
+  return PdfDocument.openFile(
+    '$dirPath/$name',
+    passwordProvider: () {
+      if (asked) return null;
+      asked = true;
+      return password;
+    },
+    firstAttemptByEmptyPassword: password == null,
+  );
+}
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  runApp(const SizedBox());
+  // The app must create its own external folder; the shell then adds `data/`.
+  await getExternalStorageDirectory(); // makes Android/data/<pkg>/files as the app
+  Directory(parentPath).createSync(recursive: true);
+  if (!File('$dirPath/scenario.txt').existsSync()) exit(0);
+  await pdfrxFlutterInitialize();
+  scenario = File('$dirPath/scenario.txt').readAsStringSync().trim();
+  final outPath = '$dirPath/out_$scenario.pdf';
+  try {
+    File(outPath).deleteSync();
+  } catch (_) {}
+  sampler = Sampler(outPath)..start();
+  log('start');
+  try {
+    await run(outPath);
+  } catch (e, st) {
+    log('ERROR', {'error': '${e.runtimeType}: $e', 'st': st.toString().split('\n').take(3).join(' | ')});
+  }
+  sampler.stop();
+  log('end');
+  File('$dirPath/done_$scenario.txt').writeAsStringSync('done');
+  exit(0);
+}
+
+Future<void> run(String outPath) async {
+  final three = ['b_scan12.pdf', 'c_big50.pdf', 'd_pages200.pdf'];
+  final two = ['b_scan12.pdf', 'c_big50.pdf'];
+  switch (scenario) {
+    case 'm1_all3':
+      await mergeSave(three, outPath);
+    case 'm1_two':
+      await mergeSave(two, outPath);
+    case 'm2_two':
+      await mergeEncode(two, outPath);
+    case 'm3_cancel_early':
+      await mergeSave(three, outPath, cancelAfterMs: 1500);
+    case 'm3_cancel_chunks':
+      await mergeSave(three, outPath, cancelAfterChunks: 50);
+    case 'm5_resources':
+      await resources();
+    case 'm4_protected':
+      await mergeProtected(outPath);
+    default:
+      log('unknown scenario');
+  }
+}
+
+Future<List<PdfDocument>> openAll(List<String> names) async {
+  final docs = <PdfDocument>[];
+  for (final n in names) {
+    final sw = Stopwatch()..start();
+    docs.add(await openDoc(n));
+    log('open $n', {'pages': docs.last.pages.length, 'open_ms': sw.elapsedMilliseconds});
+  }
+  return docs;
+}
+
+Future<void> mergeSave(List<String> names, String outPath, {int? cancelAfterMs, int? cancelAfterChunks}) async {
+  final docs = await openAll(names);
+  final out = await PdfDocument.createNew(sourceName: 'merged.pdf');
+  out.pages = [for (final d in docs) ...d.pages];
+  log('pages assigned', {'pages': out.pages.length});
+  final raf = File(outPath).openSync(mode: FileMode.write);
+  final token = PdfDocumentSaveCancellationToken();
+  var chunks = 0;
+  int? cancelAt;
+  if (cancelAfterMs != null) {
+    Timer(Duration(milliseconds: cancelAfterMs), () {
+      cancelAt = _sw.elapsedMilliseconds;
+      token.cancel();
+      log('cancel requested (timer)');
+    });
+  }
+  final sw = Stopwatch()..start();
+  try {
+    final total = await out.saveTo(
+      (buf, pos) async {
+        chunks++;
+        await raf.writeFrom(buf);
+        if (cancelAfterChunks != null && chunks == cancelAfterChunks) {
+          cancelAt = _sw.elapsedMilliseconds;
+          token.cancel();
+          log('cancel requested (chunk $chunks)');
+        }
+        return buf.length;
+      },
+      cancellationToken: token,
+    );
+    raf.closeSync();
+    log('saveTo done', {'bytes': total, 'save_ms': sw.elapsedMilliseconds, 'chunks': chunks});
+    final check = await PdfDocument.openFile(outPath);
+    log('output reopened', {'pages': check.pages.length, 'encrypted': check.isEncrypted});
+    check.dispose();
+  } on PdfDocumentSaveCancelledException {
+    raf.closeSync();
+    final latency = cancelAt == null ? null : _sw.elapsedMilliseconds - cancelAt!;
+    log('save cancelled', {
+      'cancel_latency_ms': latency,
+      'chunks_written': chunks,
+      'out_exists': File(outPath).existsSync(),
+      'out_mb': File(outPath).existsSync() ? (File(outPath).lengthSync() / 1048576).round() : 0,
+      'tmp_left_mb': _treeMb(Directory.systemTemp).round(),
+    });
+  } finally {
+    for (final d in docs) {
+      d.dispose();
+    }
+    out.dispose();
+  }
+  log('disposed', {'tmp_left_mb': _treeMb(Directory.systemTemp).round()});
+}
+
+Future<void> mergeEncode(List<String> names, String outPath) async {
+  final docs = await openAll(names);
+  final out = await PdfDocument.createNew(sourceName: 'merged.pdf');
+  out.pages = [for (final d in docs) ...d.pages];
+  log('pages assigned', {'pages': out.pages.length});
+  final sw = Stopwatch()..start();
+  final bytes = await out.encodePdf();
+  log('encodePdf done', {'bytes': bytes.length, 'encode_ms': sw.elapsedMilliseconds});
+  File(outPath).writeAsBytesSync(bytes);
+  log('written');
+  for (final d in docs) {
+    d.dispose();
+  }
+  out.dispose();
+}
+
+Future<void> mergeProtected(String outPath) async {
+  final prot = await openDoc('j_protected_known.pdf', password: 'Zx9Qp-Lk4w');
+  log('open protected', {'pages': prot.pages.length, 'encrypted': prot.isEncrypted});
+  final plain = await openDoc('b_scan12.pdf');
+  final out = await PdfDocument.createNew(sourceName: 'merged.pdf');
+  out.pages = [...prot.pages, ...plain.pages];
+  final raf = File(outPath).openSync(mode: FileMode.write);
+  final total = await out.saveTo((buf, pos) async {
+    await raf.writeFrom(buf);
+    return buf.length;
+  });
+  raf.closeSync();
+  log('saved', {'bytes': total});
+  prot.dispose();
+  plain.dispose();
+  out.dispose();
+  // Re-open WITHOUT a password: if this works the output is not protected.
+  try {
+    final check = await PdfDocument.openFile(outPath, passwordProvider: () => null, firstAttemptByEmptyPassword: true);
+    log('reopened without password', {'pages': check.pages.length, 'encrypted': check.isEncrypted});
+    check.dispose();
+  } catch (e) {
+    log('reopen without password FAILED', {'error': '${e.runtimeType}: $e'});
+  }
+}
+
+Future<void> resources() async {
+  final mi = File('/proc/meminfo').readAsStringSync();
+  log('meminfo', {
+    'MemAvailable_mb': _kb(mi, 'MemAvailable') ~/ 1024,
+    'MemFree_mb': _kb(mi, 'MemFree') ~/ 1024,
+    'MemTotal_mb': _kb(mi, 'MemTotal') ~/ 1024,
+  });
+  for (final path in [dirPath, Directory.systemTemp.path]) {
+    try {
+      final r = await Process.run('df', ['-k', path]);
+      log('df', {'path': path, 'exit': r.exitCode, 'out': r.stdout.toString().trim(), 'err': r.stderr.toString().trim()});
+    } catch (e) {
+      log('df failed', {'path': path, 'error': '${e.runtimeType}: $e'});
+    }
+  }
+}

@@ -1,0 +1,22 @@
+== lab12
+pages src/out: 12 12  bytes 3517 -> 4962
+output place i holds source page: [2, 3, 1, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+rotate src: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  out: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+annots src: [[], [], [], [], [], [], [], [], [], [], [], []]  out: [[], [], [], [], [], [], [], [], [], [], [], []]
+catalog src: []  out: []
+encrypted: False False  Info src:   out: <</CreationDate(D:20261213132714+03'00')/Creator(PDFium)/Producer(PDFium)>>
+== e_text_tr_ar
+pages src/out: 6 6  bytes 66927 -> 186597
+output place i holds source page: [2, 'dup', 'dup', 4, 'dup', 6]
+rotate src: [0, 0, 0, 0, 0, 0]  out: [0, 0, 0, 0, 0, 0]
+annots src: [[], [], [], [], [], []]  out: [[], [], [], [], [], []]
+catalog src: ['Lang', 'MarkInfo', 'StructTreeRoot', 'ViewerPreferences']  out: []
+encrypted: False False  Info src: <</Title <FEFF00460061007400750072006100202014002006410627062A064806310629>
+/Cre  out: <</CreationDate(D:20261213132858+03'00')/Creator(PDFium)/Producer(PDFium)>>
+== rich12
+pages src/out: 12 12  bytes 30501 -> 30058
+output place i holds source page: [2, 3, 1, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+rotate src: [0, 90, 180, 270, 0, 0, 90, 90, 90, 90, 0, 180]  out: [90, 180, 0, 270, 0, 0, 90, 90, 90, 90, 0, 180]
+annots src: [['Link:Dest', 'Link:URI'], ['Text'], ['Widget'], [], [], [], [], [], [], [], [], []]  out: [['Text'], ['Widget'], ['Link', 'Link:URI'], [], [], [], [], [], [], [], [], []]
+catalog src: ['AcroForm', 'Lang', 'Metadata', 'Outlines', 'PageLabels']  out: []
+encrypted: False False  Info src: << /Title <FEFF00420061015F006C0131006B002000760065002006390646064806270646> /Au  out: <</CreationDate(D:20261213133436+03'00')/Creator(PDFium)/Producer(PDFium)>>

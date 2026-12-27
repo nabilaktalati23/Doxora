@@ -12,6 +12,18 @@
 !.env.sample
 !.env.template
 *.env
+.envrc
+*.env.local
+*.env.bak
+*.env.backup
+# The example files are committed, so no rule can protect them: never type a real value into one.
+
+# Access codes and tokens saved to a file, for example while setting up Render.
+*.token
+*.accesscode
+access_code*.txt
+access-code*.txt
+render-env*.txt
 # Signing material and keys. These must never enter history.
 *.jks
 *.keystore
@@ -73,7 +85,14 @@ local.properties
 .externalNativeBuild/
 captures/
 *.apk
+*.apks
+*.xapk
+*.apkm
 *.aab
+# Hand-in folder: the APK files stay outside Git (older ones contain an access code).
+# Only the checksum of the final APK is kept.
+/delivery/*.apk.*
+!/delivery/Doxora-1.0.0.apk.sha256
 *.ap_
 *.dex
 *.hprof

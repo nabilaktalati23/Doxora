@@ -1,0 +1,55 @@
+page               | raw cer  wer  miss extra order(found) | org cer  wer  miss extra order(found)
+s_ar_cols          |   6.7  22.2  16.7  18.9 100.0( 75.0) |   6.7  22.2  16.7  18.9 100.0( 75.0)
+    elements: heading1 heading3 paragraph paragraph heading3 paragraph paragraph heading2 paragraph paragraph paragraph paragraph paragraph
+    truth:    heading1 heading2 paragraph paragraph heading2 paragraph paragraph pagenum
+s_ar_mixed         |  10.9  23.8  15.5  21.1  98.5( 92.3) |  10.3  22.6  15.5  21.1 100.0( 92.3)
+    elements: header heading1 paragraph heading3 heading2 table list heading3 pageNumber
+    truth:    header heading1 paragraph heading2 table list footer pagenum
+s_ar_report        |   7.4  18.3  17.6  17.6 100.0( 93.8) |   6.9  17.6  17.6  17.6 100.0( 93.8)
+    elements: header heading1 heading3 paragraph paragraph heading3 heading2 list heading2 list heading3 list footer pageNumber
+    truth:    header heading1 heading2 paragraph paragraph heading2 list heading2 list footer pagenum
+s_ar_table         |  42.0  65.7  55.7  51.6 100.0( 27.3) |  42.0  65.7  55.7  51.6 100.0( 27.3)
+    elements: heading1 paragraph paragraph paragraph heading1 paragraph paragraph pageNumber
+    truth:    header heading1 paragraph table paragraph footer pagenum
+s_doc_p1           |   4.1  12.7   9.5   9.5  76.2(100.0) |   3.0   9.5   9.5   9.5  76.2(100.0)
+    elements: header heading1 paragraph paragraph heading2 paragraph paragraph footer pageNumber
+    truth:    header heading1 paragraph heading2 paragraph footer pagenum
+s_doc_p2           |  61.7  77.8  13.3  13.3  66.7( 66.7) |  27.1  37.8  13.3  13.3  73.3( 66.7)
+    elements: header heading2 paragraph paragraph heading1 paragraph heading1 paragraph paragraph paragraph paragraph pageNumber
+    truth:    header heading2 table paragraph footer pagenum
+s_doc_p3           |  22.4  34.7  16.3  16.3  78.6(100.0) |   5.9  18.4  16.3  16.3  78.6(100.0)
+    elements: header heading1 list heading2 paragraph footer pageNumber
+    truth:    header heading2 list paragraph footer pagenum
+s_en_cols          |   0.4   1.1   1.1   0.0 100.0( 87.5) |   0.4   1.1   1.1   0.0 100.0( 87.5)
+    elements: heading1 heading2 paragraph paragraph heading2 paragraph paragraph
+    truth:    heading1 heading2 paragraph paragraph heading2 paragraph paragraph pagenum
+s_en_plain_table   |   0.9   3.4   3.4   1.7 100.0( 88.9) |   0.9   3.4   3.4   1.7 100.0( 88.9)
+    elements: heading1 paragraph table paragraph
+    truth:    heading1 paragraph table paragraph pagenum
+s_en_report        |   2.0   6.5   3.3   4.3  99.2(100.0) |   1.3   4.3   3.3   4.3 100.0(100.0)
+    elements: header header heading1 heading2 paragraph paragraph heading2 table heading2 paragraph list footer pageNumber
+    truth:    header heading1 heading2 paragraph heading2 table heading2 list footer pagenum
+s_mx_trilingual    |   2.4   3.9   3.9   3.9  85.7(100.0) |   2.4   3.9   3.9   3.9  85.7(100.0)
+    elements: heading1 paragraph paragraph paragraph heading2 paragraph pageNumber
+    truth:    heading1 paragraph heading2 paragraph heading2 paragraph pagenum
+s_tr_cols          |   1.6   2.7   1.4   1.4 100.0( 87.5) |   1.6   2.7   1.4   1.4 100.0( 87.5)
+    elements: header heading1 heading2 paragraph paragraph heading2 paragraph paragraph
+    truth:    heading1 heading2 paragraph paragraph heading2 paragraph paragraph pagenum
+s_tr_letter        |   1.1   2.0   2.0   1.0  99.0( 93.8) |   1.3   3.0   2.0   2.0  99.0( 93.8)
+    elements: header heading1 paragraph heading2 table paragraph heading2 list footer footer
+    truth:    header heading1 paragraph heading2 table paragraph heading2 list footer pagenum
+--------------------------------------------------------------------------------------------------
+mean of 13         |  12.6  21.1  12.3  12.4  92.6 |   8.4  16.3  12.3  12.4  93.3
+
+structure of the organised text (matched by text, one block to one element):
+kind        real  found  recall  result  precision
+heading       31     30     97%     39        77%
+paragraph     29     24     83%     48        50%
+list           6      5     83%      7        71%
+table          6      4     67%      4       100%
+header         8      7     88%      9        78%
+footer         8      5     63%      6        83%
+pageNumber    13      6     46%      8        75%
+heading level right: 26 of 30
+list item count right: 4 of 5
+table shape right: 4 of 4, cells right: 68 of 68

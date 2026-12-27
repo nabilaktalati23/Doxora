@@ -1,0 +1,322 @@
+// Scenarios of the P8-T6 spike (rotation of the pages of a PDF). Part of main.dart.
+part of 'main.dart';
+
+const protPassword = 'Zx9Qp-Lk4w';
+
+Future<void> runRotate(String outPath) async {
+  switch (scenario) {
+    // Correctness and preservation on the rich 12-page file (each page turned by (page number mod 4) quarter turns).
+    case 'r_rich_inplace':
+      await rotateCase('r_rich12.pdf', outPath, mode: 'inplace', render: true);
+    case 'r_rich_createnew':
+      await rotateCase('r_rich12.pdf', outPath, mode: 'createnew', render: true);
+    case 'r_rich_incr':
+      await rotateCase('r_rich12.pdf', outPath, mode: 'inplace', incremental: true);
+    // The signed file: nothing turned (baseline of a plain save), then page 1 turned, in the three ways.
+    case 'r_sig_inplace_noop':
+      await rotateCase('r_signed.pdf', outPath, mode: 'inplace', noop: true);
+    case 'r_sig_inplace':
+      await rotateCase('r_signed.pdf', outPath, mode: 'inplace');
+    case 'r_sig_incr':
+      await rotateCase('r_signed.pdf', outPath, mode: 'inplace', incremental: true);
+    case 'r_sig_createnew':
+      await rotateCase('r_signed.pdf', outPath, mode: 'createnew');
+    // The protected file (RC4, password known).
+    case 'r_prot_keep':
+      await rotateCase('j_protected_known.pdf', outPath, mode: 'inplace', password: protPassword);
+    case 'r_prot_remove':
+      await rotateCase('j_protected_known.pdf', outPath, mode: 'inplace', password: protPassword, removeSecurity: true);
+    case 'r_prot_createnew':
+      await rotateCase('j_protected_known.pdf', outPath, mode: 'createnew', password: protPassword);
+    case 'r_prot_incr':
+      await rotateCase('j_protected_known.pdf', outPath, mode: 'inplace', password: protPassword, incremental: true);
+    case 'r_aes128_keep':
+      await rotateCase('r_prot_aes128.pdf', outPath, mode: 'inplace', password: 'aes128pw', render: true);
+    case 'r_aes256_keep':
+      await rotateCase('r_prot_aes256.pdf', outPath, mode: 'inplace', password: 'aes256pw', render: true);
+    case 'r_aes128_remove':
+      await rotateCase('r_prot_aes128.pdf', outPath, mode: 'inplace', password: 'aes128pw', removeSecurity: true, render: true);
+    case 'r_aes256_remove':
+      await rotateCase('r_prot_aes256.pdf', outPath, mode: 'inplace', password: 'aes256pw', removeSecurity: true, render: true);
+    case 'r_aes256_createnew':
+      await rotateCase('r_prot_aes256.pdf', outPath, mode: 'createnew', password: 'aes256pw', render: true);
+    // Size and time.
+    case 'r_b12_inplace':
+      await rotateCase('b_scan12.pdf', outPath, mode: 'inplace', all: 1);
+    case 'r_b12_createnew':
+      await rotateCase('b_scan12.pdf', outPath, mode: 'createnew', all: 1);
+    case 'r_d200_inplace':
+      await rotateCase('d_pages200.pdf', outPath, mode: 'inplace', all: 1);
+    case 'r_d200_createnew':
+      await rotateCase('d_pages200.pdf', outPath, mode: 'createnew', all: 1);
+    case 'r_d200_incr':
+      await rotateCase('d_pages200.pdf', outPath, mode: 'inplace', all: 1, incremental: true);
+    // Cancel while saving the big file.
+    case 'r_d200_cancel_inplace':
+      await rotateCase('d_pages200.pdf', outPath, mode: 'inplace', all: 1, cancelAfterMs: 2500);
+    case 'r_d200_cancel_createnew':
+      await rotateCase('d_pages200.pdf', outPath, mode: 'createnew', all: 1, cancelAfterMs: 2500);
+    // The grid of thumbnails of the big file, and a save while it is alive.
+    case 'r_thumbs_d200':
+      await thumbs('d_pages200.pdf', saveWhileOpen: false, outPath: outPath);
+    case 'r_thumbs_save_d200':
+      await thumbs('d_pages200.pdf', saveWhileOpen: true, outPath: outPath);
+    case 'r_thumbs_b12':
+      await thumbs('b_scan12.pdf', saveWhileOpen: false, outPath: outPath);
+    case 'r_objstm_inplace':
+      await rotateCase('r_objstm12.pdf', outPath, mode: 'inplace', render: true);
+    case 'r_objstm_createnew':
+      await rotateCase('r_objstm12.pdf', outPath, mode: 'createnew');
+    case 'r_scan_d200':
+      await sigScan('d_pages200.pdf');
+    case 'r_scan_b12':
+      await sigScan('b_scan12.pdf');
+    case 'r_scan_signed':
+      await sigScan('r_signed.pdf');
+    case 'r_scan_rich':
+      await sigScan('r_rich12.pdf');
+    default:
+      log('unknown scenario');
+  }
+}
+
+int outlineCount(List<PdfOutlineNode> nodes) => nodes.fold(0, (s, n) => s + 1 + outlineCount(n.children));
+
+Future<void> dumpRender(PdfPage page, String name, int width) async {
+  final h = (width * page.height / page.width).round();
+  final img = await page.render(width: width, height: h, fullWidth: width.toDouble(), fullHeight: h.toDouble());
+  if (img == null) {
+    log('render null', {'name': name});
+    return;
+  }
+  final head = ByteData(12)
+    ..setUint32(0, img.width, Endian.little)
+    ..setUint32(4, img.height, Endian.little)
+    ..setUint32(8, 0, Endian.little);
+  final f = File('$dirPath/$name.raw').openSync(mode: FileMode.write);
+  f.writeFromSync(head.buffer.asUint8List());
+  f.writeFromSync(img.pixels);
+  f.closeSync();
+  log('rendered', {'name': name, 'w': img.width, 'h': img.height, 'page_w': page.width, 'page_h': page.height});
+  img.dispose();
+}
+
+Future<void> rotateCase(
+  String name,
+  String outPath, {
+  required String mode,
+  bool incremental = false,
+  bool removeSecurity = false,
+  String? password,
+  bool noop = false,
+  int? all,
+  int? cancelAfterMs,
+  bool render = false,
+}) async {
+  final srcPath = '$dirPath/$name';
+  final srcBytes = File(srcPath).lengthSync();
+  final src = await openDoc(name, password: password);
+  final n = src.pages.length;
+  final srcRot = [for (final p in src.pages) p.rotation.index];
+  final srcSize = [for (final p in src.pages) '${p.width.round()}x${p.height.round()}'];
+  final srcOutline = outlineCount(await src.loadOutline());
+  log('opened', {'pages': n, 'src_bytes': srcBytes, 'encrypted': src.isEncrypted, 'src_outline_nodes': srcOutline});
+  // The turn of each page: a given number for all pages, or (page number mod 4) for the rich file; the signed file
+  // turns page 1 only.
+  int delta(int i) {
+    if (noop) return 0;
+    if (all != null) return all;
+    if (name == 'r_signed.pdf' || name == 'j_protected_known.pdf' || name.startsWith('r_prot_aes')) return i == 0 ? 1 : 0;
+    return (i + 1) % 4;
+  }
+
+  final deltas = [for (var i = 0; i < n; i++) delta(i)];
+  final expected = [for (var i = 0; i < n; i++) (srcRot[i] + deltas[i]) & 3];
+  final pages = [
+    for (var i = 0; i < n; i++)
+      deltas[i] == 0 ? src.pages[i] : src.pages[i].rotatedBy(PdfPageRotation.values[deltas[i]]),
+  ];
+  PdfDocument doc;
+  if (mode == 'inplace') {
+    doc = src;
+    doc.pages = pages;
+  } else {
+    doc = await PdfDocument.createNew(sourceName: 'rotated.pdf');
+    doc.pages = pages;
+  }
+  final token = PdfDocumentSaveCancellationToken();
+  final raf = File(outPath).openSync(mode: FileMode.write);
+  final sw = Stopwatch()..start();
+  var cancelled = false;
+  int? cancelAt;
+  if (cancelAfterMs != null) {
+    Timer(Duration(milliseconds: cancelAfterMs), () {
+      cancelAt = sw.elapsedMilliseconds;
+      token.cancel();
+      log('cancel requested', {'at_ms': cancelAt});
+    });
+  }
+  int total = 0;
+  try {
+    total = await doc.saveTo(
+      (buf, pos) async {
+        await raf.writeFrom(buf);
+        return buf.length;
+      },
+      incremental: incremental,
+      removeSecurity: removeSecurity,
+      cancellationToken: token,
+    );
+  } on PdfDocumentSaveCancelledException {
+    cancelled = true;
+  }
+  raf.closeSync();
+  final ms = sw.elapsedMilliseconds;
+  if (cancelled) {
+    log('stopped by cancel', {'after_ms': ms, 'latency_ms': cancelAt == null ? null : ms - cancelAt!, 'tmp_mb': _treeMb(Directory.systemTemp).round()});
+  } else {
+    log('saved', {'mode': mode, 'bytes': total, 'ms': ms, 'ratio_vs_src': double.parse((total / srcBytes).toStringAsFixed(4))});
+  }
+  if (mode == 'inplace') {
+    log('source object after save', {'rotations_now': [for (final p in src.pages) p.rotation.index].take(12).toList()});
+  }
+  if (doc != src) doc.dispose();
+  src.dispose();
+  if (cancelled) {
+    final exists = File(outPath).existsSync();
+    log('after cancel', {'out_exists': exists, 'out_bytes': exists ? File(outPath).lengthSync() : 0, 'tmp_mb': _treeMb(Directory.systemTemp).round()});
+    return;
+  }
+  // Verify the output with the PDF engine (the independent reader runs on the PC).
+  Future<PdfDocument?> reopen(String? pw) async {
+    try {
+      return await PdfDocument.openFile(
+        outPath,
+        passwordProvider: () => pw,
+        firstAttemptByEmptyPassword: pw == null,
+      );
+    } catch (e) {
+      log('reopen failed', {'with_password': pw != null, 'error': '${e.runtimeType}'});
+      return null;
+    }
+  }
+
+  final out = await reopen(null) ?? (password != null ? await reopen(password) : null);
+  if (out == null && password != null) log('output needs the password');
+  if (out == null) {
+    log('output cannot be opened');
+    return;
+  }
+  final outRot = [for (final p in out.pages) p.rotation.index];
+  var bad = 0;
+  if (out.pages.length != n) {
+    bad = -1;
+  } else {
+    for (var i = 0; i < n; i++) {
+      if (outRot[i] != expected[i]) bad++;
+    }
+  }
+  final outSize = [for (final p in out.pages) '${p.width.round()}x${p.height.round()}'];
+  var linkPages = <int>[];
+  for (var i = 0; i < n && i < 6; i++) {
+    linkPages.add((await out.pages[i].loadLinks(compact: true, enableAutoLinkDetection: false)).length);
+  }
+  log('verified', {
+    'pages_out': out.pages.length,
+    'rotation_mismatches': bad,
+    'out_rot_first12': outRot.take(12).toList(),
+    'expected_first12': expected.take(12).toList(),
+    'src_rot_first12': srcRot.take(12).toList(),
+    'src_size_first6': srcSize.take(6).toList(),
+    'out_size_first6': outSize.take(6).toList(),
+    'out_encrypted': out.isEncrypted,
+    'out_outline_nodes': outlineCount(await out.loadOutline()),
+    'links_first6': linkPages,
+  });
+  if (render && n >= 3) {
+    await dumpRender(out.pages[0], 'render_${scenario}_p1', 300);
+    await dumpRender(out.pages[2], 'render_${scenario}_p3', 300);
+  }
+  out.dispose();
+}
+
+// The grid: renders every page as a small thumbnail (160 px wide) keeping the last 40 alive, as a grid that scrolls would.
+Future<void> thumbs(String name, {required bool saveWhileOpen, required String outPath}) async {
+  final doc = await openDoc(name);
+  final n = doc.pages.length;
+  log('opened', {'pages': n});
+  final live = <PdfImage>[];
+  final sw = Stopwatch()..start();
+  final times = <int>[];
+  var peakLive = 0;
+  for (var i = 0; i < n; i++) {
+    final p = doc.pages[i];
+    final w = 160;
+    final h = (w * p.height / p.width).round();
+    final t0 = sw.elapsedMilliseconds;
+    final img = await p.render(width: w, height: h, fullWidth: w.toDouble(), fullHeight: h.toDouble());
+    times.add(sw.elapsedMilliseconds - t0);
+    if (img != null) {
+      live.add(img);
+      if (live.length > 40) live.removeAt(0).dispose();
+      if (live.length > peakLive) peakLive = live.length;
+    }
+    if ((i + 1) % 50 == 0 || i == n - 1) {
+      final sorted = [...times]..sort();
+      log('thumbs', {'done': i + 1, 'elapsed_ms': sw.elapsedMilliseconds, 'median_ms': sorted[sorted.length ~/ 2], 'max_ms': sorted.last});
+    }
+  }
+  if (saveWhileOpen) {
+    // The operation opens its own copy and saves it while the grid's document stays open.
+    final own = await openDoc(name);
+    own.pages = [for (final p in own.pages) p.rotatedBy(PdfPageRotation.clockwise90)];
+    final raf = File(outPath).openSync(mode: FileMode.write);
+    final t0 = sw.elapsedMilliseconds;
+    final total = await own.saveTo((buf, pos) async {
+      await raf.writeFrom(buf);
+      return buf.length;
+    });
+    raf.closeSync();
+    log('saved while the grid is open', {'bytes': total, 'ms': sw.elapsedMilliseconds - t0});
+    own.dispose();
+    // The grid's document is untouched and still renders.
+    final stillRot = [for (final p in doc.pages) p.rotation.index].toSet().toList();
+    final img = await doc.pages[0].render(width: 160, height: 226, fullWidth: 160, fullHeight: 226);
+    log('grid document after', {'rotations_seen': stillRot, 'renders': img != null});
+    img?.dispose();
+  }
+  for (final i in live) {
+    i.dispose();
+  }
+  doc.dispose();
+  log('disposed');
+  await Future<void>.delayed(const Duration(seconds: 3));
+  log('3 s later');
+}
+
+/// Looks for the text /ByteRange (every digital signature has one, in plain bytes) in the whole file, in chunks.
+Future<void> sigScan(String name) async {
+  final f = File('$dirPath/$name');
+  final pattern = '/ByteRange'.codeUnits;
+  final sw = Stopwatch()..start();
+  var found = false;
+  var tail = Uint8List(0);
+  var total = 0;
+  await for (final chunk in f.openRead()) {
+    total += chunk.length;
+    final data = Uint8List(tail.length + chunk.length)
+      ..setRange(0, tail.length, tail)
+      ..setRange(tail.length, tail.length + chunk.length, chunk);
+    for (var i = 0; i + pattern.length <= data.length && !found; i++) {
+      if (data[i] != 0x2F) continue;
+      var k = 1;
+      while (k < pattern.length && data[i + k] == pattern[k]) {
+        k++;
+      }
+      if (k == pattern.length) found = true;
+    }
+    if (found) break;
+    tail = Uint8List.sublistView(data, data.length - (pattern.length - 1));
+  }
+  log('scanned', {'name': name, 'found': found, 'bytes_read': total, 'ms': sw.elapsedMilliseconds});
+}

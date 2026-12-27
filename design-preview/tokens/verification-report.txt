@@ -123,4 +123,4 @@ DOXORA TOKEN VERIFICATION   Doxora design tokens 1.0.0 (approved, approved 2026-
 
 RESULT: ALL CHECKS PASSED
 
-Generated 2026-12-03 by tokens/verify-tokens.js
+Generated 2026-12-06 by tokens/verify-tokens.js

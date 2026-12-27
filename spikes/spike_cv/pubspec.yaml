@@ -1,0 +1,30 @@
+name: spike_cv
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  opencv_dart: 2.3.3
+  path_provider: ^2.1.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+# Use the prebuilt OpenCV 4.12 (static, arm64) instead of compiling OpenCV from
+# source: dartcv4 only needs 4.12 or newer.
+hooks:
+  user_defines:
+    dartcv4:
+      android:
+        opencv_dir: C:/Users/nabil/AppData/Local/Temp/claude/C--Projects-Doxora/da02779c-9aaf-439a-a735-106bc89b80da/scratchpad/spk/cvprebuilt/ocv/sdk/native/jni

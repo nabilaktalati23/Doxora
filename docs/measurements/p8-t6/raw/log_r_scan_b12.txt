@@ -1,0 +1,3 @@
+{"scenario":"r_scan_b12","stage":"start","t_s":0.0,"rss_mb":162,"pss_mb":47,"hwm_mb":162,"stagePeakRss_mb":161,"stagePeakPss_mb":46,"stagePeakTmp_mb":0,"stagePeakOut_mb":0}
+{"scenario":"r_scan_b12","stage":"scanned","t_s":0.58,"rss_mb":176,"pss_mb":58,"hwm_mb":176,"stagePeakRss_mb":176,"stagePeakPss_mb":58,"stagePeakTmp_mb":0,"stagePeakOut_mb":0,"name":"b_scan12.pdf","found":false,"bytes_read":23676431,"ms":537}
+{"scenario":"r_scan_b12","stage":"end","t_s":0.62,"rss_mb":176,"pss_mb":58,"hwm_mb":176,"stagePeakRss_mb":176,"stagePeakPss_mb":58,"stagePeakTmp_mb":0,"stagePeakOut_mb":0}

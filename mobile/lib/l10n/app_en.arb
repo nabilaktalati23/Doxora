@@ -1,0 +1,3192 @@
+{
+  "@@locale": "en",
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Title of the settings screen and tooltip of the settings button."
+  },
+  "languageSetting": "Language",
+  "@languageSetting": {
+    "description": "Settings row and screen title for changing the interface language."
+  },
+  "homePrivacyLine": "Your documents stay on this phone",
+  "@homePrivacyLine": {
+    "description": "Privacy line under the greeting on Home."
+  },
+  "themeSetting": "Theme",
+  "@themeSetting": {
+    "description": "Settings row and screen title for choosing light, dark or the system appearance."
+  },
+  "themeSystem": "System default",
+  "@themeSystem": {
+    "description": "Appearance option: follow the phone's light or dark setting."
+  },
+  "themeLight": "Light",
+  "@themeLight": {
+    "description": "Appearance option: always light."
+  },
+  "themeDark": "Dark",
+  "@themeDark": {
+    "description": "Appearance option: always dark."
+  },
+  "homeGreetingMorning": "Good morning",
+  "@homeGreetingMorning": {
+    "description": "Greeting at the top of Home, from 05:00 to 11:59."
+  },
+  "homeGreetingAfternoon": "Good afternoon",
+  "@homeGreetingAfternoon": {
+    "description": "Greeting at the top of Home, from 12:00 to 17:59."
+  },
+  "homeGreetingEvening": "Good evening",
+  "@homeGreetingEvening": {
+    "description": "Greeting at the top of Home, from 18:00 to 04:59."
+  },
+  "homeScanTitle": "Scan document",
+  "@homeScanTitle": {
+    "description": "Title of the scan card on Home."
+  },
+  "homeScanSubtitle": "Edges are detected automatically",
+  "@homeScanSubtitle": {
+    "description": "Line under the title of the scan card on Home."
+  },
+  "homePdfToolsTitle": "PDF tools",
+  "@homePdfToolsTitle": {
+    "description": "Heading of the PDF tools shortcuts on Home."
+  },
+  "homeAllTools": "All tools",
+  "@homeAllTools": {
+    "description": "Link next to the PDF tools heading on Home."
+  },
+  "homeRecentTitle": "Recent",
+  "@homeRecentTitle": {
+    "description": "Heading of the recent documents strip on Home."
+  },
+  "homeSeeAll": "See all",
+  "@homeSeeAll": {
+    "description": "Link next to the Recent heading on Home."
+  },
+  "toolMerge": "Merge",
+  "@toolMerge": {
+    "description": "Shortcut label for the tool that merges PDF files."
+  },
+  "toolSplit": "Split",
+  "@toolSplit": {
+    "description": "Shortcut label for the tool that splits a PDF file."
+  },
+  "toolCompress": "Compress",
+  "@toolCompress": {
+    "description": "Shortcut label for the tool that makes a PDF file smaller."
+  },
+  "toolImagesToPdf": "Images to PDF",
+  "@toolImagesToPdf": {
+    "description": "Shortcut label for the tool that turns images into a PDF file."
+  },
+  "notAvailableYet": "This isn't available yet",
+  "@notAvailableYet": {
+    "description": "Message shown when a button leads to something that is not built yet."
+  },
+  "dateToday": "Today",
+  "@dateToday": {
+    "description": "Short date label: the document was changed today."
+  },
+  "dateYesterday": "Yesterday",
+  "@dateYesterday": {
+    "description": "Short date label: the document was changed yesterday."
+  },
+  "pagesCount": "{count, plural, =1{1 page} other{{count} pages}}",
+  "@pagesCount": {
+    "description": "Number of pages of a document.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "navDesk": "Desk",
+  "@navDesk": {
+    "description": "Label of the first tab of the bottom navigation: the Home screen with the scan card."
+  },
+  "navFiles": "Files",
+  "@navFiles": {
+    "description": "Label of the Files tab, and the title of the Files screen."
+  },
+  "navTools": "Tools",
+  "@navTools": {
+    "description": "Label of the Tools tab, and the title of the Tools screen."
+  },
+  "filesSearchHint": "Search names and document text",
+  "@filesSearchHint": {
+    "description": "Hint inside the search field of the Files screen."
+  },
+  "filesSearchClear": "Clear search",
+  "@filesSearchClear": {
+    "description": "What a screen reader says for the button that clears the search field."
+  },
+  "filesViewAsGrid": "Show as grid",
+  "@filesViewAsGrid": {
+    "description": "Button on the Files screen: show documents as a grid."
+  },
+  "filesViewAsList": "Show as list",
+  "@filesViewAsList": {
+    "description": "Button on the Files screen: show documents as a list."
+  },
+  "filesEmptyTitle": "No documents yet",
+  "@filesEmptyTitle": {
+    "description": "Title of the Files screen when there are no documents."
+  },
+  "filesEmptyMessage": "Documents you scan or import will appear here",
+  "@filesEmptyMessage": {
+    "description": "Sentence under the title of the empty Files screen."
+  },
+  "filesNoResultsTitle": "Nothing found",
+  "@filesNoResultsTitle": {
+    "description": "Title shown when a search finds nothing."
+  },
+  "filesNoResultsMessage": "There are no documents to search yet",
+  "@filesNoResultsMessage": {
+    "description": "Sentence under the title when a search finds nothing because the library is empty."
+  },
+  "toolsSoonNote": "These tools arrive in a later update.",
+  "@toolsSoonNote": {
+    "description": "Sentence under the title of the Tools screen: the tools are not built yet."
+  },
+  "toolsGroupOrganize": "Organize",
+  "@toolsGroupOrganize": {
+    "description": "Heading of the group of tools that organize pages."
+  },
+  "toolsGroupConvert": "Convert",
+  "@toolsGroupConvert": {
+    "description": "Heading of the group of tools that convert files."
+  },
+  "toolsGroupOptimize": "Optimize",
+  "@toolsGroupOptimize": {
+    "description": "Heading of the group of tools that make files smaller."
+  },
+  "toolsGroupRecognize": "Recognize text",
+  "@toolsGroupRecognize": {
+    "description": "Heading of the group of tools that recognize text."
+  },
+  "toolsRowMerge": "Merge PDFs",
+  "@toolsRowMerge": {
+    "description": "Row of the Tools screen: merge PDF files."
+  },
+  "toolsRowSplit": "Split PDF",
+  "@toolsRowSplit": {
+    "description": "Row of the Tools screen: split a PDF file."
+  },
+  "toolsRowExtract": "Extract or delete pages",
+  "@toolsRowExtract": {
+    "description": "Row of the Tools screen: extract or delete pages."
+  },
+  "toolsRowImagesToPdf": "Images to PDF",
+  "@toolsRowImagesToPdf": {
+    "description": "Row of the Tools screen: turn images into a PDF."
+  },
+  "toolsRowPdfToImages": "PDF to images",
+  "@toolsRowPdfToImages": {
+    "description": "Row of the Tools screen: turn a PDF into images."
+  },
+  "toolsRowCompress": "Compress PDF",
+  "@toolsRowCompress": {
+    "description": "Row of the Tools screen: make a PDF smaller."
+  },
+  "toolsRowExtractText": "Extract text",
+  "@toolsRowExtractText": {
+    "description": "Row of the Tools screen: recognize the text of a document."
+  },
+  "toolsRowSearchable": "Searchable PDF",
+  "@toolsRowSearchable": {
+    "description": "Row of the Tools screen: make a PDF whose text can be searched."
+  },
+  "filesImport": "Import",
+  "@filesImport": {
+    "description": "Button that opens the picker to bring documents into the library."
+  },
+  "filesSortTitle": "Sort by",
+  "@filesSortTitle": {
+    "description": "Title of the sheet that chooses the order of the documents."
+  },
+  "filesSortNewest": "Newest first",
+  "@filesSortNewest": {
+    "description": "Sort option: the most recently changed first."
+  },
+  "filesSortOldest": "Oldest first",
+  "@filesSortOldest": {
+    "description": "Sort option: the least recently changed first."
+  },
+  "filesSortNameAsc": "Name, A to Z",
+  "@filesSortNameAsc": {
+    "description": "Sort option: by name from A to Z."
+  },
+  "filesSortNameDesc": "Name, Z to A",
+  "@filesSortNameDesc": {
+    "description": "Sort option: by name from Z to A."
+  },
+  "filesSortLargest": "Largest first",
+  "@filesSortLargest": {
+    "description": "Sort option: the biggest file first."
+  },
+  "filesSortSmallest": "Smallest first",
+  "@filesSortSmallest": {
+    "description": "Sort option: the smallest file first."
+  },
+  "filesFilterAll": "All",
+  "@filesFilterAll": {
+    "description": "Filter chip that shows every document."
+  },
+  "filesCategoryPdf": "PDF",
+  "@filesCategoryPdf": {
+    "description": "Filter chip for PDF documents."
+  },
+  "filesCategoryImages": "Images",
+  "@filesCategoryImages": {
+    "description": "Filter chip for pictures."
+  },
+  "filesCategoryWord": "Word",
+  "@filesCategoryWord": {
+    "description": "Filter chip for word-processor documents."
+  },
+  "filesCategorySpreadsheets": "Spreadsheets",
+  "@filesCategorySpreadsheets": {
+    "description": "Filter chip for spreadsheets."
+  },
+  "filesCategoryPresentations": "Presentations",
+  "@filesCategoryPresentations": {
+    "description": "Filter chip for presentations."
+  },
+  "filesCategoryText": "Text",
+  "@filesCategoryText": {
+    "description": "Filter chip for plain text files."
+  },
+  "filesMoreOptions": "More options",
+  "@filesMoreOptions": {
+    "description": "What a screen reader says for the button that opens the actions of one document."
+  },
+  "filesActionShare": "Share",
+  "@filesActionShare": {
+    "description": "Action: send the document to another app."
+  },
+  "filesActionRename": "Rename",
+  "@filesActionRename": {
+    "description": "Action: change the name of the document."
+  },
+  "filesActionDelete": "Delete",
+  "@filesActionDelete": {
+    "description": "Action: move the document to the trash."
+  },
+  "filesSelectAll": "Select all",
+  "@filesSelectAll": {
+    "description": "Button that selects every document in the list."
+  },
+  "filesCancelSelection": "Cancel selection",
+  "@filesCancelSelection": {
+    "description": "Button that leaves selection mode."
+  },
+  "actionCancel": "Cancel",
+  "@actionCancel": {
+    "description": "Cancel button of a sheet."
+  },
+  "actionSave": "Save",
+  "@actionSave": {
+    "description": "Save button of a sheet."
+  },
+  "filesRenameTitle": "Rename document",
+  "@filesRenameTitle": {
+    "description": "Title of the sheet that renames a document."
+  },
+  "filesRenameLabel": "Name",
+  "@filesRenameLabel": {
+    "description": "Label of the name field of the rename sheet."
+  },
+  "filesRenameBlank": "Enter a name",
+  "@filesRenameBlank": {
+    "description": "Error under the name field when it is empty."
+  },
+  "filesRenameTooLong": "Use at most {max} characters",
+  "@filesRenameTooLong": {
+    "description": "Error under the name field when the name is too long.",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "filesUndo": "Undo",
+  "@filesUndo": {
+    "description": "Button of the message after a delete: brings the document back."
+  },
+  "filesActionFailed": "That did not work. Please try again.",
+  "@filesActionFailed": {
+    "description": "Message when an action on a document did not work."
+  },
+  "filesPreviewNotAvailable": "Opening documents isn't available yet",
+  "@filesPreviewNotAvailable": {
+    "description": "Message when a document is pressed: opening is not built yet."
+  },
+  "filesLoadingLabel": "Loading documents",
+  "@filesLoadingLabel": {
+    "description": "What a screen reader says while the documents load."
+  },
+  "filesErrorTitle": "Couldn't load your documents",
+  "@filesErrorTitle": {
+    "description": "Title of the Files screen when the library could not be read."
+  },
+  "filesErrorMessage": "Something went wrong while reading the library. Your documents are still on this phone.",
+  "@filesErrorMessage": {
+    "description": "Sentence under the title when the library could not be read."
+  },
+  "filesRetry": "Try again",
+  "@filesRetry": {
+    "description": "Button that tries to load the library again."
+  },
+  "filesNoMatchMessage": "No document matches. Try another word or category.",
+  "@filesNoMatchMessage": {
+    "description": "Sentence under \"Nothing found\" when documents exist but none matches."
+  },
+  "filesClearFilters": "Clear filters",
+  "@filesClearFilters": {
+    "description": "Button that clears the search and the category filter."
+  },
+  "filesEmptyImportMessage": "Import PDF, image, Office and text files from this phone. They stay on it.",
+  "@filesEmptyImportMessage": {
+    "description": "Sentence under the title of the empty Files screen, with the import button."
+  },
+  "filesImporting": "Importing {current} of {total}",
+  "@filesImporting": {
+    "description": "Progress line while files are imported.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "filesImportedCount": "{count, plural, =1{1 document imported} other{{count} documents imported}}",
+  "@filesImportedCount": {
+    "description": "Message after an import: how many documents were added.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filesImportDuplicates": "{count, plural, =1{1 file was already in the library} other{{count} files were already in the library}}",
+  "@filesImportDuplicates": {
+    "description": "Message after an import: files that were already in the library.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filesImportFailures": "{count, plural, =1{1 file couldn't be imported} other{{count} files couldn't be imported}}",
+  "@filesImportFailures": {
+    "description": "Message after an import: files that could not be imported.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filesImportUnsupported": "This file type isn't supported",
+  "@filesImportUnsupported": {
+    "description": "Message when the one file offered is of a type the app doesn't take."
+  },
+  "filesImportDamaged": "The file is damaged or isn't what its name says",
+  "@filesImportDamaged": {
+    "description": "Message when the one file offered is not what its name says."
+  },
+  "filesImportUnreadable": "The file couldn't be read",
+  "@filesImportUnreadable": {
+    "description": "Message when the one file offered could not be read."
+  },
+  "filesImportNotSaved": "The file couldn't be saved on this phone",
+  "@filesImportNotSaved": {
+    "description": "Message when the one file offered could not be stored."
+  },
+  "filesDeleted": "{count, plural, =1{Document deleted} other{{count} documents deleted}}",
+  "@filesDeleted": {
+    "description": "Message after documents are deleted, next to Undo.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filesCount": "{count, plural, =1{1 document} other{{count} documents}}",
+  "@filesCount": {
+    "description": "How many documents are listed.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filesSelectedCount": "{count, plural, =1{1 selected} other{{count} selected}}",
+  "@filesSelectedCount": {
+    "description": "How many documents are selected.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fileSizeBytes": "{value} B",
+  "@fileSizeBytes": {
+    "description": "A file size in bytes.",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "fileSizeKilobytes": "{value} KB",
+  "@fileSizeKilobytes": {
+    "description": "A file size in kilobytes.",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "fileSizeMegabytes": "{value} MB",
+  "@fileSizeMegabytes": {
+    "description": "A file size in megabytes.",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "fileSizeGigabytes": "{value} GB",
+  "@fileSizeGigabytes": {
+    "description": "A file size in gigabytes.",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "scannerClose": "Close the scanner",
+  "@scannerClose": {
+    "description": "Label of the button that closes the scanner and goes back."
+  },
+  "scannerFlashOff": "Flash: off",
+  "@scannerFlashOff": {
+    "description": "Label of the light button when the light is off."
+  },
+  "scannerFlashAuto": "Flash: automatic",
+  "@scannerFlashAuto": {
+    "description": "Label of the light button when the flash fires only in the dark."
+  },
+  "scannerFlashTorch": "Light: on",
+  "@scannerFlashTorch": {
+    "description": "Label of the light button when the light stays on."
+  },
+  "scannerShutter": "Take a picture of the page",
+  "@scannerShutter": {
+    "description": "Label of the round shutter button of the scanner."
+  },
+  "scannerHintSearching": "Point at a page",
+  "@scannerHintSearching": {
+    "description": "Hint over the camera while no page is in view."
+  },
+  "scannerHintFound": "Page found",
+  "@scannerHintFound": {
+    "description": "Hint over the camera when a page is found."
+  },
+  "scannerAutoCaptureOn": "Auto-capture: on",
+  "@scannerAutoCaptureOn": {
+    "description": "Label of the button that turns automatic capture off; the picture is taken by itself when the page is held still."
+  },
+  "scannerAutoCaptureOff": "Auto-capture: off",
+  "@scannerAutoCaptureOff": {
+    "description": "Label of the button that turns automatic capture on; pictures are taken only with the shutter."
+  },
+  "scannerHintHold": "Hold still",
+  "@scannerHintHold": {
+    "description": "Hint while the countdown to the automatic picture is running."
+  },
+  "scannerDone": "Done",
+  "@scannerDone": {
+    "description": "Label of the button that finishes the scan: the pages taken are kept and the scanner closes."
+  },
+  "scannerSaved": "{count, plural, =1{1 page saved} other{{count} pages saved}}",
+  "@scannerSaved": {
+    "description": "Message shown after the scanner closes with pages taken: they are already saved as a scanned document in Files.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerSaveFailed": "The page could not be saved. Check the free space on your phone, then try again.",
+  "@scannerSaveFailed": {
+    "description": "Message when a picture was taken but could not be stored on the phone."
+  },
+  "scannerDocumentTitle": "Scan {date}, {time}",
+  "@scannerDocumentTitle": {
+    "description": "The name a new scanned document is given: the word for a scan, then the date and the time it was made.",
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMd"
+      },
+      "time": {
+        "type": "DateTime",
+        "format": "jm"
+      }
+    }
+  },
+  "scannerView": "View",
+  "@scannerView": {
+    "description": "Action on the message shown after a scan: opens the pages of the scan that was just saved."
+  },
+  "scanViewPageOf": "Page {current} of {total}",
+  "@scanViewPageOf": {
+    "description": "Title of the full-screen view of one page of a scan: which page it is and how many there are.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "scanViewPageNumber": "Page {number}",
+  "@scanViewPageNumber": {
+    "description": "Screen-reader label of one page in the grid of a scan's pages.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "scanViewPictureMissing": "The picture of this page is missing.",
+  "@scanViewPictureMissing": {
+    "description": "Shown in place of a page whose saved picture cannot be found."
+  },
+  "scanViewEmpty": "This scan has no pages.",
+  "@scanViewEmpty": {
+    "description": "Shown when a scanned document has no pages to show."
+  },
+  "scanViewOpenFailed": "The pages could not be opened.",
+  "@scanViewOpenFailed": {
+    "description": "Shown when the pages of a scan cannot be read from the phone's storage."
+  },
+  "editorTitle": "Edit scan",
+  "@editorTitle": {
+    "description": "Title of the document editor."
+  },
+  "editorClose": "Close the editor",
+  "@editorClose": {
+    "description": "Label of the button that leaves the document editor; the edits are already saved."
+  },
+  "editorCrop": "Crop",
+  "@editorCrop": {
+    "description": "Tool of the editor: set the four corners of the page in the photo."
+  },
+  "editorRotate": "Rotate",
+  "@editorRotate": {
+    "description": "Tool of the editor: turn the page a quarter turn."
+  },
+  "editorApply": "Apply",
+  "@editorApply": {
+    "description": "Button that keeps the crop that was set."
+  },
+  "editorAutoDetect": "Auto-detect",
+  "@editorAutoDetect": {
+    "description": "Crop button: put the frame on the page the app finds in the photo."
+  },
+  "editorFullPage": "Full page",
+  "@editorFullPage": {
+    "description": "Crop button: put the frame on the whole photo."
+  },
+  "editorResetCrop": "Reset crop",
+  "@editorResetCrop": {
+    "description": "Crop button: back to the automatic crop, not turned."
+  },
+  "editorDetecting": "Looking for the page",
+  "@editorDetecting": {
+    "description": "Shown while the app looks for the page in the photo."
+  },
+  "editorNoPageFound": "No page was found. The whole photo is selected.",
+  "@editorNoPageFound": {
+    "description": "Message when Auto-detect finds no page."
+  },
+  "editorSaveFailed": "The change could not be saved. Try again.",
+  "@editorSaveFailed": {
+    "description": "Message when an edit could not be stored."
+  },
+  "editorPictureFailed": "This page could not be shown.",
+  "@editorPictureFailed": {
+    "description": "Message when the picture of a page could not be made."
+  },
+  "editorPreviewLabel": "Preview of the straightened page",
+  "@editorPreviewLabel": {
+    "description": "Screen-reader label of the small result shown while cropping."
+  },
+  "editorCropHint": "Drag the corners to fit the page",
+  "@editorCropHint": {
+    "description": "Hint over the photo while cropping."
+  },
+  "editorFilter": "Filter",
+  "@editorFilter": {
+    "description": "Tool of the editor: choose how the page looks (original, auto, grayscale, black and white, magic color)."
+  },
+  "editorAdjust": "Adjust",
+  "@editorAdjust": {
+    "description": "Tool of the editor: brightness, contrast and sharpness sliders."
+  },
+  "editorFilterOriginal": "Original",
+  "@editorFilterOriginal": {
+    "description": "Filter: the page as photographed."
+  },
+  "editorFilterAuto": "Auto",
+  "@editorFilterAuto": {
+    "description": "Filter: colors kept, brightness stretched so the page looks crisp."
+  },
+  "editorFilterGrayscale": "Grayscale",
+  "@editorFilterGrayscale": {
+    "description": "Filter: shades of gray."
+  },
+  "editorFilterBlackWhite": "Black and white",
+  "@editorFilterBlackWhite": {
+    "description": "Filter: ink and paper only."
+  },
+  "editorFilterMagic": "Magic Color",
+  "@editorFilterMagic": {
+    "description": "Optional filter: even white paper, shadows removed, colors kept. Never chosen automatically."
+  },
+  "editorRemoveShadows": "Remove shadows",
+  "@editorRemoveShadows": {
+    "description": "Switch: take the shadows out of the page before the filter."
+  },
+  "editorBrightness": "Brightness",
+  "@editorBrightness": {
+    "description": "Slider label."
+  },
+  "editorContrast": "Contrast",
+  "@editorContrast": {
+    "description": "Slider label."
+  },
+  "editorSharpness": "Sharpness",
+  "@editorSharpness": {
+    "description": "Slider label: how crisp the edges of the text are."
+  },
+  "editorResetAdjustments": "Reset adjustments",
+  "@editorResetAdjustments": {
+    "description": "Button: put the filter and the sliders back to the page as it was captured. The crop and the turn stay."
+  },
+  "pagesTitle": "Pages",
+  "@pagesTitle": {
+    "description": "Title of the screen that shows all the pages of a scan as a grid, and tooltip of the button that opens it."
+  },
+  "pagesAdd": "Add page",
+  "@pagesAdd": {
+    "description": "Tile of the pages grid: opens the camera to add pages to this scan."
+  },
+  "pagesPreview": "Preview in order",
+  "@pagesPreview": {
+    "description": "Button: look through the whole scan, page by page, in the order it will have."
+  },
+  "pagesPreviewTitle": "Final order",
+  "@pagesPreviewTitle": {
+    "description": "Title of the preview of the whole scan in its final order."
+  },
+  "pagesOriginals": "Original photos",
+  "@pagesOriginals": {
+    "description": "Opens the read-only view of the photos as they were taken, without any edit."
+  },
+  "pagesTileOptions": "Options for page {number}",
+  "@pagesTileOptions": {
+    "description": "Screen-reader label of the button on a page of the grid that opens its actions.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "pagesMoveEarlier": "Move earlier",
+  "@pagesMoveEarlier": {
+    "description": "Page action: one place earlier in the scan."
+  },
+  "pagesMoveLater": "Move later",
+  "@pagesMoveLater": {
+    "description": "Page action: one place later in the scan."
+  },
+  "pagesMoveFirst": "Move to the start",
+  "@pagesMoveFirst": {
+    "description": "Page action: make it the first page."
+  },
+  "pagesMoveLast": "Move to the end",
+  "@pagesMoveLast": {
+    "description": "Page action: make it the last page."
+  },
+  "pagesReplace": "Retake this page",
+  "@pagesReplace": {
+    "description": "Page action: take a new picture in place of this page."
+  },
+  "pagesDeletePage": "Delete page",
+  "@pagesDeletePage": {
+    "description": "Page action: delete the page (it can be brought back with Undo)."
+  },
+  "pagesDeleted": "Page deleted",
+  "@pagesDeleted": {
+    "description": "Message after a page was deleted; it has an Undo button."
+  },
+  "pagesScanDeleted": "Scan deleted",
+  "@pagesScanDeleted": {
+    "description": "Message after the last page was deleted, which deletes the whole scan; it has an Undo button."
+  },
+  "pagesReplaced": "Page replaced",
+  "@pagesReplaced": {
+    "description": "Message after a page was replaced by a new picture; it has an Undo button."
+  },
+  "pagesMoved": "Page moved to position {position}",
+  "@pagesMoved": {
+    "description": "Announced after a page was moved to a new place in the scan.",
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "pagesDragHint": "Hold a page and drag to reorder",
+  "@pagesDragHint": {
+    "description": "Hint above the pages grid."
+  },
+  "scannerRetake": "Retake page {number}",
+  "@scannerRetake": {
+    "description": "Shown on the camera when it takes one new picture in place of a page.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerStarting": "Opening the camera",
+  "@scannerStarting": {
+    "description": "Title shown while the camera is opening."
+  },
+  "scannerStartingNote": "The camera is used only to scan your pages. Pictures never leave your phone.",
+  "@scannerStartingNote": {
+    "description": "Reassurance shown while the camera opens, before the system asks for permission."
+  },
+  "scannerDeniedTitle": "Camera access is off",
+  "@scannerDeniedTitle": {
+    "description": "Title when the person did not allow the camera."
+  },
+  "scannerDeniedMessage": "To scan a page, allow this app to use the camera. Nothing leaves your phone.",
+  "@scannerDeniedMessage": {
+    "description": "Explains why the camera is needed after it was refused."
+  },
+  "scannerAllowCamera": "Allow the camera",
+  "@scannerAllowCamera": {
+    "description": "Button that asks again for the camera permission."
+  },
+  "scannerBlockedTitle": "Camera access is blocked",
+  "@scannerBlockedTitle": {
+    "description": "Title when the phone no longer asks for the camera permission."
+  },
+  "scannerBlockedMessage": "Open your phone's Settings, choose Apps, then this app, then Permissions, and allow the camera. Then come back and try again.",
+  "@scannerBlockedMessage": {
+    "description": "Tells the person how to allow the camera in the phone settings."
+  },
+  "scannerTryAgain": "Try again",
+  "@scannerTryAgain": {
+    "description": "Button that tries to open the camera again."
+  },
+  "scannerNoCameraTitle": "No camera available",
+  "@scannerNoCameraTitle": {
+    "description": "Title when the device has no camera."
+  },
+  "scannerNoCameraMessage": "This device has no camera that the app can use.",
+  "@scannerNoCameraMessage": {
+    "description": "Explains that the device has no usable camera."
+  },
+  "scannerFailedTitle": "The camera could not start",
+  "@scannerFailedTitle": {
+    "description": "Title when the camera could not be started."
+  },
+  "scannerFailedMessage": "Close any other app that is using the camera, then try again.",
+  "@scannerFailedMessage": {
+    "description": "Suggests what to do when the camera could not start."
+  },
+  "scannerCaptureFailed": "The picture could not be taken. Try again.",
+  "@scannerCaptureFailed": {
+    "description": "Message when a picture could not be taken."
+  },
+  "scannerTakenCount": "{count, plural, =1{1 picture taken} other{{count} pictures taken}}",
+  "@scannerTakenCount": {
+    "description": "Count of pictures taken in this visit to the scanner, shown on the shutter bar.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "editorDone": "Done",
+  "@editorDone": {
+    "description": "Button in the editor that opens the completion screen of the document. Nothing is saved or sent by it."
+  },
+  "exportTitle": "Finish document",
+  "@exportTitle": {
+    "description": "Title of the completion screen that opens from Done in the editor."
+  },
+  "exportQuestion": "Happy with this document?",
+  "@exportQuestion": {
+    "description": "Heading of the completion screen."
+  },
+  "exportNote": "Nothing is saved or sent until you choose an action below. Your scan and its edits are kept.",
+  "@exportNote": {
+    "description": "Reassurance under the heading of the completion screen."
+  },
+  "exportPagesHeading": "Pages",
+  "@exportPagesHeading": {
+    "description": "Heading of the strip of pages on the completion screen."
+  },
+  "exportChoosePages": "Choose pages",
+  "@exportChoosePages": {
+    "description": "Button that lets the person choose which pages to export as images."
+  },
+  "exportChoosePagesDone": "Done choosing",
+  "@exportChoosePagesDone": {
+    "description": "Button that ends choosing pages."
+  },
+  "exportSelectedCount": "{count, plural, =1{1 page chosen} other{{count} pages chosen}}",
+  "@exportSelectedCount": {
+    "description": "How many pages are chosen for the image export.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "exportPageChosen": "Page {number}, chosen",
+  "@exportPageChosen": {
+    "description": "Screen reader label of a chosen page tile.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "exportPageNotChosen": "Page {number}, not chosen",
+  "@exportPageNotChosen": {
+    "description": "Screen reader label of a page tile that is not chosen.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "exportPreview": "Preview the complete document",
+  "@exportPreview": {
+    "description": "Button that shows the pages one by one, in their final order, before exporting."
+  },
+  "exportNameLabel": "File name",
+  "@exportNameLabel": {
+    "description": "Label of the name field."
+  },
+  "exportNameHint": "Used for the PDF, the images and the document's name",
+  "@exportNameHint": {
+    "description": "Help text under the name field."
+  },
+  "exportNameEmpty": "Enter a name",
+  "@exportNameEmpty": {
+    "description": "Error: the name is empty."
+  },
+  "exportNameTooLong": "Use 100 characters or fewer",
+  "@exportNameTooLong": {
+    "description": "Error: the name is too long."
+  },
+  "exportNameBadCharacters": "Remove these characters, and a dot at the end: \\ / : * ? \" < > |",
+  "@exportNameBadCharacters": {
+    "description": "Error: the name has a character a file cannot have."
+  },
+  "exportQualityLabel": "Quality",
+  "@exportQualityLabel": {
+    "description": "Label of the quality choice."
+  },
+  "exportQualityHigh": "High (200 dpi)",
+  "@exportQualityHigh": {
+    "description": "The default quality."
+  },
+  "exportQualityStandard": "Standard (150 dpi)",
+  "@exportQualityStandard": {
+    "description": "The smaller quality, chosen by the person."
+  },
+  "exportQualityHighNote": "Best for printing and reading. Larger file.",
+  "@exportQualityHighNote": {
+    "description": "Note under the quality choice when High is chosen."
+  },
+  "exportQualityStandardNote": "A smaller file and less memory. Fine for sharing.",
+  "@exportQualityStandardNote": {
+    "description": "Note under the quality choice when Standard is chosen."
+  },
+  "exportPaperLabel": "Page size",
+  "@exportPaperLabel": {
+    "description": "Label of the page size choice."
+  },
+  "exportPaperFit": "Fit to page",
+  "@exportPaperFit": {
+    "description": "Each page has the shape of the scan."
+  },
+  "exportPaperA4": "A4",
+  "@exportPaperA4": {
+    "description": "Paper size name."
+  },
+  "exportPaperLetter": "Letter",
+  "@exportPaperLetter": {
+    "description": "Paper size name."
+  },
+  "exportPaperFitNote": "Each page keeps the shape of your scan, with no margins.",
+  "@exportPaperFitNote": {
+    "description": "Note under the page size choice for Fit to page."
+  },
+  "exportPaperA4Note": "A4 pages with a 10 mm margin.",
+  "@exportPaperA4Note": {
+    "description": "Note under the page size choice for A4."
+  },
+  "exportPaperLetterNote": "Letter pages with a 10 mm margin.",
+  "@exportPaperLetterNote": {
+    "description": "Note under the page size choice for Letter."
+  },
+  "exportSavePdf": "Save as PDF",
+  "@exportSavePdf": {
+    "description": "Button: makes the PDF and keeps it in Files."
+  },
+  "exportSharePdf": "Share PDF",
+  "@exportSharePdf": {
+    "description": "Button: makes the PDF and opens the share sheet."
+  },
+  "exportImages": "Export as images",
+  "@exportImages": {
+    "description": "Button: shares the pages as image files."
+  },
+  "exportImagesCount": "{count, plural, =1{Export 1 image} other{Export {count} images}}",
+  "@exportImagesCount": {
+    "description": "Button when some pages are chosen: shares that many images.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "exportContinueEditing": "Continue editing",
+  "@exportContinueEditing": {
+    "description": "Button that goes back to the editor."
+  },
+  "exportPreparingPage": "Preparing page {current} of {total}",
+  "@exportPreparingPage": {
+    "description": "Progress while the pages are made.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "exportWritingPdf": "Writing the PDF…",
+  "@exportWritingPdf": {
+    "description": "Progress while the PDF is written."
+  },
+  "exportPreparingImages": "Preparing the images…",
+  "@exportPreparingImages": {
+    "description": "Progress while the images are copied."
+  },
+  "exportCancelled": "Export cancelled. Nothing was saved.",
+  "@exportCancelled": {
+    "description": "Message after Cancel."
+  },
+  "exportBackBlocked": "Cancel the export first.",
+  "@exportBackBlocked": {
+    "description": "Message when Back is pressed during an export."
+  },
+  "exportSavedTitle": "PDF saved",
+  "@exportSavedTitle": {
+    "description": "Title of the result after Save as PDF."
+  },
+  "exportSavedDetail": "{name}.pdf, {size}",
+  "@exportSavedDetail": {
+    "description": "The file name and size in the result.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "exportSavedNote": "It is in Files, and your scan can still be edited.",
+  "@exportSavedNote": {
+    "description": "Note in the result after Save as PDF."
+  },
+  "exportSharedTitle": "PDF shared",
+  "@exportSharedTitle": {
+    "description": "Title of the result after Share PDF."
+  },
+  "exportSharedNote": "The share sheet took {name}.pdf.",
+  "@exportSharedNote": {
+    "description": "Note in the result after Share PDF.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "exportImagesTitle": "Images shared",
+  "@exportImagesTitle": {
+    "description": "Title of the result after exporting images."
+  },
+  "exportImagesNote": "{count, plural, =1{1 image went} other{{count} images went}} to the share sheet.",
+  "@exportImagesNote": {
+    "description": "Note in the result after exporting images.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "exportShare": "Share",
+  "@exportShare": {
+    "description": "Button in the result: shares the saved PDF."
+  },
+  "exportSaveCopy": "Save a copy to phone",
+  "@exportSaveCopy": {
+    "description": "Button in the result: saves a copy of the PDF where the person chooses."
+  },
+  "exportCopySaved": "Copy saved to your phone.",
+  "@exportCopySaved": {
+    "description": "Message after the copy was saved."
+  },
+  "exportCopyFailed": "The copy could not be saved.",
+  "@exportCopyFailed": {
+    "description": "Message when the copy could not be saved."
+  },
+  "exportReturn": "Return to {app}",
+  "@exportReturn": {
+    "description": "Button in the result: goes back to the app.",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "exportAnother": "Back to options",
+  "@exportAnother": {
+    "description": "Button in the result: shows the options again."
+  },
+  "exportErrorTitle": "Export didn't finish",
+  "@exportErrorTitle": {
+    "description": "Title of the error."
+  },
+  "exportErrorNoSpace": "Your phone is out of storage space. Free some space and try again.",
+  "@exportErrorNoSpace": {
+    "description": "Error: the storage is full."
+  },
+  "exportErrorPage": "A page couldn't be prepared. Try again; your scan is unchanged.",
+  "@exportErrorPage": {
+    "description": "Error: a page could not be made."
+  },
+  "exportErrorWrite": "The file couldn't be written. Try again.",
+  "@exportErrorWrite": {
+    "description": "Error: a file could not be written."
+  },
+  "exportErrorShare": "The share sheet couldn't open. Try again.",
+  "@exportErrorShare": {
+    "description": "Error: the share sheet could not open."
+  },
+  "exportErrorNoPages": "There are no pages to export.",
+  "@exportErrorNoPages": {
+    "description": "Error: nothing to export."
+  },
+  "exportErrorUnknown": "Something went wrong. Try again.",
+  "@exportErrorUnknown": {
+    "description": "Error: anything else."
+  },
+  "exportRetry": "Retry",
+  "@exportRetry": {
+    "description": "Button on the error."
+  },
+  "exportDismiss": "Dismiss",
+  "@exportDismiss": {
+    "description": "Button that closes the error."
+  },
+  "exportPagesAll": "All pages",
+  "@exportPagesAll": {
+    "description": "Button that chooses every page again."
+  },
+  "viewerOpening": "Opening…",
+  "@viewerOpening": {
+    "description": "Screen reader label while a PDF is being opened."
+  },
+  "viewerGoToPage": "Go to page",
+  "@viewerGoToPage": {
+    "description": "Button in the PDF viewer that asks for a page number."
+  },
+  "viewerPageNumberLabel": "Page number",
+  "@viewerPageNumberLabel": {
+    "description": "Label of the page number field."
+  },
+  "viewerPageNumberInvalid": "Enter a page from 1 to {total}",
+  "@viewerPageNumberInvalid": {
+    "description": "Error when the page number is not a page of the PDF.",
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewerGo": "Go",
+  "@viewerGo": {
+    "description": "Button that goes to the page typed."
+  },
+  "viewerPasswordTitle": "This PDF is protected",
+  "@viewerPasswordTitle": {
+    "description": "Title of the password question."
+  },
+  "viewerPasswordNote": "Enter the password to open {title}. It is only used to open the file and is not saved.",
+  "@viewerPasswordNote": {
+    "description": "Explains the password question and that the password is not kept.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "viewerPasswordLabel": "Password",
+  "@viewerPasswordLabel": {
+    "description": "Label of the password field."
+  },
+  "viewerPasswordWrong": "That password didn't work. Try again.",
+  "@viewerPasswordWrong": {
+    "description": "Error when the password is wrong."
+  },
+  "viewerPasswordOpen": "Open",
+  "@viewerPasswordOpen": {
+    "description": "Button that opens the PDF with the password typed."
+  },
+  "viewerFailedTitle": "This PDF can't be opened",
+  "@viewerFailedTitle": {
+    "description": "Title when a PDF cannot be opened."
+  },
+  "viewerFailedDamaged": "The file is damaged or isn't a PDF.",
+  "@viewerFailedDamaged": {
+    "description": "Reason: the file is damaged or not a PDF."
+  },
+  "viewerFailedUnreadable": "The file couldn't be read. It may have been moved or deleted.",
+  "@viewerFailedUnreadable": {
+    "description": "Reason: the file could not be read."
+  },
+  "viewerRetry": "Retry",
+  "@viewerRetry": {
+    "description": "Button that opens the PDF again."
+  },
+  "filesActionViewPdf": "View PDF",
+  "@filesActionViewPdf": {
+    "description": "Action in the menu of a scan that has a PDF: opens it in the viewer."
+  },
+  "exportOpenFile": "Open file",
+  "@exportOpenFile": {
+    "description": "Button in the result of Save as PDF: opens the PDF in the viewer."
+  },
+  "mergeTitle": "Merge PDFs",
+  "@mergeTitle": {
+    "description": "Title of the merge screen."
+  },
+  "mergeEmptyTitle": "Choose the PDFs to merge",
+  "@mergeEmptyTitle": {
+    "description": "Title of the merge screen before any file is chosen."
+  },
+  "mergeEmptyBody": "Pick two or more PDFs. They are joined in the order you set, and the originals are not changed.",
+  "@mergeEmptyBody": {
+    "description": "Explains the merge screen before any file is chosen."
+  },
+  "mergeAdd": "Add PDFs",
+  "@mergeAdd": {
+    "description": "Button that opens the list of PDFs to add to the merge."
+  },
+  "mergeCount": "{count, plural, =1{1 file} other{{count} files}}",
+  "@mergeCount": {
+    "description": "How many files are in the merge list.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mergeSummary": "{files} · about {size}",
+  "@mergeSummary": {
+    "description": "Summary under the merge list: the count and the total size.",
+    "placeholders": {
+      "files": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "mergeNameLabel": "Name of the merged PDF",
+  "@mergeNameLabel": {
+    "description": "Label of the name field of the merge screen."
+  },
+  "mergeAction": "Merge",
+  "@mergeAction": {
+    "description": "Button that starts the merge."
+  },
+  "mergeNeedTwo": "Add at least two PDFs to merge.",
+  "@mergeNeedTwo": {
+    "description": "Why Merge is off with fewer than two files."
+  },
+  "mergeLimit": "You can merge up to {count} files at a time.",
+  "@mergeLimit": {
+    "description": "The most files one merge takes.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mergeMoveUp": "Move {name} up",
+  "@mergeMoveUp": {
+    "description": "Name of the button that moves a file up in the merge list.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mergeMoveDown": "Move {name} down",
+  "@mergeMoveDown": {
+    "description": "Name of the button that moves a file down in the merge list.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mergeRemove": "Remove {name} from the list",
+  "@mergeRemove": {
+    "description": "Name of the button that removes a file from the merge list.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mergeDragHandle": "Drag to move {name}",
+  "@mergeDragHandle": {
+    "description": "Name of the drag handle of a row of the merge list.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mergePosition": "Number {position} of {total}",
+  "@mergePosition": {
+    "description": "Position of a row in the merge list, for a screen reader.",
+    "placeholders": {
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "mergePickerTitle": "Choose PDFs",
+  "@mergePickerTitle": {
+    "description": "Title of the list of PDFs to add to the merge."
+  },
+  "mergePickerAdd": "{count, plural, =1{Add 1 file} other{Add {count} files}}",
+  "@mergePickerAdd": {
+    "description": "Button that adds the chosen PDFs to the merge.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mergePickerEmpty": "There are no other PDFs in your library to add.",
+  "@mergePickerEmpty": {
+    "description": "Said when every PDF of the library is already in the merge."
+  },
+  "mergePickerRoom": "You can add {count} more.",
+  "@mergePickerRoom": {
+    "description": "How many more files the merge list takes.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mergeOpening": "Opening file {done} of {total}",
+  "@mergeOpening": {
+    "description": "Progress while the files of a merge are opened.",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "mergeAssembling": "Putting the pages together…",
+  "@mergeAssembling": {
+    "description": "Progress while PDFium builds the merged file (no percentage)."
+  },
+  "mergeWriting": "Writing the merged PDF",
+  "@mergeWriting": {
+    "description": "Progress while the merged file is written."
+  },
+  "mergeDoneTitle": "PDFs merged",
+  "@mergeDoneTitle": {
+    "description": "Title of the result of a merge."
+  },
+  "mergeDoneDetail": "{pages, plural, =1{1 page} other{{pages} pages}} from {files}, {size}",
+  "@mergeDoneDetail": {
+    "description": "What the merged PDF holds.",
+    "placeholders": {
+      "pages": {
+        "type": "int"
+      },
+      "files": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "mergeDoneNote": "The originals were not changed. The merged PDF is in Files.",
+  "@mergeDoneNote": {
+    "description": "Said after a merge."
+  },
+  "mergeOpenFile": "Open the PDF",
+  "@mergeOpenFile": {
+    "description": "Button that opens the merged PDF in the viewer."
+  },
+  "mergeDone": "Done",
+  "@mergeDone": {
+    "description": "Button that leaves the result of a merge."
+  },
+  "mergeErrorTitle": "Could not merge",
+  "@mergeErrorTitle": {
+    "description": "Title of a failed merge."
+  },
+  "mergeErrorCount": "Choose between 2 and {max} PDFs.",
+  "@mergeErrorCount": {
+    "description": "Error: the number of files is wrong.",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "mergeErrorMissing": "{name} is no longer in your library.",
+  "@mergeErrorMissing": {
+    "description": "Error: a file is gone.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mergeErrorMissingGeneric": "A file is no longer in your library.",
+  "@mergeErrorMissingGeneric": {
+    "description": "Error: a file is gone (name unknown)."
+  },
+  "mergeErrorUnreadable": "{name} could not be read. It may be damaged.",
+  "@mergeErrorUnreadable": {
+    "description": "Error: a file cannot be read.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mergeErrorUnreadableGeneric": "A file could not be read. It may be damaged.",
+  "@mergeErrorUnreadableGeneric": {
+    "description": "Error: a file cannot be read (name unknown)."
+  },
+  "mergeErrorKind": "Only PDF files can be merged.",
+  "@mergeErrorKind": {
+    "description": "Error: a file is not a PDF."
+  },
+  "mergeErrorPassword": "A protected file needs its password.",
+  "@mergeErrorPassword": {
+    "description": "Error: a password is needed."
+  },
+  "mergeErrorChanged": "A file changed while merging. Try again.",
+  "@mergeErrorChanged": {
+    "description": "Error: a file changed during the merge."
+  },
+  "mergeErrorInvalid": "The merged PDF did not pass its check, so nothing was saved.",
+  "@mergeErrorInvalid": {
+    "description": "Error: the result failed its check."
+  },
+  "mergeErrorNoSpace": "The phone ran out of space. Nothing was saved.",
+  "@mergeErrorNoSpace": {
+    "description": "Error: the storage filled up during the merge."
+  },
+  "mergeErrorSpace": "Not enough free space: about {needed} are needed and {available} are free. Free some space or choose fewer files.",
+  "@mergeErrorSpace": {
+    "description": "Why the merge does not start: free space.",
+    "placeholders": {
+      "needed": {
+        "type": "String"
+      },
+      "available": {
+        "type": "String"
+      }
+    }
+  },
+  "mergeErrorMemory": "Not enough memory for these files: about {needed} are needed and {available} are available. Close other apps or choose fewer or smaller files.",
+  "@mergeErrorMemory": {
+    "description": "Why the merge does not start: memory.",
+    "placeholders": {
+      "needed": {
+        "type": "String"
+      },
+      "available": {
+        "type": "String"
+      }
+    }
+  },
+  "mergeErrorResources": "The free space and memory of the phone could not be checked, so the merge did not start.",
+  "@mergeErrorResources": {
+    "description": "Why the merge does not start: the phone could not be asked."
+  },
+  "mergeErrorUnknown": "The merge failed. Nothing was saved.",
+  "@mergeErrorUnknown": {
+    "description": "Error: anything else."
+  },
+  "mergeCancelled": "Merge cancelled. Nothing was saved.",
+  "@mergeCancelled": {
+    "description": "Said after the person cancelled a merge."
+  },
+  "mergeUnprotectedTitle": "The merged PDF will not be protected",
+  "@mergeUnprotectedTitle": {
+    "description": "Title of the question asked when a protected file is merged."
+  },
+  "mergeUnprotectedBody": "At least one of these files is protected by a password. The merged PDF is saved without a password. The original files keep their protection.",
+  "@mergeUnprotectedBody": {
+    "description": "Body of the question asked when a protected file is merged."
+  },
+  "mergeUnprotectedContinue": "Merge without protection",
+  "@mergeUnprotectedContinue": {
+    "description": "Button that agrees to an unprotected result."
+  },
+  "mergeFilesAction": "Merge",
+  "@mergeFilesAction": {
+    "description": "Action of the selection in Files that opens the merge."
+  },
+  "mergeChecking": "Checking the merged PDF",
+  "@mergeChecking": {
+    "description": "Progress while the merged file is checked."
+  },
+  "mergeBackBlocked": "Cancel the merge first.",
+  "@mergeBackBlocked": {
+    "description": "Said when Back is pressed while a merge runs."
+  },
+  "splitTitle": "Split PDF",
+  "@splitTitle": {
+    "description": "Title of the split screen."
+  },
+  "splitPickerTitle": "Choose a PDF to split",
+  "@splitPickerTitle": {
+    "description": "Title of the list of PDFs of the split."
+  },
+  "splitSourcePages": "{count, plural, =1{1 page} other{{count} pages}}",
+  "@splitSourcePages": {
+    "description": "How many pages the file to split has.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "splitSourceProtected": "Protected: the pages are counted when the file is opened.",
+  "@splitSourceProtected": {
+    "description": "Said when the page count of a protected file is not known yet."
+  },
+  "splitLoading": "Counting the pages…",
+  "@splitLoading": {
+    "description": "Said while the file to split is opened to count its pages."
+  },
+  "splitLoadFailed": "This file could not be read. It may be damaged.",
+  "@splitLoadFailed": {
+    "description": "Said when the file to split cannot be opened."
+  },
+  "splitModeRanges": "Ranges",
+  "@splitModeRanges": {
+    "description": "The split mode: one file per range of pages."
+  },
+  "splitModeEvery": "Every page",
+  "@splitModeEvery": {
+    "description": "The split mode: one file per page."
+  },
+  "splitRangesLabel": "Pages for each file",
+  "@splitRangesLabel": {
+    "description": "Label of the field of ranges."
+  },
+  "splitRangesHint": "For example 1-3, 5, 8-12",
+  "@splitRangesHint": {
+    "description": "Hint of the field of ranges."
+  },
+  "splitRangesHelp": "Each range becomes its own PDF.",
+  "@splitRangesHelp": {
+    "description": "Explains the ranges mode."
+  },
+  "splitEveryHelp": "Each page becomes its own PDF.",
+  "@splitEveryHelp": {
+    "description": "Explains the every page mode."
+  },
+  "splitCount": "{count, plural, =1{1 file will be made} other{{count} files will be made}}",
+  "@splitCount": {
+    "description": "How many files the split will make.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "splitCountUnknown": "The number of files is known when the file is opened.",
+  "@splitCountUnknown": {
+    "description": "Said when the page count is not known yet."
+  },
+  "splitNameLabel": "Name for the new files",
+  "@splitNameLabel": {
+    "description": "Label of the name field of the split."
+  },
+  "splitAction": "Split",
+  "@splitAction": {
+    "description": "Button that starts the split."
+  },
+  "splitNeedRanges": "Type the pages for each file.",
+  "@splitNeedRanges": {
+    "description": "Why Split is off when no range is typed."
+  },
+  "splitProblemEmptyItem": "A range is empty. Remove the extra comma.",
+  "@splitProblemEmptyItem": {
+    "description": "A range is empty."
+  },
+  "splitProblemInvalid": "\"{text}\" is not a page or a range of pages.",
+  "@splitProblemInvalid": {
+    "description": "A piece is not a page.",
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "splitProblemZero": "\"{text}\": the first page is 1.",
+  "@splitProblemZero": {
+    "description": "Page zero.",
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "splitProblemReversed": "\"{text}\" goes backwards. Write it from the lower page to the higher.",
+  "@splitProblemReversed": {
+    "description": "A range written backwards.",
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "splitProblemOutOfRange": "\"{text}\": the file has only {count, plural, =1{1 page} other{{count} pages}}.",
+  "@splitProblemOutOfRange": {
+    "description": "A page after the last.",
+    "placeholders": {
+      "text": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "splitProblemDuplicate": "{first} is written twice.",
+  "@splitProblemDuplicate": {
+    "description": "The same range twice.",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      }
+    }
+  },
+  "splitProblemOverlap": "{first} and {second} share pages. Ranges cannot overlap.",
+  "@splitProblemOverlap": {
+    "description": "Two ranges that overlap.",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "splitTooManyRanges": "That would make {count} files; at most {max} can be made at a time.",
+  "@splitTooManyRanges": {
+    "description": "Too many ranges.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "splitTooManyPages": "This file has {count} pages. Every page makes at most {max} files; use ranges instead.",
+  "@splitTooManyPages": {
+    "description": "Every page on a file with too many pages.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "splitErrorSpace": "Not enough free space: about {needed} are needed and {available} are free. Free some space and try again.",
+  "@splitErrorSpace": {
+    "description": "Why the split does not start or stops: free space.",
+    "placeholders": {
+      "needed": {
+        "type": "String"
+      },
+      "available": {
+        "type": "String"
+      }
+    }
+  },
+  "splitErrorMemory": "Not enough memory for this file: about {needed} are needed and {available} are available. Close other apps and try again.",
+  "@splitErrorMemory": {
+    "description": "Why the split does not start: memory.",
+    "placeholders": {
+      "needed": {
+        "type": "String"
+      },
+      "available": {
+        "type": "String"
+      }
+    }
+  },
+  "splitErrorResources": "The free space and memory of the phone could not be checked, so the split did not start.",
+  "@splitErrorResources": {
+    "description": "Why the split does not start: the phone could not be asked."
+  },
+  "splitOpening": "Opening the file",
+  "@splitOpening": {
+    "description": "Progress while the file to split is opened."
+  },
+  "splitMaking": "Making file {done} of {total}",
+  "@splitMaking": {
+    "description": "Progress while the files of a split are made.",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "splitSaving": "Saving the new files",
+  "@splitSaving": {
+    "description": "Progress while the new files are checked and kept."
+  },
+  "splitDoneTitle": "PDF split",
+  "@splitDoneTitle": {
+    "description": "Title of the result of a split."
+  },
+  "splitDoneDetail": "{files}, {size}",
+  "@splitDoneDetail": {
+    "description": "What a split made: the number of files and their size together.",
+    "placeholders": {
+      "files": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "splitDoneNote": "The original was not changed. The new files are in Files.",
+  "@splitDoneNote": {
+    "description": "Said after a split."
+  },
+  "splitDeleteAll": "{count, plural, =1{Delete the new file} other{Delete all {count} new files}}",
+  "@splitDeleteAll": {
+    "description": "Button that moves all the files of a split to the trash.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "splitDeleted": "{count, plural, =1{The new file was moved to the trash.} other{{count} new files were moved to the trash.}}",
+  "@splitDeleted": {
+    "description": "Said after all the files of a split were deleted.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "splitUndo": "Undo",
+  "@splitUndo": {
+    "description": "Button that brings back all the files of a split."
+  },
+  "splitErrorTitle": "Could not split",
+  "@splitErrorTitle": {
+    "description": "Title of a failed split."
+  },
+  "splitErrorUnreadable": "{name} could not be read. It may be damaged.",
+  "@splitErrorUnreadable": {
+    "description": "Error: the file cannot be read.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "splitErrorUnreadableGeneric": "The file could not be read. It may be damaged.",
+  "@splitErrorUnreadableGeneric": {
+    "description": "Error: the file cannot be read (name unknown)."
+  },
+  "splitErrorMissing": "The file is no longer in your library.",
+  "@splitErrorMissing": {
+    "description": "Error: the file is gone."
+  },
+  "splitErrorPassword": "A protected file needs its password.",
+  "@splitErrorPassword": {
+    "description": "Error: a password is needed."
+  },
+  "splitErrorChanged": "The file changed while it was being split. Try again.",
+  "@splitErrorChanged": {
+    "description": "Error: the file changed during the split."
+  },
+  "splitErrorInvalid": "A new file did not pass its check, so nothing was saved.",
+  "@splitErrorInvalid": {
+    "description": "Error: a result failed its check."
+  },
+  "splitErrorNoSpace": "The phone ran out of space. Nothing was saved.",
+  "@splitErrorNoSpace": {
+    "description": "Error: the storage filled up during the split."
+  },
+  "splitErrorPages": "The file has only {count, plural, =1{1 page} other{{count} pages}}. Check the ranges.",
+  "@splitErrorPages": {
+    "description": "Error: a range is after the last page.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "splitErrorTooMany": "That would make {needed} files; the most that can be made at a time is {available}.",
+  "@splitErrorTooMany": {
+    "description": "Error: too many files.",
+    "placeholders": {
+      "needed": {
+        "type": "int"
+      },
+      "available": {
+        "type": "int"
+      }
+    }
+  },
+  "splitErrorUnknown": "The split failed. Nothing was saved.",
+  "@splitErrorUnknown": {
+    "description": "Error: anything else."
+  },
+  "splitCancelled": "Split cancelled. Nothing was saved.",
+  "@splitCancelled": {
+    "description": "Said after the person cancelled a split."
+  },
+  "splitBackBlocked": "Cancel the split first.",
+  "@splitBackBlocked": {
+    "description": "Said when Back is pressed while a split runs."
+  },
+  "splitUnprotectedTitle": "The new files will not be protected",
+  "@splitUnprotectedTitle": {
+    "description": "Title of the question asked when a protected file is split."
+  },
+  "splitUnprotectedBody": "This file is protected by a password. The new files are saved without a password. The original keeps its protection.",
+  "@splitUnprotectedBody": {
+    "description": "Body of the question asked when a protected file is split."
+  },
+  "splitUnprotectedContinue": "Split without protection",
+  "@splitUnprotectedContinue": {
+    "description": "Button that agrees to unprotected new files."
+  },
+  "splitLargeTitle": "The new files will be much larger",
+  "@splitLargeTitle": {
+    "description": "Title of the question asked when the outputs would be far larger than the source."
+  },
+  "splitLargeBody": "The pages share large parts of the file, and every new file carries its own copy. The new files would take about {size} in all, against {source} for the original. Continue?",
+  "@splitLargeBody": {
+    "description": "Body of the question asked when the outputs would be far larger than the source.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "splitLargeContinue": "Continue",
+  "@splitLargeContinue": {
+    "description": "Button that agrees to much larger outputs."
+  },
+  "splitFilesAction": "Split",
+  "@splitFilesAction": {
+    "description": "Action of Files that opens the split."
+  },
+  "splitChange": "Change file",
+  "@splitChange": {
+    "description": "Button that chooses another file to split."
+  },
+  "splitChoose": "Choose a PDF",
+  "@splitChoose": {
+    "description": "Button that chooses the file to split."
+  },
+  "splitEmptyBody": "Choose a PDF, then say which pages become separate files.",
+  "@splitEmptyBody": {
+    "description": "Empty state of the split screen."
+  },
+  "splitFiles": "{count, plural, =1{1 file} other{{count} files}}",
+  "@splitFiles": {
+    "description": "How many files a split made.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rotateTitle": "Rotate pages",
+  "@rotateTitle": {
+    "description": "Title of the rotate screen."
+  },
+  "rotatePickerTitle": "Choose a PDF to rotate",
+  "@rotatePickerTitle": {
+    "description": "Title of the list of PDFs of the rotate tool."
+  },
+  "rotateEmptyBody": "Choose a PDF, then turn the pages that are the wrong way round.",
+  "@rotateEmptyBody": {
+    "description": "Empty state of the rotate screen."
+  },
+  "rotateChoose": "Choose a PDF",
+  "@rotateChoose": {
+    "description": "Button that chooses the file to rotate."
+  },
+  "rotateChange": "Change file",
+  "@rotateChange": {
+    "description": "Button that chooses another file to rotate."
+  },
+  "rotateOpening": "Opening the file…",
+  "@rotateOpening": {
+    "description": "Said while the file to rotate is opened."
+  },
+  "rotateOpenFailed": "This file could not be opened. It may be damaged.",
+  "@rotateOpenFailed": {
+    "description": "Said when the file to rotate cannot be opened."
+  },
+  "rotatePasswordNeeded": "A protected file needs its password before its pages can be shown.",
+  "@rotatePasswordNeeded": {
+    "description": "Said when the person gave up the password of the file to rotate."
+  },
+  "rotateEnterPassword": "Enter the password",
+  "@rotateEnterPassword": {
+    "description": "Button that asks for the password again."
+  },
+  "rotateSourceDetail": "{pages}, {size}",
+  "@rotateSourceDetail": {
+    "description": "The pages and the size of the file to rotate.",
+    "placeholders": {
+      "pages": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "rotatePageCount": "{count, plural, =1{1 page} other{{count} pages}}",
+  "@rotatePageCount": {
+    "description": "How many pages a file has.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rotateHint": "Tap pages to select them, then turn them. Nothing changes until you press Rotate.",
+  "@rotateHint": {
+    "description": "Hint under the pages of the rotate screen."
+  },
+  "rotateSelected": "{count, plural, =0{No page selected} =1{1 page selected} other{{count} pages selected}}",
+  "@rotateSelected": {
+    "description": "How many pages are selected.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rotateSelectAll": "Select all",
+  "@rotateSelectAll": {
+    "description": "Button that selects every page."
+  },
+  "rotateClearSelection": "Clear selection",
+  "@rotateClearSelection": {
+    "description": "Button that clears the selection of pages."
+  },
+  "rotateLeft": "Turn left",
+  "@rotateLeft": {
+    "description": "Button that turns the selected pages a quarter turn to the left."
+  },
+  "rotateRight": "Turn right",
+  "@rotateRight": {
+    "description": "Button that turns the selected pages a quarter turn to the right."
+  },
+  "rotateUndo": "Undo",
+  "@rotateUndo": {
+    "description": "Button that undoes the last turn."
+  },
+  "rotateRedo": "Redo",
+  "@rotateRedo": {
+    "description": "Button that does the undone turn again."
+  },
+  "rotateReset": "Reset",
+  "@rotateReset": {
+    "description": "Button that puts every page back as it was."
+  },
+  "rotatePageTile": "Page {number}",
+  "@rotatePageTile": {
+    "description": "Name of a page in the grid of the rotate screen.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "rotatePageTurned": "Page {number}, turned {value} degrees clockwise",
+  "@rotatePageTurned": {
+    "description": "Name of a page that is turned, for a screen reader.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "rotateTurnPage": "Turn page {number} right",
+  "@rotateTurnPage": {
+    "description": "Button on a page that turns only that page to the right.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "rotateChangedCount": "{count, plural, =1{1 page will be turned} other{{count} pages will be turned}}",
+  "@rotateChangedCount": {
+    "description": "How many pages will be turned.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rotateNoChange": "Turn at least one page.",
+  "@rotateNoChange": {
+    "description": "Why Rotate is off: no page is turned yet."
+  },
+  "rotateChecking": "Checking the file…",
+  "@rotateChecking": {
+    "description": "Said while the file is read for a signature and the phone for space and memory."
+  },
+  "rotateNameLabel": "Name for the new file",
+  "@rotateNameLabel": {
+    "description": "Label of the name field of the rotate screen."
+  },
+  "rotateAction": "Rotate",
+  "@rotateAction": {
+    "description": "Button that starts the rotation."
+  },
+  "rotateSignedNote": "This file is digitally signed. The new file will not be the signed document.",
+  "@rotateSignedNote": {
+    "description": "Note shown on the rotate screen for a signed file."
+  },
+  "rotateSignedTitle": "This file is digitally signed",
+  "@rotateSignedTitle": {
+    "description": "Title of the question asked before a signed file is rotated."
+  },
+  "rotateSignedBody": "Turning pages changes the document. The new file is not the signed document, and its signature must not be relied on as valid. The original file is not changed and keeps its signature.",
+  "@rotateSignedBody": {
+    "description": "Body of the question asked before a signed file is rotated."
+  },
+  "rotateSignedContinue": "Make a new copy",
+  "@rotateSignedContinue": {
+    "description": "Button that agrees to rotate a signed file into a new copy."
+  },
+  "rotateTurning": "Turning the pages…",
+  "@rotateTurning": {
+    "description": "Progress while the pages are turned and the file is encoded."
+  },
+  "rotateWriting": "Writing the new file",
+  "@rotateWriting": {
+    "description": "Progress while the new file is written."
+  },
+  "rotateCheckingResult": "Checking the new file",
+  "@rotateCheckingResult": {
+    "description": "Progress while the new file is opened again and checked."
+  },
+  "rotateSaving": "Saving the new file",
+  "@rotateSaving": {
+    "description": "Progress while the new file is kept."
+  },
+  "rotateDoneTitle": "Pages turned",
+  "@rotateDoneTitle": {
+    "description": "Title of the result of a rotation."
+  },
+  "rotateDoneDetail": "Pages turned: {current} of {total}",
+  "@rotateDoneDetail": {
+    "description": "How many pages of the file were turned.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "rotateDoneNote": "The original was not changed. The new file is in Files.",
+  "@rotateDoneNote": {
+    "description": "Said after a rotation."
+  },
+  "rotateDoneSigned": "The original keeps its signature. That signature does not apply to the new file.",
+  "@rotateDoneSigned": {
+    "description": "Said after a signed file was rotated."
+  },
+  "rotateDeleteNew": "Delete the new file",
+  "@rotateDeleteNew": {
+    "description": "Button that moves the new file to the trash."
+  },
+  "rotateDeleted": "The new file was moved to the trash.",
+  "@rotateDeleted": {
+    "description": "Said after the new file was deleted."
+  },
+  "rotateErrorTitle": "Could not rotate",
+  "@rotateErrorTitle": {
+    "description": "Title of a failed rotation."
+  },
+  "rotateErrorSpace": "Not enough free space: about {needed} are needed and {available} are free. Free some space and try again.",
+  "@rotateErrorSpace": {
+    "description": "Why the rotation does not start: free space.",
+    "placeholders": {
+      "needed": {
+        "type": "String"
+      },
+      "available": {
+        "type": "String"
+      }
+    }
+  },
+  "rotateErrorMemory": "Not enough memory for this file: about {needed} are needed and {available} are available. Close other apps and try again.",
+  "@rotateErrorMemory": {
+    "description": "Why the rotation does not start: memory.",
+    "placeholders": {
+      "needed": {
+        "type": "String"
+      },
+      "available": {
+        "type": "String"
+      }
+    }
+  },
+  "rotateErrorResources": "The free space and memory of the phone could not be checked, so the rotation did not start.",
+  "@rotateErrorResources": {
+    "description": "Why the rotation does not start: the phone could not be asked."
+  },
+  "rotateErrorUnreadable": "{name} could not be read. It may be damaged.",
+  "@rotateErrorUnreadable": {
+    "description": "Error: the file cannot be read.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rotateErrorUnreadableGeneric": "The file could not be read. It may be damaged.",
+  "@rotateErrorUnreadableGeneric": {
+    "description": "Error: the file cannot be read (name unknown)."
+  },
+  "rotateErrorMissing": "The file is no longer in your library.",
+  "@rotateErrorMissing": {
+    "description": "Error: the file is gone."
+  },
+  "rotateErrorPassword": "A protected file needs its password.",
+  "@rotateErrorPassword": {
+    "description": "Error: a password is needed."
+  },
+  "rotateErrorChanged": "The file is not the one that was shown (it changed or has other pages). Open it again.",
+  "@rotateErrorChanged": {
+    "description": "Error: the file changed."
+  },
+  "rotateErrorInvalid": "The new file did not pass its check (its pages, bookmarks or protection were not as they should be), so nothing was saved.",
+  "@rotateErrorInvalid": {
+    "description": "Error: a result failed its check."
+  },
+  "rotateErrorNoSpace": "The phone ran out of space. Nothing was saved.",
+  "@rotateErrorNoSpace": {
+    "description": "Error: the storage filled up during the rotation."
+  },
+  "rotateErrorUnknown": "The rotation failed. Nothing was saved.",
+  "@rotateErrorUnknown": {
+    "description": "Error: anything else."
+  },
+  "rotateCancelled": "Rotation cancelled. Nothing was saved.",
+  "@rotateCancelled": {
+    "description": "Said after the person cancelled a rotation."
+  },
+  "rotateBackBlocked": "Cancel the rotation first.",
+  "@rotateBackBlocked": {
+    "description": "Said when Back is pressed while a rotation runs."
+  },
+  "rotateFilesAction": "Rotate pages",
+  "@rotateFilesAction": {
+    "description": "Action of Files that opens the rotate tool."
+  },
+  "toolsRowRotate": "Rotate pages",
+  "@toolsRowRotate": {
+    "description": "Row of the Tools screen: rotate pages."
+  },
+  "reorderTitle": "Reorder pages",
+  "@reorderTitle": {
+    "description": "Title of the reorder screen."
+  },
+  "reorderPickerTitle": "Choose a PDF to reorder",
+  "@reorderPickerTitle": {
+    "description": "Title of the list of PDFs of the reorder tool."
+  },
+  "reorderHint": "Drag a page by its handle, or use the arrows, to move it. Nothing changes until you press Save order.",
+  "@reorderHint": {
+    "description": "Hint above the pages of the reorder screen."
+  },
+  "reorderAction": "Save order",
+  "@reorderAction": {
+    "description": "Button that makes the new file with the new order."
+  },
+  "reorderDragHandle": "Drag page {number}",
+  "@reorderDragHandle": {
+    "description": "Name of the handle that drags a page.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "reorderMoveUp": "Move page {number} up",
+  "@reorderMoveUp": {
+    "description": "Name of the button that moves a page one place earlier.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "reorderMoveDown": "Move page {number} down",
+  "@reorderMoveDown": {
+    "description": "Name of the button that moves a page one place later.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "reorderPosition": "Place {current} of {total}",
+  "@reorderPosition": {
+    "description": "Where a page is in the new order.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reorderChangedCount": "{count, plural, =1{1 page changed place} other{{count} pages changed place}}",
+  "@reorderChangedCount": {
+    "description": "How many pages are no longer where they were.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reorderNoChange": "Move at least one page.",
+  "@reorderNoChange": {
+    "description": "Said while no page was moved."
+  },
+  "reorderSignedBody": "Changing the order of the pages changes the document. The new file is not the signed document, and its signature must not be relied on as valid. The original file is not changed and keeps its signature.",
+  "@reorderSignedBody": {
+    "description": "Body of the question asked before a signed file is reordered."
+  },
+  "reorderMoving": "Reordering the pages…",
+  "@reorderMoving": {
+    "description": "Progress while the pages are moved and the file is encoded."
+  },
+  "reorderDoneTitle": "Pages reordered",
+  "@reorderDoneTitle": {
+    "description": "Title of the result of a reordering."
+  },
+  "reorderDoneDetail": "Pages that changed place: {current} of {total}",
+  "@reorderDoneDetail": {
+    "description": "How many pages of the file changed place.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reorderErrorTitle": "Could not reorder",
+  "@reorderErrorTitle": {
+    "description": "Title of the error of a reordering."
+  },
+  "reorderErrorResources": "The free space and memory of the phone could not be checked, so the reordering did not start.",
+  "@reorderErrorResources": {
+    "description": "Error: the resources could not be read."
+  },
+  "reorderErrorInvalid": "The new file did not pass its check (its pages, their order, bookmarks or protection were not as they should be), so nothing was saved.",
+  "@reorderErrorInvalid": {
+    "description": "Error: a result failed its check."
+  },
+  "reorderErrorUnknown": "The reordering failed. Nothing was saved.",
+  "@reorderErrorUnknown": {
+    "description": "Error: something else went wrong."
+  },
+  "reorderCancelled": "Reordering cancelled. Nothing was saved.",
+  "@reorderCancelled": {
+    "description": "Said after a reordering was cancelled."
+  },
+  "reorderBackBlocked": "Cancel the reordering first.",
+  "@reorderBackBlocked": {
+    "description": "Said when Back is pressed during a reordering."
+  },
+  "reorderFilesAction": "Reorder pages",
+  "@reorderFilesAction": {
+    "description": "Action of Files that opens the reorder tool."
+  },
+  "toolsRowReorder": "Reorder pages",
+  "@toolsRowReorder": {
+    "description": "Row of the Tools screen: reorder pages."
+  },
+  "reorderProtected": "This PDF is protected. The new file cannot keep the password protection, and the app does not remove it without telling you, so its pages cannot be reordered.",
+  "@reorderProtected": {
+    "description": "Said when the PDF to reorder is protected."
+  },
+  "reorderLosesNote": "The new file keeps the pages and their content. It does not keep the bookmarks, page labels or form fields of the original.",
+  "@reorderLosesNote": {
+    "description": "Note above the pages of the reorder screen: what the new file does not carry over."
+  },
+  "extractTitle": "Extract or delete pages",
+  "@extractTitle": {
+    "description": "Title of the extract or delete screen."
+  },
+  "extractPickerTitle": "Choose a PDF",
+  "@extractPickerTitle": {
+    "description": "Title of the list of PDFs of the extract or delete tool."
+  },
+  "extractModeExtract": "Extract",
+  "@extractModeExtract": {
+    "description": "Choice: the new file has the chosen pages."
+  },
+  "extractModeDelete": "Delete",
+  "@extractModeDelete": {
+    "description": "Choice: the new file has every page but the chosen ones."
+  },
+  "extractHintExtract": "Tap the pages you want in the new file. Nothing changes until you press Make new file.",
+  "@extractHintExtract": {
+    "description": "Hint above the pages when Extract is chosen."
+  },
+  "extractHintDelete": "Tap the pages you want to leave out of the new file. Nothing changes until you press Make new file.",
+  "@extractHintDelete": {
+    "description": "Hint above the pages when Delete is chosen."
+  },
+  "extractSummary": "The new file will have {current} of {total} pages",
+  "@extractSummary": {
+    "description": "How many pages the new file will have.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "extractNeedExtract": "Choose at least one page to extract.",
+  "@extractNeedExtract": {
+    "description": "Said while no page is chosen and Extract is chosen."
+  },
+  "extractNeedDelete": "Choose at least one page to delete.",
+  "@extractNeedDelete": {
+    "description": "Said while no page is chosen and Delete is chosen."
+  },
+  "extractAllExtract": "Every page is chosen. Extracting all of them would only copy the file.",
+  "@extractAllExtract": {
+    "description": "Said when every page is chosen and Extract is chosen."
+  },
+  "extractAllDelete": "Every page is chosen. A file must keep at least one page.",
+  "@extractAllDelete": {
+    "description": "Said when every page is chosen and Delete is chosen."
+  },
+  "extractAction": "Make new file",
+  "@extractAction": {
+    "description": "Button that makes the new file."
+  },
+  "extractLosesNote": "The new file keeps the pages and their content, web links and notes. It does not keep the bookmarks, links to pages, page labels, form fields, title, author or accessibility tags of the original.",
+  "@extractLosesNote": {
+    "description": "Note above the pages of the extract or delete screen: what the new file does not carry over."
+  },
+  "extractSignedBody": "Making a new file from some pages changes the document. The new file is not the signed document, and its signature must not be relied on as valid. The original file is not changed and keeps its signature.",
+  "@extractSignedBody": {
+    "description": "Body of the question asked before a signed file is used."
+  },
+  "extractProtected": "This PDF is protected. The new file cannot keep the password protection, and the app does not remove it without telling you, so its pages cannot be extracted or deleted.",
+  "@extractProtected": {
+    "description": "Said when the PDF is protected."
+  },
+  "extractWorking": "Making the new file…",
+  "@extractWorking": {
+    "description": "Progress while the pages are copied and the file is encoded."
+  },
+  "extractDoneTitle": "New file made",
+  "@extractDoneTitle": {
+    "description": "Title of the result."
+  },
+  "extractDoneDetail": "Pages in the new file: {current} of {total}",
+  "@extractDoneDetail": {
+    "description": "How many pages of the file are in the new file.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "extractErrorTitle": "Could not make the new file",
+  "@extractErrorTitle": {
+    "description": "Title of the error."
+  },
+  "extractErrorResources": "The free space and memory of the phone could not be checked, so nothing was made.",
+  "@extractErrorResources": {
+    "description": "Error: the resources could not be read."
+  },
+  "extractErrorInvalid": "The new file did not pass its check (its pages, their order, size or text were not as they should be), so nothing was saved.",
+  "@extractErrorInvalid": {
+    "description": "Error: a result failed its check."
+  },
+  "extractErrorUnknown": "The new file could not be made. Nothing was saved.",
+  "@extractErrorUnknown": {
+    "description": "Error: something else went wrong."
+  },
+  "extractCancelled": "Cancelled. Nothing was saved.",
+  "@extractCancelled": {
+    "description": "Said after the run was cancelled."
+  },
+  "extractBackBlocked": "Cancel the new file first.",
+  "@extractBackBlocked": {
+    "description": "Said when Back is pressed during the run."
+  },
+  "extractFilesAction": "Extract or delete pages",
+  "@extractFilesAction": {
+    "description": "Action of Files that opens the extract or delete tool."
+  },
+  "compressPickerTitle": "Choose a PDF to compress",
+  "@compressPickerTitle": {
+    "description": "Title of the list of PDFs of the compress tool."
+  },
+  "compressHint": "Choose how much the pictures in the file are made smaller. The new file is a copy; this file does not change.",
+  "@compressHint": {
+    "description": "Hint above the choice of the level of the compress screen."
+  },
+  "compressLevelLight": "Light",
+  "@compressLevelLight": {
+    "description": "Compress level: the smallest change."
+  },
+  "compressLevelBalanced": "Balanced",
+  "@compressLevelBalanced": {
+    "description": "Compress level: the default."
+  },
+  "compressLevelStrong": "Strong",
+  "@compressLevelStrong": {
+    "description": "Compress level: the smallest files."
+  },
+  "compressLevelDetail": "Pictures up to {value} dpi, JPEG quality {number}",
+  "@compressLevelDetail": {
+    "description": "What the chosen level does to the pictures.",
+    "placeholders": {
+      "value": {
+        "type": "int"
+      },
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "compressAction": "Compress",
+  "@compressAction": {
+    "description": "Button that makes the compressed copy."
+  },
+  "compressNote": "Only the pictures are made smaller. The text, drawings, bookmarks, links, page labels, forms and file details stay as they are. A scan gets much smaller; a file without large pictures may not, and then no new file is made.",
+  "@compressNote": {
+    "description": "Note above the button of the compress screen: what is changed and what is not."
+  },
+  "compressSignedBody": "Compressing writes the whole file again. The new file is not the signed document, and its signature must not be relied on as valid. The original file is not changed and keeps its signature.",
+  "@compressSignedBody": {
+    "description": "Body of the question asked before a signed file is compressed."
+  },
+  "compressProtected": "This PDF is protected. Compressing it has not been made safe for protected files, and the app does not remove the protection without telling you, so it cannot be compressed.",
+  "@compressProtected": {
+    "description": "Said when the PDF to compress is protected."
+  },
+  "compressWorking": "Making the pictures smaller…",
+  "@compressWorking": {
+    "description": "Progress while the pictures are written again."
+  },
+  "compressDoneTitle": "File compressed",
+  "@compressDoneTitle": {
+    "description": "Title of the result of a compression."
+  },
+  "compressDoneSizes": "Before: {first} · After: {second}",
+  "@compressDoneSizes": {
+    "description": "The size of the file before and after the compression.",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "compressDoneSaved": "Saved {value}%",
+  "@compressDoneSaved": {
+    "description": "How much smaller the new file is, in percent.",
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "compressErrorTitle": "Could not compress",
+  "@compressErrorTitle": {
+    "description": "Title of the error of a compression."
+  },
+  "compressErrorTooLarge": "This file ({needed}) is bigger than the largest this tool takes on this phone ({available}).",
+  "@compressErrorTooLarge": {
+    "description": "Error: the file is too big for the tool.",
+    "placeholders": {
+      "needed": {
+        "type": "String"
+      },
+      "available": {
+        "type": "String"
+      }
+    }
+  },
+  "compressErrorNothing": "This file could not be made noticeably smaller (it has no large pictures, or they are already small), so no new file was made.",
+  "@compressErrorNothing": {
+    "description": "Error: the compression gained nothing."
+  },
+  "compressErrorInvalid": "The new file did not pass its check (its pages, text, size or bookmarks were not as they should be), so nothing was saved.",
+  "@compressErrorInvalid": {
+    "description": "Error: a result failed its check."
+  },
+  "compressErrorResources": "The free space and memory of the phone could not be checked, so the compression did not start.",
+  "@compressErrorResources": {
+    "description": "Error: the resources could not be read."
+  },
+  "compressErrorUnknown": "The compression failed. Nothing was saved.",
+  "@compressErrorUnknown": {
+    "description": "Error: something else went wrong."
+  },
+  "compressCancelled": "Compression cancelled. Nothing was saved.",
+  "@compressCancelled": {
+    "description": "Said after a compression was cancelled."
+  },
+  "compressBackBlocked": "Cancel the compression first.",
+  "@compressBackBlocked": {
+    "description": "Said when Back is pressed during a compression."
+  },
+  "ocrActionExtractText": "Extract text",
+  "@ocrActionExtractText": {
+    "description": "Action in the document menu: read the text of the pages."
+  },
+  "ocrSetupMessage": "Reads the text on the pages of this document. Everything happens on this phone; nothing is sent anywhere.",
+  "@ocrSetupMessage": {
+    "description": "Text under the title of the text screen before any text was read."
+  },
+  "ocrLanguagesLabel": "Languages in the document",
+  "@ocrLanguagesLabel": {
+    "description": "Label above the language chips of the text reading."
+  },
+  "ocrArabicBeta": "Arabic reading is a beta. Check numbers, names and dates before you rely on them.",
+  "@ocrArabicBeta": {
+    "description": "Note shown when Arabic is chosen: Arabic reading is a beta."
+  },
+  "ocrReadButton": "Read text",
+  "@ocrReadButton": {
+    "description": "Button: start reading the text."
+  },
+  "ocrReadAgain": "Read again",
+  "@ocrReadAgain": {
+    "description": "Menu item and button: read the text again."
+  },
+  "ocrReadingPage": "Reading page {current} of {total}",
+  "@ocrReadingPage": {
+    "description": "Progress of the text reading.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "ocrPreparing": "Getting ready…",
+  "@ocrPreparing": {
+    "description": "Progress while the reading starts."
+  },
+  "ocrStopping": "Stopping…",
+  "@ocrStopping": {
+    "description": "Shown while a cancelled reading stops."
+  },
+  "ocrKeepOpenNote": "Keep the app open while it reads. The screen stays on. Stopping saves nothing.",
+  "@ocrKeepOpenNote": {
+    "description": "Note while reading: keep the app open."
+  },
+  "ocrPageOfTotal": "Page {position} of {total}",
+  "@ocrPageOfTotal": {
+    "description": "Which page of the text is shown.",
+    "placeholders": {
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "ocrPage": "Page {number}",
+  "@ocrPage": {
+    "description": "Page label in a search result.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "ocrPreviousPage": "Previous page",
+  "@ocrPreviousPage": {
+    "description": "Button: previous page of the text."
+  },
+  "ocrNextPage": "Next page",
+  "@ocrNextPage": {
+    "description": "Button: next page of the text."
+  },
+  "ocrNoTextOnPage": "No text was found on this page.",
+  "@ocrNoTextOnPage": {
+    "description": "Shown when a page has no text."
+  },
+  "ocrFindHint": "Find in the text",
+  "@ocrFindHint": {
+    "description": "Hint of the field that finds words in the text."
+  },
+  "ocrFindClear": "Clear",
+  "@ocrFindClear": {
+    "description": "Label of the button that clears the find field."
+  },
+  "ocrFindCount": "{position} of {count}",
+  "@ocrFindCount": {
+    "description": "Position of the current match.",
+    "placeholders": {
+      "position": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ocrFindNone": "No match",
+  "@ocrFindNone": {
+    "description": "Shown when the words are not in the text."
+  },
+  "ocrFindNext": "Next match",
+  "@ocrFindNext": {
+    "description": "Button: next match."
+  },
+  "ocrFindPrevious": "Previous match",
+  "@ocrFindPrevious": {
+    "description": "Button: previous match."
+  },
+  "ocrCopyPage": "Copy this page",
+  "@ocrCopyPage": {
+    "description": "Menu item: copy the text of this page."
+  },
+  "ocrCopyAll": "Copy all text",
+  "@ocrCopyAll": {
+    "description": "Menu item: copy the text of every page."
+  },
+  "ocrCopied": "Text copied",
+  "@ocrCopied": {
+    "description": "Message after copying text."
+  },
+  "ocrShareText": "Share as a text file",
+  "@ocrShareText": {
+    "description": "Menu item: share the text as a .txt file."
+  },
+  "ocrOpenDocument": "Open document",
+  "@ocrOpenDocument": {
+    "description": "Menu item: open the document itself."
+  },
+  "ocrErrorEngine": "The text could not be read. Try again.",
+  "@ocrErrorEngine": {
+    "description": "Error: the reading failed."
+  },
+  "ocrErrorUnsupported": "This kind of document cannot be read for text.",
+  "@ocrErrorUnsupported": {
+    "description": "Error: the kind of document has no pages to read."
+  },
+  "ocrErrorPassword": "This PDF is protected by a password, so its text cannot be read.",
+  "@ocrErrorPassword": {
+    "description": "Error: the PDF has a password."
+  },
+  "ocrErrorUnreadable": "The file could not be opened.",
+  "@ocrErrorUnreadable": {
+    "description": "Error: the file could not be opened."
+  },
+  "ocrErrorFiles": "The text could not be opened.",
+  "@ocrErrorFiles": {
+    "description": "Message when the text screen cannot be opened."
+  },
+  "filesOpenTrash": "Trash",
+  "@filesOpenTrash": {
+    "description": "Tooltip of the button that opens the trash."
+  },
+  "trashTitle": "Trash",
+  "@trashTitle": {
+    "description": "Title of the trash screen."
+  },
+  "trashNote": "Deleted documents stay here for {count, plural, =1{1 day} other{{count} days}}, then they are deleted for good.",
+  "@trashNote": {
+    "description": "Note on top of the trash: how long a deleted document waits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trashEmptyTitle": "The trash is empty",
+  "@trashEmptyTitle": {
+    "description": "Title when the trash is empty."
+  },
+  "trashEmptyMessage": "Documents you delete wait here for {count, plural, =1{1 day} other{{count} days}} before they are deleted for good.",
+  "@trashEmptyMessage": {
+    "description": "Text when the trash is empty.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trashRestore": "Restore",
+  "@trashRestore": {
+    "description": "Action: bring a document back from the trash."
+  },
+  "trashDeleteForever": "Delete for good",
+  "@trashDeleteForever": {
+    "description": "Action: delete a document for good."
+  },
+  "trashEmptyAction": "Empty the trash",
+  "@trashEmptyAction": {
+    "description": "Action and button: delete everything in the trash for good."
+  },
+  "trashDeleteTitle": "Delete for good?",
+  "@trashDeleteTitle": {
+    "description": "Title of the question before deleting one document for good."
+  },
+  "trashDeleteMessage": "“{name}” and its files will be deleted for good. This cannot be undone.",
+  "@trashDeleteMessage": {
+    "description": "Text of the question before deleting one document for good.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "trashEmptyConfirmTitle": "Empty the trash?",
+  "@trashEmptyConfirmTitle": {
+    "description": "Title of the question before emptying the trash."
+  },
+  "trashEmptyConfirmMessage": "{count, plural, =1{1 document} other{{count} documents}} will be deleted for good. This cannot be undone.",
+  "@trashEmptyConfirmMessage": {
+    "description": "Text of the question before emptying the trash.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trashRestored": "{count, plural, =1{Document restored} other{{count} documents restored}}",
+  "@trashRestored": {
+    "description": "Message after bringing documents back from the trash.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trashDeleted": "{count, plural, =0{Nothing was deleted} =1{Deleted for good} other{{count} documents deleted for good}}",
+  "@trashDeleted": {
+    "description": "Message after deleting documents for good.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trashPartial": "Some documents could not be deleted. They are still in the trash.",
+  "@trashPartial": {
+    "description": "Message when some documents could not be deleted for good."
+  },
+  "trashDaysLeft": "{count, plural, =0{Deleted today} =1{1 day left} other{{count} days left}}",
+  "@trashDaysLeft": {
+    "description": "How many days a document in the trash has left.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ocrPickerTitle": "Choose a document to read",
+  "@ocrPickerTitle": {
+    "description": "Title of the list in which a document is chosen to read its text."
+  },
+  "ocrPickerEmpty": "There are no documents to read yet. Import a PDF or a picture, or scan a page.",
+  "@ocrPickerEmpty": {
+    "description": "Shown when no document of the library can be read for text."
+  },
+  "toolsGroupAssistant": "Assistant",
+  "@toolsGroupAssistant": {
+    "description": "Group of the Tools tab with the document assistant."
+  },
+  "toolsRowAssistant": "Document Assistant",
+  "@toolsRowAssistant": {
+    "description": "Row of the Tools tab that opens the document assistant."
+  },
+  "assistantTitle": "Document Assistant",
+  "@assistantTitle": {
+    "description": "Title of the document assistant screen."
+  },
+  "assistantStartTitle": "Ask about a document",
+  "@assistantStartTitle": {
+    "description": "Heading of the assistant before a document is chosen."
+  },
+  "assistantStartMessage": "Choose a PDF or a scan from your library. The assistant reads it, summarizes it, and answers your questions using only what the document says.",
+  "@assistantStartMessage": {
+    "description": "Explains what the assistant does."
+  },
+  "assistantChooseDocument": "Choose a document",
+  "@assistantChooseDocument": {
+    "description": "Button that opens the list of documents."
+  },
+  "assistantOnlineNote": "The assistant needs an internet connection. Everything else in the app works without one.",
+  "@assistantOnlineNote": {
+    "description": "Says the assistant needs the internet and nothing else does."
+  },
+  "assistantPickerTitle": "Which document?",
+  "@assistantPickerTitle": {
+    "description": "Title of the list of documents to ask about."
+  },
+  "assistantPickerEmpty": "There is no document to ask about yet. Import or scan a PDF first.",
+  "@assistantPickerEmpty": {
+    "description": "Shown when the library has nothing to ask about."
+  },
+  "assistantConsentTitle": "Send this document?",
+  "@assistantConsentTitle": {
+    "description": "Title of the question asked before a document is sent."
+  },
+  "assistantConsentMessage": "The text of “{title}” will be sent over the internet to {name}, through the server {value}, to write the summary and answer your questions. Nothing is kept there. The rest of the app stays on your phone.",
+  "@assistantConsentMessage": {
+    "description": "Says what is sent and where, before anything is sent.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "assistantSend": "Send",
+  "@assistantSend": {
+    "description": "Button that sends."
+  },
+  "assistantWritingSummary": "Writing the summary…",
+  "@assistantWritingSummary": {
+    "description": "Shown while the summary is being written."
+  },
+  "assistantSummaryTitle": "Summary",
+  "@assistantSummaryTitle": {
+    "description": "Heading of the summary card."
+  },
+  "assistantTruncated": "The document is long, so only {pages, plural, =1{its first page was} other{its first {pages} pages were}} used.",
+  "@assistantTruncated": {
+    "description": "Warns that only the first pages of a long document were used.",
+    "placeholders": {
+      "pages": {
+        "type": "int"
+      }
+    }
+  },
+  "assistantComposerHint": "Ask about the document",
+  "@assistantComposerHint": {
+    "description": "Hint of the question field."
+  },
+  "assistantThinking": "Thinking…",
+  "@assistantThinking": {
+    "description": "Shown while the answer is being written."
+  },
+  "assistantMenuNewChat": "New conversation",
+  "@assistantMenuNewChat": {
+    "description": "Menu item: start the conversation again."
+  },
+  "assistantMenuChangeDocument": "Change document",
+  "@assistantMenuChangeDocument": {
+    "description": "Menu item: choose another document."
+  },
+  "assistantMenuServer": "Server address",
+  "@assistantMenuServer": {
+    "description": "Menu item: set the address of the assistant server."
+  },
+  "assistantServerLabel": "Address of the assistant server",
+  "@assistantServerLabel": {
+    "description": "Label of the server address field."
+  },
+  "assistantServerInvalid": "Enter the secure address of the server, starting with https://.",
+  "@assistantServerInvalid": {
+    "description": "Shown when the typed server address is refused."
+  },
+  "assistantServerOk": "Connected to the assistant server.",
+  "@assistantServerOk": {
+    "description": "Status line: the service answers."
+  },
+  "assistantServerDown": "The assistant server cannot be reached. Check the internet and the server address.",
+  "@assistantServerDown": {
+    "description": "Status line: the service cannot be reached."
+  },
+  "assistantServerNoKey": "The assistant server has no {name} key yet.",
+  "@assistantServerNoKey": {
+    "description": "Status line: the service has no key.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "assistantErrorPassword": "This PDF is protected by a password, so it cannot be read here.",
+  "@assistantErrorPassword": {
+    "description": "Error: the PDF needs a password."
+  },
+  "assistantErrorUnreadable": "This document could not be opened.",
+  "@assistantErrorUnreadable": {
+    "description": "Error: the document cannot be opened."
+  },
+  "assistantErrorNoText": "No text was found in this document.",
+  "@assistantErrorNoText": {
+    "description": "Error: no text in the document."
+  },
+  "assistantErrorReading": "Reading the document failed. Try again.",
+  "@assistantErrorReading": {
+    "description": "Error: reading the pages failed."
+  },
+  "assistantErrorBadAddress": "The server address is missing or not valid. Set it from the menu.",
+  "@assistantErrorBadAddress": {
+    "description": "Error: the server address is missing or invalid."
+  },
+  "assistantErrorNoConnection": "No connection to the assistant. Check the internet and the server address, then try again.",
+  "@assistantErrorNoConnection": {
+    "description": "Error: no connection."
+  },
+  "assistantErrorTimeout": "The assistant took too long to answer. Try again.",
+  "@assistantErrorTimeout": {
+    "description": "Error: the answer took too long."
+  },
+  "assistantErrorNotConfigured": "The assistant server has no {name} key yet.",
+  "@assistantErrorNotConfigured": {
+    "description": "Error: the server has no key.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "assistantErrorBusy": "The service is busy right now. Wait a moment and try again.",
+  "@assistantErrorBusy": {
+    "description": "Error: the service is busy or over its quota."
+  },
+  "assistantErrorTooLarge": "This document is too large for the assistant.",
+  "@assistantErrorTooLarge": {
+    "description": "Error: the document is too large."
+  },
+  "assistantErrorBlocked": "The service declined to answer about this content.",
+  "@assistantErrorBlocked": {
+    "description": "Error: the service declined."
+  },
+  "assistantErrorEmpty": "The assistant returned no answer. Try again.",
+  "@assistantErrorEmpty": {
+    "description": "Error: no answer came back."
+  },
+  "assistantErrorServer": "Something went wrong at the server. Try again.",
+  "@assistantErrorServer": {
+    "description": "Error: the server failed."
+  },
+  "assistantReadyTitle": "Your document is ready",
+  "@assistantReadyTitle": {
+    "description": "Heading when the document is ready."
+  },
+  "assistantReadyHint": "Tap the robot or the button to read the summary and ask your questions.",
+  "@assistantReadyHint": {
+    "description": "Tells how to open the chat."
+  },
+  "assistantOpenChat": "Open chat",
+  "@assistantOpenChat": {
+    "description": "Button that opens the chat."
+  },
+  "assistantRobotLabel": "Assistant robot",
+  "@assistantRobotLabel": {
+    "description": "Name of the robot for a screen reader."
+  },
+  "assistantRobotHintChat": "Opens the chat",
+  "@assistantRobotHintChat": {
+    "description": "Screen reader hint: the robot opens the chat."
+  },
+  "assistantRobotHintChoose": "Chooses a document",
+  "@assistantRobotHintChoose": {
+    "description": "Screen reader hint: the robot chooses a document."
+  },
+  "assistantStatusReady": "Ready for your questions",
+  "@assistantStatusReady": {
+    "description": "Status line of the chat: waiting for a question."
+  },
+  "assistantStatusAnswering": "Answering…",
+  "@assistantStatusAnswering": {
+    "description": "Status line of the chat: the answer is coming."
+  },
+  "homeAssistantSubtitle": "Summarize a document and ask it questions",
+  "@homeAssistantSubtitle": {
+    "description": "The line of the assistant card on Home."
+  },
+  "assistantErrorUnauthorized": "The access code is missing or wrong. Enter it in Server address, from the menu.",
+  "@assistantErrorUnauthorized": {
+    "description": "Error: the access code is missing or wrong."
+  },
+  "assistantServerCodeLabel": "Access code",
+  "@assistantServerCodeLabel": {
+    "description": "Label of the access code field."
+  },
+  "assistantServerUsed": "Server: {value}",
+  "@assistantServerUsed": {
+    "description": "Says which server was tried.",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "assistantServerWaking": "The server is waking up. This can take up to a minute…",
+  "@assistantServerWaking": {
+    "description": "Shown when the service takes long to answer (a free host waking up)."
+  },
+  "assistantUploadHint": "A PDF or scanned pages from your library",
+  "@assistantUploadHint": {
+    "description": "Under the picture of the page on the first screen."
+  },
+  "assistantStepRead": "Read",
+  "@assistantStepRead": {
+    "description": "First step of the work: reading the document."
+  },
+  "assistantStepAnalyze": "Analyze",
+  "@assistantStepAnalyze": {
+    "description": "Second step of the work: the service analyzes it."
+  },
+  "assistantStepReady": "Ready",
+  "@assistantStepReady": {
+    "description": "Last step of the work: the summary is ready."
+  },
+  "assistantProblemNetwork": "Connection lost",
+  "@assistantProblemNetwork": {
+    "description": "Heading of a lost connection."
+  },
+  "assistantProblemService": "Server problem",
+  "@assistantProblemService": {
+    "description": "Heading of a problem on the service."
+  },
+  "assistantProblemAccess": "Access needed",
+  "@assistantProblemAccess": {
+    "description": "Heading when the access code is missing or wrong."
+  },
+  "assistantProblemDocument": "This document can't be used",
+  "@assistantProblemDocument": {
+    "description": "Heading when the document cannot be used."
+  },
+  "assistantActionCopy": "Copy",
+  "@assistantActionCopy": {
+    "description": "Copies a text."
+  },
+  "assistantActionCopied": "Copied",
+  "@assistantActionCopied": {
+    "description": "Shown for a moment after a text was copied."
+  },
+  "assistantTypingLabel": "The assistant is writing",
+  "@assistantTypingLabel": {
+    "description": "Read out while the assistant writes an answer."
+  },
+  "assistantEmptyTitle": "Ask anything about this document",
+  "@assistantEmptyTitle": {
+    "description": "Heading of the chat before the first question."
+  },
+  "assistantEmptyHint": "Tap an idea, or write your own question below.",
+  "@assistantEmptyHint": {
+    "description": "Under the heading of the empty chat."
+  },
+  "assistantExample1": "What are the key points?",
+  "@assistantExample1": {
+    "description": "A question to try."
+  },
+  "assistantExample2": "Are there any dates or deadlines?",
+  "@assistantExample2": {
+    "description": "A question to try."
+  },
+  "assistantExample3": "Who is mentioned in it?",
+  "@assistantExample3": {
+    "description": "A question to try."
+  },
+  "ocrViewLabel": "Text view",
+  "@ocrViewLabel": {
+    "description": "The two ways to see the text of a page: organised, or as the engine read it."
+  },
+  "ocrViewOrganised": "Organised",
+  "@ocrViewOrganised": {
+    "description": "A choice: the page with its headings, lists and tables told apart."
+  },
+  "ocrViewOriginal": "Original",
+  "@ocrViewOriginal": {
+    "description": "A choice: the text exactly as the engine read it."
+  },
+  "ocrEditPage": "Edit text",
+  "@ocrEditPage": {
+    "description": "Menu item and button: correct the text of the page by hand."
+  },
+  "ocrEditTitle": "Edit page {number}",
+  "@ocrEditTitle": {
+    "description": "Title of the screen where the text of a page is corrected.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "ocrEditHint": "The text of the page",
+  "@ocrEditHint": {
+    "description": "Label of the field with the text being corrected."
+  },
+  "ocrEditNote": "The text as the engine read it is kept: switch to Original to see it.",
+  "@ocrEditNote": {
+    "description": "Reassurance under the edit field: the original is not lost."
+  },
+  "ocrEditSaved": "Changes saved",
+  "@ocrEditSaved": {
+    "description": "Shown after the corrected text was saved."
+  },
+  "ocrEditRestored": "Organised text restored",
+  "@ocrEditRestored": {
+    "description": "Shown after the correction was removed."
+  },
+  "ocrEditReset": "Restore organised text",
+  "@ocrEditReset": {
+    "description": "Button and menu item: throw away the correction and show the organised text again."
+  },
+  "ocrReadAgainEditedTitle": "Replace your corrections?",
+  "@ocrReadAgainEditedTitle": {
+    "description": "Title of the question asked before a document with corrected pages is read again."
+  },
+  "ocrReadAgainEditedMessage": "The pages you corrected will be read again, and your corrections will be lost.",
+  "@ocrReadAgainEditedMessage": {
+    "description": "What happens when a document with corrected pages is read again."
+  },
+  "ocrEdited": "Edited by you",
+  "@ocrEdited": {
+    "description": "Small tag on a page whose text was corrected by hand."
+  },
+  "ocrShareOriginal": "Share the original text",
+  "@ocrShareOriginal": {
+    "description": "Menu item: send the text as the engine read it, as a text file."
+  },
+  "ocrNoLayoutNote": "This page was read before the organised view existed, so it is shown as plain paragraphs. Read the document again to organise it.",
+  "@ocrNoLayoutNote": {
+    "description": "A note on a page that has no layout (read before it was kept)."
+  },
+  "ocrHeaderLabel": "Page header",
+  "@ocrHeaderLabel": {
+    "description": "Name of the line at the top of a page that repeats from page to page."
+  },
+  "ocrFooterLabel": "Page footer",
+  "@ocrFooterLabel": {
+    "description": "Name of the line at the bottom of a page."
+  },
+  "ocrPageNumberLabel": "Page number",
+  "@ocrPageNumberLabel": {
+    "description": "Name of the number printed on a page."
+  },
+  "ocrTableLabel": "Table",
+  "@ocrTableLabel": {
+    "description": "Name of a table in the organised text, for a screen reader."
+  }
+}

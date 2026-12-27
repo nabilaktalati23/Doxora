@@ -1,0 +1,6 @@
+{"scenario":"r_d200_cancel_createnew","stage":"start","t_s":0.0,"rss_mb":163,"pss_mb":50,"hwm_mb":164,"stagePeakRss_mb":163,"stagePeakPss_mb":49,"stagePeakTmp_mb":0,"stagePeakOut_mb":0}
+{"scenario":"r_d200_cancel_createnew","stage":"opened","t_s":0.52,"rss_mb":389,"pss_mb":272,"hwm_mb":389,"stagePeakRss_mb":388,"stagePeakPss_mb":271,"stagePeakTmp_mb":0,"stagePeakOut_mb":0,"pages":200,"src_bytes":218607636,"encrypted":false,"src_outline_nodes":0}
+{"scenario":"r_d200_cancel_createnew","stage":"cancel requested","t_s":3.05,"rss_mb":598,"pss_mb":481,"hwm_mb":602,"stagePeakRss_mb":602,"stagePeakPss_mb":484,"stagePeakTmp_mb":29,"stagePeakOut_mb":0,"at_ms":2501}
+{"scenario":"r_d200_cancel_createnew","stage":"stopped by cancel","t_s":3.12,"rss_mb":598,"pss_mb":481,"hwm_mb":602,"stagePeakRss_mb":598,"stagePeakPss_mb":481,"stagePeakTmp_mb":0,"stagePeakOut_mb":0,"after_ms":2564,"latency_ms":63,"tmp_mb":0}
+{"scenario":"r_d200_cancel_createnew","stage":"after cancel","t_s":3.15,"rss_mb":599,"pss_mb":482,"hwm_mb":602,"stagePeakRss_mb":599,"stagePeakPss_mb":481,"stagePeakTmp_mb":0,"stagePeakOut_mb":0,"out_exists":true,"out_bytes":0,"tmp_mb":0}
+{"scenario":"r_d200_cancel_createnew","stage":"end","t_s":3.18,"rss_mb":599,"pss_mb":482,"hwm_mb":602,"stagePeakRss_mb":599,"stagePeakPss_mb":482,"stagePeakTmp_mb":0,"stagePeakOut_mb":0}

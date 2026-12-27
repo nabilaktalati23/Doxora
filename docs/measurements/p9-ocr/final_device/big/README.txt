@@ -1,0 +1,1 @@
+﻿NOTE: big/ is a FAILED run: the script did not find the Tools row, so no OCR ran; series.txt is an idle app (PSS between 147 and 239 MB) and the run ended when another app came to the front. Not a measurement of the 200-page read.

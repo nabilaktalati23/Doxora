@@ -1,0 +1,14 @@
+== out_c_rb_B_inplace.pdf
+pages src/out: 12 12  bytes 917586 -> 1296482
+output place i holds source page: ['?', 2, '?', 4, '?', 6, '?', 8, '?', 10, '?', 12]
+rotate src: [0, 90, 180, 270, 0, 0, 90, 90, 90, 90, 0, 180]  out: [0, 90, 180, 270, 0, 0, 90, 90, 90, 90, 0, 180]
+annots src: [['Link:Dest', 'Link:URI'], ['Text'], ['Widget'], [], [], [], [], [], [], [], [], []]  out: [['Link:Dest', 'Link:URI'], ['Text'], ['Widget'], [], [], [], [], [], [], [], [], []]
+catalog src: ['AcroForm', 'Lang', 'Metadata', 'Outlines', 'PageLabels']  out: ['AcroForm', 'Lang', 'Metadata', 'Outlines', 'PageLabels']
+encrypted: False False  Info src: << /Title <FEFF0042006100C50178006C00C400B1006B002000760065002000D800B900D920200  out: <</Author<FEFF0044006F0078006F007200610020005300700069006B0065>/CreationDate(D:2
+== out_c_rb_B_new.pdf
+pages src/out: 12 12  bytes 917586 -> 1295718
+output place i holds source page: ['?', 2, '?', 4, '?', 6, '?', 8, '?', 10, '?', 12]
+rotate src: [0, 90, 180, 270, 0, 0, 90, 90, 90, 90, 0, 180]  out: [0, 90, 180, 270, 0, 0, 90, 90, 90, 90, 0, 180]
+annots src: [['Link:Dest', 'Link:URI'], ['Text'], ['Widget'], [], [], [], [], [], [], [], [], []]  out: [['Link', 'Link:URI'], ['Text'], ['Widget'], [], [], [], [], [], [], [], [], []]
+catalog src: ['AcroForm', 'Lang', 'Metadata', 'Outlines', 'PageLabels']  out: []
+encrypted: False False  Info src: << /Title <FEFF0042006100C50178006C00C400B1006B002000760065002000D800B900D920200  out: <</CreationDate(D:20261213152143+03'00')/Creator(PDFium)/Producer(PDFium)>>

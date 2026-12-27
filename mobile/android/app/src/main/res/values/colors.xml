@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand colours. Source of truth: design-preview/tokens/doxora.tokens.json -->
+    <color name="doxora_petrol">#0E6B73</color>
+    <color name="doxora_marker">#F7BD2F</color>
+</resources>

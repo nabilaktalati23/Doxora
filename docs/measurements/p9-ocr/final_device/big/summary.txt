@@ -1,0 +1,2 @@
+elapsed 1367 s; peak PSS sampled 233 MB; last state: STOP: foreground is com.instagram.android, not touching the phone
+FOREGROUND-LOST

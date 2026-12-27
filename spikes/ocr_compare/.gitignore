@@ -1,0 +1,4 @@
+# Generated pictures, downloaded models and builds stay out of Git.
+_work/
+# Real pages of real documents (personal data) never enter the repository.
+_real/

@@ -1,0 +1,15 @@
+group                   base CER / WER      AUTO CER / WER   change CER
+A: Arabic clean          5.0 /  10.4       5.0 /  10.4         +0.0
+A: Arabic photo         28.9 /  39.0      21.0 /  33.9         -7.9
+A: English clean         0.0 /   0.0       0.0 /   0.0         +0.0
+A: English photo         0.0 /   0.0       0.1 /   0.7         +0.1
+A: Mixed clean           5.6 /   8.9       5.6 /   8.9         +0.0
+A: Mixed photo           6.3 /  14.0       6.3 /  14.0         +0.0
+A: Turkish clean         0.2 /   0.7       0.2 /   0.7         +0.0
+A: Turkish photo         0.3 /   2.0       0.4 /   2.2         +0.1
+   set A: 23 pages | identical to base: 16 | worse than base: 6 ['ar2_photo', 'ar3_photo', 'ar4_photo', 'en1_photo', 'tr2_photo', 'tr4_photo'] | mean time per page base 1.71 s, AUTO 1.78 s | peak RSS 356 MB
+B: Arabic b1-b3         65.9 /  76.2      31.1 /  48.1        -34.8
+B: English b1-b3        37.7 /  40.0      13.8 /  19.9        -23.9
+B: Mixed b1-b3          60.0 /  71.1      25.7 /  38.4        -34.4
+B: Turkish b1-b3        41.2 /  48.3      14.5 /  21.5        -26.8
+   set B: 36 pages | identical to base: 0 | worse than base: 12 ['ar2_b1', 'ar2_b3', 'ar3_b1', 'ar3_b3', 'en1_b1', 'en2_b1', 'mx2_b1', 'tr1_b1', 'tr2_b1', 'tr2_b3', 'tr3_b1', 'tr4_b3'] | mean time per page base 1.13 s, AUTO 1.86 s
