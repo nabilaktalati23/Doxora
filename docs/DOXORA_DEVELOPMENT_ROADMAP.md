@@ -4,19 +4,32 @@
 
 | Field | Value |
 |---|---|
-| Document version | 1.0.76 (phase structure approved 2026-12-03; budgets and thresholds marked **proposed** remain proposed) |
+| Document version | 1.0.77 (phase structure approved 2026-12-03; budgets and thresholds marked **proposed** remain proposed) |
 | Last updated | 2026-12-28 |
-| Current phase | Phase 2, Brand identity and design system implementation: in progress. P2-T1 to P2-T4 are approved by you (2026-12-04); P2-T3 was accepted when you approved the start of P2-T4. P2-T5 is implemented and verified (2026-12-04), with limits stated in its record, and waits for your approval; P2-T6 was tested and approved by you (2026-12-05); P2-T7 was reviewed on the TECNO CM5 and approved by you (2026-12-06); P2-T8 was split into four (P2-T8a to P2-T8d) by your decision of 2026-12-06; P2-T8a was reviewed on the TECNO CM5 and approved by you (2026-12-06); P2-T8b (lists) was reviewed on the TECNO CM5 and approved by you (2026-12-06); P2-T8c (snackbar with Undo, dialog, bottom sheet, progress) is implemented and verified by tests, with limits stated in its record, is installed and launched on the TECNO CM5, and waits for your testing and approval; P2-T8d (empty and error states, banner, skeleton, static scan frame) is implemented and verified by tests, with limits stated in its record, is installed and launched on the TECNO CM5, and waits for your testing and approval; P2-T9 onward are not started. Phase 1 exit gate met; P1-T2 to P1-T5 are your decision. **Work done beyond Phase 2, at your direction, and waiting for your review:** the Home screen and the app shell (Phase 3: P3-T2, P3-T3 and a first Files and Tools shell), and the local data foundation, the import of 18 formats and the Files tab (Phase 5), built before the Phase 4 spikes. None of it is approved yet. |
-| Current task | **P8-T3, the in-app PDF viewer: done and approved by you on 2026-12-10, after the verification on the TECNO CM5 and the SHA-256 check.** **P8-T4, merge: done and approved by you on 2026-12-11, after the tests on the TECNO CM5 (2026-12-10); the results, the measured memory limits and what was not tested are in its verification record and in ADR 0011. P8-T5, split: done and approved by you on 2026-12-12, after your tests on the TECNO CM5 (ADR 0012, D-44). P8-T6, rotate pages: done on 2026-12-12 (D-45, ADR 0013): 2,113 tests pass, analyze clean, tested on the TECNO CM5 (12, 200 and 262 pages, cancel, Undo, protected, signed, damaged, SHA-256 of the originals; record in `docs/measurements/p8-t6/device/README.md`), and the result opened correctly in an independent PDF viewer in your own test; the bookmarks, links and comments of the result were not read on the phone, and you accepted that as not blocking. P8-T6b, reorder pages: completed on 2026-12-13 after your tests on the TECNO CM5 (its limits are in the P8-T6b row and in `docs/measurements/p8-t6b/device/README.md`). P8-T7, extract and delete pages: completed on 2026-12-13 after your tests on the TECNO CM5 (limits, memory included, in its row and in `docs/measurements/p8-t7/device/README.md`). P8-T8, compress: completed on 2026-12-13 after your approval of the spike and the tests on the TECNO CM5 (limits, memory included, in its row and in `docs/measurements/p8-t8/device/README.md`). Phase 8 is closed for the 1.0 scope (2026-12-13): P8-T10 and P8-T11 completed and accepted; P8-T9, T13 and T14 deferred to after 1.0 and P8-T12 to the final test. Next in the roadmap: Phase 9, text recognition, waiting for your approval; nothing of it is started.** The dependency gate of 2026-12-09 failed on one point (the tests could not run on this PC) and was resolved by your approval of Option A (ADR 0010: `pdfrx` 3.2.0 with a vendored `pdfium_dart` whose build hook skips every target but Android). The verification record is below, with what was not tested. **Accessibility testing with TalkBack is DEFERRED to Phase 11 (P11-T6, the accessibility audit), by your decision of 2026-12-10 (D-43; it is not recorded as failed).** P8-AC6 for a PDF exported by Doxora stays PENDING. Sequence: **P8-T4, then P7-T6 to P7-T8** unless you order otherwise. Also waiting for your review: Phase A, Phase B, P6-T0, the Files tab (P5), the Home screen and the app shell. P2-T8c, P2-T8d and P2-T5 still wait for your approval. |
-| Next task | **University hand-in (2026-12-28): confirm one saved scan with the final build, push the local commit of 2026-12-28 to GitHub after your approval, and keep secrets out of the package; see the device test record of 2026-12-28 in Phase 9.** Older entry: **Your test and approval of P8-T6 (rotate pages)**; P7-T6, P7-T7 and P7-T8 stay where they are unless you order otherwise. Planned later, with real measurements: High and Standard compared on the TECNO CM5 (P8-AC20). Still open: **D-18** (the backup policy), the record for D-17, the start-up clean-up of orphan files (P5-T2; it should also remove a leftover `*.pdf.tmp`), Home recents from the library, the PDF library for merge, split and viewing (**D-15: decided, `pdfrx` 3.2.0 with `pdfrx_engine` 0.10.0 and a vendored `pdfium_dart`, see ADR 0010**), the gallery import that replace-from-gallery needs (P6-T7), the trash policy for deleted pages (D-19), the OCR measure of the filters (P7-T9), and real photos to settle the accuracy of the finder. |
+| Current phase | **Version 1.0.0 is built, tested in part on one phone, and prepared for the university hand-in.** Phase 0 is complete, Phase 5 is built, and Phase 8 is closed for the scope of 1.0. Phases 1 to 4, 6, 7, 9 and 10 are built in part; Phase 11 (store release) has not started. The state of each phase is in the executive summary |
+| Current task | None in development. The last work was the device test of the final build and the publication of the source on GitHub (both 2026-12-28, records in Phase 9) |
+| Next task | Confirm one scan that is saved with the final build and found again in Files. After that, by your decision: the open problems of the device test, then Phases 10 and 11 |
 | Reference device | TECNO CM5 (retail name CAMON 40), Android 16 (API 36), arm64-v8a, about 7.5 GiB RAM, 4 KB memory pages. Verified over `adb` and `flutter devices` on 2026-12-04. |
-| Released versions | None |
+| Source code | Private GitHub repository `Doxora`, branch `main`. Commit `eb8923a518fa1c76738a8e78bdd1927b6c129db0` (2026-12-28) holds the whole project: app, server, tests, decision records and measurements |
+| Released versions | None in a store. The final APK of 1.0.0 (2026-12-27) has SHA-256 `5f9ee92d4807f1e65d6e5ec7c1d37f2174193b754eb9d3c3a338a47f36a3adbe` |
 
 ## Executive summary
 
-**Vision.** Doxora is a smart document and PDF assistant for Android. It scans paper, straightens and cleans it, turns it into PDFs and searchable text in **Arabic, Turkish and English**, and keeps everything organised. All of it runs on the phone, with no account, and nothing leaves the device without an explicit yes.
+**Vision.** Doxora is a smart document and PDF assistant for Android. It scans paper, straightens and cleans it, turns it into PDFs and searchable text in **Arabic, Turkish and English**, and keeps everything organised. All of it runs on the phone, with no account, and nothing leaves the device without an explicit yes. *(Since December 2026 one function is online by its nature: the Document Assistant.)*
 
-**Where the project stands.** The Flutter starter app, an empty FastAPI skeleton and the approved design assets (brand, motion, tokens, six screen previews) exist. **No product feature is implemented yet.** The identity (Petrol and Amber, Readex Pro, the scan-lock animation) is approved and verified for contrast in light and dark.
+**Where the project stands (28 December 2026).** Version 1.0.0 exists as a release APK for 64-bit ARM Android phones. It was tested on one phone, the TECNO CM5. It is not published in a store, and it is signed with a debug key.
+
+| Area | State |
+|---|---|
+| Scanner | Built: live edge detection, automatic and manual capture, several pages, crop, filters, page management, export as PDF or images. **A scan saved with the final build is not confirmed** |
+| PDF tools | Built and checked page by page on the phone: view, merge, split, rotate, reorder, extract or delete pages, compress |
+| Text recognition | Built and measured in Arabic, Turkish and English, on the phone. Clear modern print reads well; older Arabic print, tables and some numbers do not |
+| Library | Built: import, search by name and by recognised text, sort, filter by type, rename, share, trash with restore |
+| Document Assistant | Built: summary and answers through a small server and Google Gemini, after the person agrees. Tested live on the phone |
+| Interface | English, Turkish and Arabic (right to left), light and dark |
+| Not built | Searchable PDF, PDF to images, pictures from the gallery into a scan or a PDF, undo and redo, onboarding, folders or tags, "Open with Doxora", language packs, a store release |
+
+**How far it was tested.** 2,675 automated tests for the app and 37 for the server; character errors measured on 22 real printed pages on the computer and on further pages on the phone; one device test of the final build. **Not tested:** recognition on photographs taken with the phone, use without a connection, screen readers, a second phone, and most scanner functions with the final build. Section 6.0 has the details.
 
 **Release scope**
 
@@ -27,26 +40,28 @@
 | 1.1, optional | Stateless FastAPI service for higher-accuracy online OCR, used only with consent for each request and **off by default** | 12 |
 | 1.x, deferred | Extraction of dates and amounts, classification, tables, summarisation; separate approval required | 13 |
 
+*This table is the plan of 2026-12-03, kept as written. The delivered 1.0.0 differs from it: it is not on Google Play; it has the `INTERNET` permission, used only by the Document Assistant; summarisation, planned for 1.x, is in it; and searchable PDF, "Open with Doxora", storage management and the onboarding are not.*
+
 Not planned: accounts, advertising, analytics SDKs, automatic uploads. Open product decisions (folders or tags, password-protected PDFs, app lock, business model) are listed in section 13.
 
 **Phases**
 
-| # | Phase | Outcome |
-|---|---|---|
-| 0 | Project safety and baseline | Git history, verified fresh-clone build |
-| 1 | Flutter foundation and localization | English, Turkish, Arabic with correct RTL; language switch in Settings |
-| 2 | Brand identity and design system | Tokens, fonts, themes and core components in Flutter |
-| 3 | App shell, settings and Home | Branded, accessible navigation, Home and the first-launch onboarding foundation |
-| 4 | Technical spikes | Measured decisions for camera and detection, OCR, PDF and search |
-| 5 | Local data foundation | Documents persist on the device; Files list |
-| 6 | Smart scanner | Capture, live detection, multi-page, signature animation |
-| 7 | Image processing | Perspective, crop, filters; non-destructive edits |
-| 8 | PDF engine and tools | **MVP**: scan to PDF to library to share |
-| 9 | On-device OCR and search | Three-language OCR, search inside documents, searchable PDF |
-| 10 | Document manager completion | Feature-complete library; beta |
-| 11 | Hardening and release | Security, accessibility, store listing, **v1.0 on Google Play** |
-| 12 | Optional backend and online OCR | Consented online OCR (1.1) |
-| 13 | Advanced intelligence | Deferred past 1.0 |
+| # | Phase | Planned outcome | State on 2026-12-28 |
+|---|---|---|---|
+| 0 | Project safety and baseline | Git history, verified fresh-clone build | Complete (2026-12-04) |
+| 1 | Flutter foundation and localization | English, Turkish, Arabic with correct RTL; language switch in Settings | Built in part. Three languages and right to left are in use; per-app language and a native-speaker review are not done |
+| 2 | Brand identity and design system | Tokens, fonts, themes and core components in Flutter | Built in part. Tokens, fonts, themes, icons, components and motion are in use; golden tests are not written |
+| 3 | App shell, settings and Home | Branded, accessible navigation, Home and the first-launch onboarding foundation | Built in part. Navigation, Home, Files, Tools and Settings are in use; no onboarding, licences or privacy page |
+| 4 | Technical spikes | Measured decisions for camera and detection, OCR, PDF and search | Done in part. Camera, page detection, PDF and OCR were measured; search and the device matrix were not |
+| 5 | Local data foundation | Documents persist on the device; Files list | Built and in use |
+| 6 | Smart scanner | Capture, live detection, multi-page, signature animation | Built in part. Not built: signature animation, gallery import, session recovery |
+| 7 | Image processing | Perspective, crop, filters; non-destructive edits | Built in part. Not built: before and after, undo and redo. The memory target is not met |
+| 8 | PDF engine and tools | **MVP**: scan to PDF to library to share | Closed for 1.0 (2026-12-13). PDF to images deferred |
+| 9 | On-device OCR and search | Three-language OCR, search inside documents, searchable PDF | Built in part, measured and tested on the phone. Not built: searchable PDF, language packs, low-confidence marks |
+| 10 | Document manager completion | Feature-complete library; beta | Built in part: search, sort, type filter, multi-select, trash |
+| 11 | Hardening and release | Security, accessibility, store listing, **v1.0 on Google Play** | Not started |
+| 12 | Optional backend and online OCR | Consented online OCR (1.1) | Online OCR not started. A server was built for the Document Assistant instead |
+| 13 | Advanced intelligence | Deferred past 1.0 | Deferred, except summarisation, built early as the Document Assistant |
 
 **How we work.** One small task at a time: I propose it, list the files that will change and why, you approve, I implement only that, test and report, and we update this roadmap. No phase starts without approval. Detail is in sections 9 to 11; the open decisions are in section 13.
 
@@ -57,6 +72,9 @@ Not planned: accounts, advertising, analytics SDKs, automatic uploads. Open prod
 | Status | Meaning |
 |---|---|
 | IMPLEMENTED | Exists in product code (`mobile/` or `backend/`), its phase acceptance criteria are met, and the work has been reviewed and approved. |
+| BUILT | In the product code with automated tests, and part of version 1.0.0. Something is still open: an acceptance criterion of its phase, a device test, or a recorded approval. *(Added 2026-12-28.)* |
+| BUILT IN PART | Some of it is BUILT; the entry says what is missing. *(Added 2026-12-28.)* |
+| NOT BUILT | Planned for this version or an earlier one, and no product code exists. *(Added 2026-12-28.)* |
 | DESIGNED | Specified in `design-preview/` (screens, tokens, motion). No product code exists. |
 | PLANNED | Described in this roadmap only. |
 | DEFERRED | Deliberately postponed past the first production release. |
@@ -69,6 +87,8 @@ Not planned: accounts, advertising, analytics SDKs, automatic uploads. Open prod
 3. Numbers marked **proposed** are budgets to be calibrated on the reference device during Phase 4 and revised through a decision record, not promises.
 4. When a decision is made, it moves from section 13 into a decision record in `docs/decisions/` and the register entry is marked DECIDED with a link.
 5. Dates are deliberately absent from the phases. Effort is given in relative sizes (S, M, L, XL). Calendar dates will be added after Phases 1 to 3 have shown the real working pace.
+
+**Reading the records.** A verification record states what was true on its date and is not rewritten later. For example, "nothing is committed" was true until 2026-12-28, when commit `eb8923a` saved all of that work. In the records, "you" is the project owner and "I" is the development assistant (Claude Code, section 9.7).
 
 ## 2. Vision and purpose
 
@@ -107,8 +127,8 @@ The user population includes owners of mid-range Android phones, so performance 
 
 ## 4. Product principles
 
-1. **Offline-first.** Every v1.0 feature works with no network. Version 1.0 is intended to ship without the `INTERNET` permission, which makes the privacy claim verifiable by anyone who inspects the app.
-2. **Privacy-first.** No accounts, no analytics, no advertising identifiers, no third-party SDKs that phone home. Documents live in app-private storage. Nothing is uploaded automatically. Any online processing (Phase 12) needs explicit, per-request consent and states what is sent and where.
+1. **Offline-first.** Every v1.0 feature works with no network. Version 1.0 is intended to ship without the `INTERNET` permission, which makes the privacy claim verifiable by anyone who inspects the app. **Changed in December 2026:** version 1.0.0 has the `INTERNET` permission, for the Document Assistant only. The other functions are built to work without a connection, but this was not tested on the phone.
+2. **Privacy-first.** No accounts, no analytics, no advertising identifiers, no third-party SDKs that phone home. Documents live in app-private storage. Nothing is uploaded automatically. Any online processing (Phase 12) needs explicit, per-request consent and states what is sent and where. **As built in 1.0.0:** before the text of a document goes to the Document Assistant, the app asks and names what is sent and to which server.
 3. **Three languages, equally.** English, Turkish and Arabic are designed together. Interface language and OCR language are independent. The brand name is **Doxora** in every language.
 4. **Few taps.** A single-page scan to saved PDF takes four taps. Defaults carry the work.
 5. **Non-destructive.** Original photos are never modified. Crop, filter and rotation are parameters applied on export.
@@ -119,7 +139,7 @@ The user population includes owners of mid-range Android phones, so performance 
 
 ## 5. Feature inventory
 
-Status at the time of writing: **no product feature is implemented.** The "Design" column shows what has been designed in `design-preview/`. The "Release" column is the planned first release containing the feature.
+The "Implementation" column shows the state of version 1.0.0 on **2026-12-28**, in the words of section 1; until document version 1.0.76 it said PLANNED for every feature except B10. "Approved" means that your approval is recorded in the task. The "Design" column shows what has been designed in `design-preview/`. The "Release" column is the planned first release containing the feature.
 
 Releases: **MVP** = internal alpha (end of Phase 8); **1.0** = first production release (Phase 11); **1.1** = optional online processing (Phase 12); **1.x** = later (Phase 13).
 
@@ -127,90 +147,90 @@ Releases: **MVP** = internal alpha (end of Phase 8); **1.0** = first production 
 
 | ID | Feature | Release | Design | Implementation |
 |---|---|---|---|---|
-| A1 | Camera capture with a custom interface | MVP | DESIGNED | PLANNED |
-| A2 | Live document edge and four-corner detection | MVP | DESIGNED | PLANNED |
-| A3 | Auto-capture when the page is stable | MVP | DESIGNED | PLANNED |
-| A4 | Multi-page scanning session | MVP | DESIGNED | PLANNED |
-| A5 | Import photos from the gallery | MVP | Not designed | PLANNED |
-| A6 | Perspective correction | MVP | DESIGNED | PLANNED |
-| A7 | Crop editor with draggable corners and loupe | MVP | DESIGNED | PLANNED |
-| A8 | Enhancement filters (Original, Color, Grayscale, Black and white; decision D-36) | MVP | DESIGNED | PLANNED |
-| A9 | Shadow removal, brightness, contrast | MVP | DESIGNED | PLANNED |
-| A10 | Rotate pages | MVP | DESIGNED | PLANNED |
-| A11 | Reorder, delete and add pages | MVP | DESIGNED | PLANNED |
-| A12 | Signature scan-frame animation and haptics | MVP | DESIGNED (motion board) | PLANNED |
-| A13 | **Magic Color** filter: colour kept, paper evened and whitened, ink contrast raised (requirement E9; **optional and never on by itself**, decision D-36) | MVP | Not designed | PLANNED |
-| A14 | **Sharpness** control next to brightness and contrast (E9; not in the approved design, so it needs the designer's approval first) | MVP | Not designed | PLANNED |
-| A15 | **Reset** the crop, and reset every adjustment, back to the original capture, which is never changed (E9) | MVP | Not designed | PLANNED |
-| A16 | **Replace** a page of a scan: recapture it or take another picture from the gallery (E9) | MVP | Not designed | PLANNED |
-| A17 | **Add pages to an existing scan** later, not only during the session that made it (E9) | MVP | Not designed | PLANNED |
-| A18 | **Choose the pages to include**, and preview the whole document, before saving (E9) | MVP | Partly designed (review screen) | PLANNED |
-| A19 | **Export single pages of a scan as images** at full quality, besides the PDF (E9) | MVP | Not designed | PLANNED |
+| A1 | Camera capture with a custom interface | MVP | DESIGNED | BUILT (P6-T1, P6-T2) |
+| A2 | Live document edge and four-corner detection | MVP | DESIGNED | BUILT, approved 2026-12-08 (P6-T3) |
+| A3 | Auto-capture when the page is stable | MVP | DESIGNED | BUILT, approved 2026-12-08 (P6-T4) |
+| A4 | Multi-page scanning session | MVP | DESIGNED | BUILT, approved 2026-12-08 (P6-T5) |
+| A5 | Import photos from the gallery | MVP | Not designed | NOT BUILT for a scan (P6-T7). Pictures can be imported as documents of the library (P5-T5) |
+| A6 | Perspective correction | MVP | DESIGNED | BUILT (P7-T1) |
+| A7 | Crop editor with draggable corners and loupe | MVP | DESIGNED | BUILT, approved 2026-12-08 (P7-T2) |
+| A8 | Enhancement filters (Original, Color, Grayscale, Black and white; decision D-36) | MVP | DESIGNED | BUILT, approved 2026-12-08 (P7-T3); the Color filter is called Auto in the app |
+| A9 | Shadow removal, brightness, contrast | MVP | DESIGNED | BUILT, approved 2026-12-08 (P7-T3) |
+| A10 | Rotate pages | MVP | DESIGNED | BUILT, approved 2026-12-08 (P7-T2, P7-T5) |
+| A11 | Reorder, delete and add pages | MVP | DESIGNED | BUILT, approved 2026-12-08 (P7-T5) |
+| A12 | Signature scan-frame animation and haptics | MVP | DESIGNED (motion board) | NOT BUILT as designed (P6-T6); the shutter shows the ring of auto-capture |
+| A13 | **Magic Color** filter: colour kept, paper evened and whitened, ink contrast raised (requirement E9; **optional and never on by itself**, decision D-36) | MVP | Not designed | BUILT, approved 2026-12-08 (P7-T3) |
+| A14 | **Sharpness** control next to brightness and contrast (E9; not in the approved design, so it needs the designer's approval first) | MVP | Not designed | BUILT, approved 2026-12-08 (P7-T3) |
+| A15 | **Reset** the crop, and reset every adjustment, back to the original capture, which is never changed (E9) | MVP | Not designed | BUILT, approved 2026-12-08 (P7-T2, P7-T3) |
+| A16 | **Replace** a page of a scan: recapture it or take another picture from the gallery (E9) | MVP | Not designed | BUILT IN PART: a page can be taken again (P7-T5); a picture from the gallery cannot replace it |
+| A17 | **Add pages to an existing scan** later, not only during the session that made it (E9) | MVP | Not designed | BUILT, approved 2026-12-08 (P7-T5) |
+| A18 | **Choose the pages to include**, and preview the whole document, before saving (E9) | MVP | Partly designed (review screen) | BUILT IN PART: pages are chosen and previewed for each export (P8-T2); the choice is not kept with the scan (P7-T8) |
+| A19 | **Export single pages of a scan as images** at full quality, besides the PDF (E9) | MVP | Not designed | BUILT, approved 2026-12-09 (P8-T2) |
 
 ### B. PDF tools
 
 | ID | Feature | Release | Design | Implementation |
 |---|---|---|---|---|
-| B1 | Images to PDF, save and share | MVP | DESIGNED | PLANNED |
-| B2 | Merge PDFs | MVP | DESIGNED | PLANNED |
-| B3 | Split PDF | MVP | Not designed | PLANNED |
-| B4 | Compress PDF | MVP | DESIGNED | PLANNED |
-| B5 | Rotate and reorder pages | MVP | Not designed | PLANNED |
-| B6 | Extract or delete pages | MVP | Not designed | PLANNED |
+| B1 | Images to PDF, save and share | MVP | DESIGNED | BUILT IN PART: the pages of a scan (P8-T1, P8-T2, approved); pictures from the gallery are not turned into a PDF |
+| B2 | Merge PDFs | MVP | DESIGNED | BUILT, approved 2026-12-11 (P8-T4) |
+| B3 | Split PDF | MVP | Not designed | BUILT, approved 2026-12-12 (P8-T5) |
+| B4 | Compress PDF | MVP | DESIGNED | BUILT, tested on the phone 2026-12-13 (P8-T8) |
+| B5 | Rotate and reorder pages | MVP | Not designed | BUILT, tested on the phone 2026-12-12 and 2026-12-13 (P8-T6, P8-T6b) |
+| B6 | Extract or delete pages | MVP | Not designed | BUILT, accepted 2026-12-13 (P8-T7) |
 | B7 | PDF to images | Post 1.0 *(deferred by you on 2026-12-13)* | Not designed | DEFERRED |
-| B8 | Import and preview PDFs | MVP | Not designed | PLANNED |
-| B9 | Searchable PDF (invisible text layer from OCR) | 1.0 | DESIGNED (entry point) | PLANNED |
+| B8 | Import and preview PDFs | MVP | Not designed | BUILT, approved 2026-12-10 (P8-T3) |
+| B9 | Searchable PDF (invisible text layer from OCR) | 1.0 | DESIGNED (entry point) | NOT BUILT (P9-T9) |
 | B10 | Password-protected PDFs | DECIDED 2026-12-13 (D-20) | Policy per tool, see P8-T11 | IMPLEMENTED (viewer, merge, split, rotate; the other three refuse) |
 
 ### C. OCR
 
 | ID | Feature | Release | Design | Implementation |
 |---|---|---|---|---|
-| C1 | On-device text recognition for Arabic, Turkish and English | 1.0 | DESIGNED | PLANNED |
-| C2 | View recognised text with per-paragraph direction | 1.0 | DESIGNED | PLANNED |
-| C3 | Copy and export as text file | 1.0 | DESIGNED | PLANNED |
-| C4 | Find within recognised text | 1.0 | DESIGNED | PLANNED |
-| C5 | OCR language chosen independently of interface language | 1.0 | DESIGNED | PLANNED |
-| C6 | Low-confidence word marking and correction | 1.0 | DESIGNED | PLANNED |
-| C7 | Language pack management | 1.0 | Not designed | PLANNED |
+| C1 | On-device text recognition for Arabic, Turkish and English | 1.0 | DESIGNED | BUILT (P9-T1); Arabic is a labelled beta |
+| C2 | View recognised text with per-paragraph direction | 1.0 | DESIGNED | BUILT (P9-T4) |
+| C3 | Copy and export as text file | 1.0 | DESIGNED | BUILT (P9-T5) |
+| C4 | Find within recognised text | 1.0 | DESIGNED | BUILT (P9-T8) |
+| C5 | OCR language chosen independently of interface language | 1.0 | DESIGNED | BUILT (P9-T4) |
+| C6 | Low-confidence word marking and correction | 1.0 | DESIGNED | BUILT IN PART: correction by hand (P9B); no marks on uncertain words |
+| C7 | Language pack management | 1.0 | Not designed | NOT BUILT; the three languages are inside the app |
 
 ### D. Document manager
 
 | ID | Feature | Release | Design | Implementation |
 |---|---|---|---|---|
-| D1 | Browse recent and all documents (list and grid) | MVP | DESIGNED | PLANNED |
-| D2 | Search by name | 1.0 | DESIGNED | PLANNED |
-| D3 | Search inside document text | 1.0 | DESIGNED | PLANNED |
-| D4 | Filter by type, date and source; sort | 1.0 | DESIGNED | PLANNED |
-| D5 | Rename and delete with undo; trash | MVP (basic), 1.0 (trash) | DESIGNED | PLANNED |
-| D6 | Organise (folders or tags) | OPEN (decision D-19) | Not designed | PLANNED |
-| D7 | Document details | 1.0 | Not designed | PLANNED |
-| D8 | Share as PDF, images or text | MVP | DESIGNED | PLANNED |
-| D9 | "Open with Doxora" for PDFs and images from other apps | 1.0 | Not designed | PLANNED |
-| D10 | Storage usage and cleanup | 1.0 | Not designed | PLANNED |
-| D11 | Multi-select actions (merge, share, delete) | 1.0 | DESIGNED | PLANNED |
+| D1 | Browse recent and all documents (list and grid) | MVP | DESIGNED | BUILT (P5-T6) |
+| D2 | Search by name | 1.0 | DESIGNED | BUILT (P5-T6) |
+| D3 | Search inside document text | 1.0 | DESIGNED | BUILT (P9-T7, P9-T8) |
+| D4 | Filter by type, date and source; sort | 1.0 | DESIGNED | BUILT IN PART: by type, and six orders; not by date or source |
+| D5 | Rename and delete with undo; trash | MVP (basic), 1.0 (trash) | DESIGNED | BUILT (P5-T6, P10-T4) |
+| D6 | Organise (folders or tags) | OPEN (decision D-19) | Not designed | NOT BUILT |
+| D7 | Document details | 1.0 | Not designed | NOT BUILT |
+| D8 | Share as PDF, images or text | MVP | DESIGNED | BUILT IN PART: a document as its file, a scan as PDF or images (P8-T2), recognised text as a text file (P9-T5) |
+| D9 | "Open with Doxora" for PDFs and images from other apps | 1.0 | Not designed | NOT BUILT |
+| D10 | Storage usage and cleanup | 1.0 | Not designed | NOT BUILT |
+| D11 | Multi-select actions (merge, share, delete) | 1.0 | DESIGNED | BUILT (P5-T6, P8-T4) |
 
 ### E. Platform and experience
 
 | ID | Feature | Release | Design | Implementation |
 |---|---|---|---|---|
-| E1 | Interface languages English, Türkçe, العربية: device language on the first launch, change in Settings, instant switch, persistence | MVP | Specified | PLANNED (Task P1-T1) |
-| E2 | Correct right-to-left layout and mixed-script text | MVP | DESIGNED | PLANNED |
-| E3 | Light, dark and system themes from the approved tokens | MVP | DESIGNED | PLANNED |
-| E4 | Reduced-motion support | MVP | DESIGNED | PLANNED |
-| E5 | Android per-app language setting | 1.0 | Not designed | PLANNED |
-| E6 | Settings, privacy statement, open-source licences | MVP | Not designed | PLANNED |
-| E7 | Tablet and foldable layouts (navigation rail) | 1.0 | Specified | PLANNED |
-| E8 | **First-launch animated onboarding** (approved requirement, 2026-12-04): shown automatically once after install; an animated identity intro plus five feature scenes (Smart Scanner, Image Enhancement, PDF Tools, OCR, Document Library); Skip and Get Started; completion stored locally; replayable from Settings; English, Turkish, Arabic and right-to-left; **no language chooser at launch** | MVP (foundation), 1.0 (all five scenes) | Not designed (storyboard task P3-T0) | PLANNED (placement proposed, D-31) |
-| E9 | **A complete scanning workflow of the class of CamScanner** (approved requirement, 2026-12-07): smart camera capture, a crop and geometry editor, image enhancement that keeps the original, a multi-page editor, and export to one PDF or to page images saved into the Files system. Built across Phases 6, 7 and 8, each capability in its own task, in five separate modules (section 8.3.1). The map is section 10.4. | MVP | Partly designed | PLANNED |
+| E1 | Interface languages English, Türkçe, العربية: device language on the first launch, change in Settings, instant switch, persistence | MVP | Specified | IMPLEMENTED, approved 2026-12-04 (P1-T1) |
+| E2 | Correct right-to-left layout and mixed-script text | MVP | DESIGNED | BUILT: right-to-left screens in Arabic; no helper for mixed text (P1-T3) |
+| E3 | Light, dark and system themes from the approved tokens | MVP | DESIGNED | BUILT (P2-T5) |
+| E4 | Reduced-motion support | MVP | DESIGNED | BUILT (P2-T6, record [0016](decisions/0016-motion-system.md)); tests only |
+| E5 | Android per-app language setting | 1.0 | Not designed | NOT BUILT |
+| E6 | Settings, privacy statement, open-source licences | MVP | Not designed | BUILT IN PART: language and theme; no privacy statement and no licence page |
+| E7 | Tablet and foldable layouts (navigation rail) | 1.0 | Specified | BUILT IN PART: a navigation rail from 600 dp, by tests; not seen on a tablet |
+| E8 | **First-launch animated onboarding** (approved requirement, 2026-12-04): shown automatically once after install; an animated identity intro plus five feature scenes (Smart Scanner, Image Enhancement, PDF Tools, OCR, Document Library); Skip and Get Started; completion stored locally; replayable from Settings; English, Turkish, Arabic and right-to-left; **no language chooser at launch** | MVP (foundation), 1.0 (all five scenes) | Not designed (storyboard task P3-T0) | NOT BUILT; the feature scenes are deferred to after 1.0 (2026-12-13) |
+| E9 | **A complete scanning workflow of the class of CamScanner** (approved requirement, 2026-12-07): smart camera capture, a crop and geometry editor, image enhancement that keeps the original, a multi-page editor, and export to one PDF or to page images saved into the Files system. Built across Phases 6, 7 and 8, each capability in its own task, in five separate modules (section 8.3.1). The map is section 10.4. | MVP | Partly designed | BUILT IN PART; the map in section 10.4 shows the tasks, and section 11 their state |
 
 ### F. Optional backend
 
 | ID | Feature | Release | Design | Implementation |
 |---|---|---|---|---|
-| F1 | FastAPI service, stateless, no document storage | 1.1 | Not designed | PLANNED (skeleton directories only) |
-| F2 | Online OCR with per-request consent | 1.1 (earlier if gate G-OCR fails) | Consent UX not designed | PLANNED |
-| F3 | Capabilities endpoint and client negotiation | 1.1 | n/a | PLANNED |
+| F1 | FastAPI service, stateless, no document storage | 1.1 | Not designed | BUILT IN PART: a stateless service for the Document Assistant (record in Phase 12); no OCR on the server |
+| F2 | Online OCR with per-request consent | 1.1 (earlier if gate G-OCR fails) | Consent UX not designed | NOT BUILT |
+| F3 | Capabilities endpoint and client negotiation | 1.1 | n/a | NOT BUILT |
 
 ### G. Advanced document intelligence
 
@@ -218,14 +238,40 @@ Releases: **MVP** = internal alpha (end of Phase 8); **1.0** = first production 
 |---|---|---|---|---|
 | G1 | Dates, amounts and names extraction | 1.x | Not designed | DEFERRED |
 | G2 | Document classification | 1.x | Not designed | DEFERRED |
-| G3 | Table extraction | 1.x | Not designed | DEFERRED |
-| G4 | Summarisation | 1.x | Not designed | DEFERRED |
+| G3 | Table extraction | 1.x | Not designed | DEFERRED. Text recognition rebuilds simple tables (P9B); on real pages 1 of 8 |
+| G4 | Summarisation | 1.x | Not designed | BUILT early, online, as the Document Assistant (record in Phase 12) |
+| G5 | Questions answered from one document, with page numbers *(added 2026-12-28; built with the Document Assistant)* | 1.0.0 | Not designed in `design-preview/` | BUILT, online (record in Phase 12) |
 
 ## 6. Current project state
 
-Verified from the repository, the toolchain and the connected environment on **2026-12-03**. Nothing in this section is assumed.
+Section 6.0 describes version 1.0.0. Sections 6.1 to 6.3 are the starting point, verified from the repository, the toolchain and the connected environment on **2026-12-03**, and are kept as they were written.
 
-### 6.1 What exists
+### 6.0 Version 1.0.0 on 2026-12-28
+
+| Area | Fact | Evidence |
+|---|---|---|
+| App | 277 Dart files in `mobile/lib`, in the features scanner, editor, documents, PDF viewer, PDF tools, OCR, assistant, export, home and settings | Commit `eb8923a` |
+| Data on the phone | SQLite through Drift, schema version 4, with a stored schema of every version | `mobile/drift_schemas/` |
+| Server | FastAPI service with three routes (health, summary, question), hosted on Render | `backend/`, `render.yaml` |
+| Automated tests | App: 2,675. All passed on 2026-12-27. On 2026-12-28, from a clean copy of the source, 2,674 passed and one failed because of its own timing (record in Phase 9). Server: 37 passed | Records in Phase 9 |
+| Static checks | `flutter analyze` without issues, `dart format` without changes (2026-12-28). `ruff` was not run | Record in Phase 9 |
+| Final APK | `Doxora-1.0.0.apk`, 69,097,558 bytes, SHA-256 `5f9ee92d…36a3adbe`; package `com.doxora.app`; Android 7.0 (API 24) or newer, arm64 only; permissions `CAMERA` and `INTERNET`; debug signature | Checksum file in `delivery/` |
+| Repository | Private GitHub repository, `main`. Commit `eb8923a` holds 2,158 files | Pushed and compared on 2026-12-28 |
+
+**What was tested, and what was not**
+
+| Area | Tested | Not tested |
+|---|---|---|
+| Final build on the TECNO CM5 | Installation over an earlier version with 83 documents kept; start; Turkish and Arabic interface; recognition in three languages; seven PDF functions; the assistant with a summary and two questions | The English interface; any other phone |
+| Scanner | During development, by hand on the phone (2026-12-08): automatic capture, several pages, crop, filters, page management. With the final build: the camera opens | **With the final build, a saved scan is not confirmed**: it was reported, and it was not found in the library. The other functions were not repeated |
+| Text recognition | 22 real printed pages and generated pages, measured against a checked transcription | Photographs taken with the phone's camera; handwriting |
+| Connection | The assistant online, and a refused access code | Use of the app without a connection; time-outs and a sleeping server on the phone |
+| Accessibility | Text at twice the size and small screens, by automated tests | TalkBack; large text on the phone |
+| Sharing | The system share sheet opens with the right file | A file received by another app |
+
+Known problems of the final build are listed in `docs/measurements/final-device-2026-12-28/README.md`, section 6.
+
+### 6.1 What existed at the start (2026-12-03)
 
 | Area | Fact | Evidence |
 |---|---|---|
@@ -253,7 +299,7 @@ Verified from the repository, the toolchain and the connected environment on **2
 | Reference device | TECNO CM5 (retail name CAMON 40), Android 16 (API 36), arm64-v8a, about 7.5 GiB RAM, 4 KB memory pages. Verified on 2026-12-04 over `adb` and `flutter devices`; details in the Phase 0 record. |
 | Known unrelated warning | Flutter doctor reports Visual Studio components missing. Windows desktop is not a product target. |
 
-### 6.3 What does not exist yet
+### 6.3 What did not exist at the start (2026-12-03)
 
 No localization, theme, navigation, fonts, icons or launcher icon in the app. No camera, scanning, image processing, PDF, OCR or storage code. No backend code or dependencies. No tests beyond the starter's. No signing configuration for release. No privacy policy, store listing or Play Console app. No CI. No remote repository.
 
@@ -339,6 +385,8 @@ Durations: instant 0, fast 120, base 200, moderate 280, slow 400, signature 520 
                        +--------------------------------+
 ```
 
+**As built in 1.0.0.** The app has the four layers above. The native part is one small Kotlin bridge to Tesseract, plus calls for storage and memory; Pigeon and OpenCV are not used, because page finding and image processing are written in Dart. The server is the one of the Document Assistant: it receives the text of one document over HTTPS, asks Google Gemini, returns the answer and stores nothing. It does no OCR.
+
 The backend is a **separate server**. It never runs on the phone. Every capability it offers has a local equivalent or is explicitly marked online-only, and the app is fully usable without it.
 
 ### 8.2 Mobile responsibilities
@@ -395,6 +443,8 @@ App-private files only. Nothing is written to shared storage except through the 
 A stateless FastAPI service: it receives images with an explicit language list, runs OCR and optional analysis in memory, returns text and layout, and keeps nothing. No accounts. Requests are size- and time-limited, rate-limited, never logged with content, and made only after per-request consent. Python 3.13 packages needed for this (FastAPI, Uvicorn, Pydantic, PaddleOCR, PaddlePaddle, ONNX Runtime, OpenCV headless) publish Python 3.13 wheels; runtime behaviour is verified in Phase 12, not assumed.
 
 ### 8.6 Target repository layout
+
+*Plan of 2026-12-03, kept as written. The layout as built is in the `README.md` at the root of the repository.*
 
 ```
 Doxora/
@@ -545,6 +595,8 @@ Sizes are relative effort, not time: S is a few tasks, M roughly 6 to 10, L roug
 
 ### 10.2 Why the order differs from the original list
 
+*Written on 2026-12-03. Two points changed later: Phase 5 was started before the spikes of Phase 4, and a small server was built before the release (point 9), for the Document Assistant.*
+
 The original list was: foundation, navigation, scanner, image processing, PDF, OCR, document manager, backend, intelligence, release. The order above changes it in these places, each for a technical reason:
 
 1. **Project safety first (Phase 0).** The project had no version control. Nothing else is safe to start until a baseline exists.
@@ -564,14 +616,16 @@ The original list was: foundation, navigation, scanner, image processing, PDF, O
 | Milestone | Reached at | Meaning |
 |---|---|---|
 | M0 Baseline | End of Phase 0 | Project is under version control and reproducible. **Reached 2026-12-04** at `5998681`; no tag was created. |
-| M1 Foundation | End of Phase 3 | A branded, localized, accessible shell exists |
-| M2 Decisions | End of Phase 4 | Technical unknowns replaced by measured decisions |
-| M3 MVP alpha | End of Phase 8 | Scan, edit, PDF, library and share work end to end; internal testing track |
+| M1 Foundation | End of Phase 3 | A branded, localized, accessible shell exists. **State 2026-12-28:** not declared; the onboarding foundation and the accessibility pass are missing. |
+| M2 Decisions | End of Phase 4 | Technical unknowns replaced by measured decisions. **State 2026-12-28:** not declared; spikes S4 and S5 were not run. |
+| M3 MVP alpha | End of Phase 8 | Scan, edit, PDF, library and share work end to end; internal testing track. **State 2026-12-28:** the functions exist; the 20 runs of P8-AC9 were not made and nothing was tagged. |
 | M4 Beta | End of Phase 10 | Feature-complete for 1.0; closed testing |
 | M5 v1.0 | End of Phase 11 | Production release on Google Play |
 | M6 v1.1 | End of Phase 12 | Optional consented online OCR |
 
 ### 10.4 The complete scanning workflow (requirement E9): where each capability is built
+
+*The column "Status in the plan" is the plan of 2026-12-07. State on 2026-12-28: every row is built except the pictures from the gallery, undo (P7-T7) and keeping the choice of pages with the scan (P7-T8).*
 
 Approved 2026-12-07. The scanner must be a whole workflow, not a camera screen. **Nothing below is built before you approve it, and no task takes over another's work:** the order stays Phase 4 spikes, then 6, 7 and 8. Most of the workflow was already in the phases; this map shows where, and **only the rows marked amended or new change anything**.
 
@@ -797,7 +851,7 @@ Clean-up: the eight temporary directories named in the P0-T4, P0-T6 and P0-T8 re
 
 | | |
 |---|---|
-| Status | In progress. P1-T1 done and approved 2026-12-04; P1-T2 to P1-T5 proposed. The exit gate of section 10.1 is met by P1-T1; doing P1-T2 to P1-T5 now or deferring them is your decision. |
+| Status | In progress. P1-T1 done and approved 2026-12-04; P1-T2 to P1-T5 proposed. The exit gate of section 10.1 is met by P1-T1; doing P1-T2 to P1-T5 now or deferring them is your decision. **State 2026-12-28:** the three languages and right to left are used on every screen of 1.0.0; the rows below say what is missing. |
 | Size | M |
 | Depends on | Phase 0 |
 
@@ -808,10 +862,10 @@ Clean-up: the eight temporary directories named in the P0-T4, P0-T6 and P0-T8 re
 | ID | Task | Status |
 |---|---|---|
 | P1-T1 | **Language foundation** (approved scope, below) | **Done 2026-12-04** (revised the same day: opens on Home, language in Settings; record below) |
-| P1-T2 | Plural, number and date rules: ICU plurals in the ARB files (Arabic has six plural forms), Western numerals by default, tests for all three languages | Proposed |
-| P1-T3 | Mixed-script helper: isolate Latin runs (names, sizes, numbers) inside Arabic text; brand-name rule; tests | Proposed |
-| P1-T4 | Android per-app language (locale configuration so Android 13+ lists English, Turkish, Arabic). Touches `mobile/android/`, so it needs its own approval | Proposed (feature E5) |
-| P1-T5 | Native-speaker review process for Turkish and Arabic strings, recorded per release | Proposed (D-30) |
+| P1-T2 | Plural, number and date rules: ICU plurals in the ARB files (Arabic has six plural forms), Western numerals by default, tests for all three languages | **Built in part**, without a task of its own: 33 messages use ICU plurals, in Arabic with its own forms. No rules for numbers and dates are recorded |
+| P1-T3 | Mixed-script helper: isolate Latin runs (names, sizes, numbers) inside Arabic text; brand-name rule; tests | Not built (2026-12-28) |
+| P1-T4 | Android per-app language (locale configuration so Android 13+ lists English, Turkish, Arabic). Touches `mobile/android/`, so it needs its own approval | Not built (2026-12-28; feature E5) |
+| P1-T5 | Native-speaker review process for Turkish and Arabic strings, recorded per release | Not done (2026-12-28; D-30 is open) |
 
 **P1-T1 specification (approved with adjustments)**
 
@@ -898,7 +952,7 @@ Findings:
 
 | | |
 |---|---|
-| Status | In progress. P2-T1 to P2-T4 approved 2026-12-04 (P2-T3 accepted by your approval of the start of P2-T4); P2-T5 implemented and verified 2026-12-04, waiting for your approval; P2-T6 approved 2026-12-05; P2-T7 done and approved by you 2026-12-06; P2-T8 split into P2-T8a to P2-T8d on 2026-12-06; P2-T8a done and approved by you 2026-12-06; P2-T8b done and approved by you 2026-12-06; P2-T8c and P2-T8d implemented and verified by tests 2026-12-06, waiting for the phone test and your approval; P2-T9 and P2-T10 not started. |
+| Status | In progress. P2-T1 to P2-T4 approved 2026-12-04 (P2-T3 accepted by your approval of the start of P2-T4); P2-T5 implemented and verified 2026-12-04, waiting for your approval; P2-T6 approved 2026-12-05; P2-T7 done and approved by you 2026-12-06; P2-T8 split into P2-T8a to P2-T8d on 2026-12-06; P2-T8a done and approved by you 2026-12-06; P2-T8b done and approved by you 2026-12-06; P2-T8c and P2-T8d implemented and verified by tests 2026-12-06, waiting for the phone test and your approval; P2-T9 and P2-T10 not started. **State 2026-12-28:** the design system is used by the whole app. A shared motion system was added on 2026-12-17 (record at the end of this phase). P2-T9 is not built and P2-T10 is built in part. |
 | Size | L |
 | Depends on | Phase 1 |
 
@@ -912,16 +966,16 @@ Findings:
 | P2-T2 | Launcher icon (adaptive: background, foreground, monochrome), notification icon, Android 12 splash, from `design-preview/brand/svg/` | Done and approved by you 2026-12-04, after your own test on the TECNO CM5 (record below, including what I could not check myself). Touched `mobile/android/app/src/main/res/` only |
 | P2-T3 | Token pipeline: generate Dart constants from the token file; tests prove parity (D-09) | Done 2026-12-04; accepted when you approved the start of P2-T4 (record below). No Android, screen or dependency change |
 | P2-T4 | Bundle Readex Pro static weights (400, 500, 600, 700) with the OFL text; verify Arabic joining and Turkish glyphs on the device (D-10) | Done and approved by you 2026-12-04 after your test on the TECNO CM5 (record below, including what I did not check myself). No Android, `ThemeData`, screen or dependency change |
-| P2-T5 | Light and dark `ThemeData` plus theme extensions for colours, spacing, radius, elevation and motion | Implemented and verified 2026-12-04, with limits, waiting for your approval (record below). Touches `app.dart`, `main.dart` and adds one row to the temporary Settings screen |
+| P2-T5 | Light and dark `ThemeData` plus theme extensions for colours, spacing, radius, elevation and motion | Implemented and verified 2026-12-04, with limits, waiting for your approval (record below). Touches `app.dart`, `main.dart` and adds one row to the temporary Settings screen. **State 2026-12-28:** in use in 1.0.0; no separate approval is recorded. |
 | P2-T6 | Motion primitives: durations and curves from tokens, press feedback, direction-aware page transition, reduced-motion switch | Done and approved by you 2026-12-05 after your test on the TECNO CM5 (record below, including what I did not check myself). Touches `theme.dart`, `app.dart` and `doxora_motion.dart` |
 | P2-T7 | Icon set delivery (D-11) | Done and approved by you 2026-12-06 after your review of the icons on the TECNO CM5 (record below, including what I did not see myself). New files only: no screen, `ThemeData`, Android or `pubspec.yaml` change |
 | P2-T8 | Core components: buttons, icon buttons, chips, fields and search, segmented control, list row with document thumbnail, switch, slider, snackbar, bottom sheet, dialog, progress, empty and error states, skeleton, static scan-frame painter | Split into P2-T8a to P2-T8d (your decision, 2026-12-06); status in the four rows below |
 | P2-T8a | Core components, first group: buttons (primary, tonal, text), icon buttons, chips, segmented control, text field, search field, switch, slider; Material component themes from the tokens; 27 missing sizes added to the token file (D-09 pipeline) | Done and approved by you 2026-12-06 after your review on the TECNO CM5 (record below, including what I did not see myself). Touches `theme.dart`, the token file and its generated files; no screen, Android or `pubspec.yaml` change |
 | P2-T8b | List row with document thumbnail, grouped list rows, section header, highlighted search text; 13 missing tokens added (D-09 pipeline) | Done and approved by you 2026-12-06 after your review on the TECNO CM5 (record below, including what I did not see myself). Touches the token file and its generated files, `doxora_icon_button.dart` (one optional parameter) and the component sheet; no screen, `ThemeData`, Android or `pubspec.yaml` change |
-| P2-T8c | Snackbar with Undo, bottom sheet, dialog (permanent delete only), determinate progress; 7 missing sizes added to the token file (D-09 pipeline); Material themes for the four | Implemented and verified by tests 2026-12-06, with limits, waiting for the phone test and your approval (record below). Touches the token file and its generated files, `theme.dart` (four lines), `component_themes.dart`, `doxora_button.dart` (a `danger` kind and `autofocus`) and the component sheet; no screen, Android, localization or `pubspec.yaml` change |
-| P2-T8d | Empty state, error state, error banner, skeleton (three slow pulses), static scan frame (searching, found, locked) and the corner brackets of the Home card; 19 missing tokens added (D-09 pipeline) | Implemented and verified by tests 2026-12-06, with limits, waiting for the phone test and your approval (record below). Touches the token file and its generated files, the generator's list of counts, `doxora_motion.dart` (three getters) and the component sheet; no screen, `ThemeData`, Android, localization, `pubspec.yaml` or earlier-component change |
-| P2-T9 | Debug-only token and component gallery; golden tests in light, dark, left-to-right and right-to-left | Proposed |
-| P2-T10 | Design guard tests: no hard-coded colours, radii, durations or user-visible strings outside their homes | Proposed |
+| P2-T8c | Snackbar with Undo, bottom sheet, dialog (permanent delete only), determinate progress; 7 missing sizes added to the token file (D-09 pipeline); Material themes for the four | Implemented and verified by tests 2026-12-06, with limits, waiting for the phone test and your approval (record below). Touches the token file and its generated files, `theme.dart` (four lines), `component_themes.dart`, `doxora_button.dart` (a `danger` kind and `autofocus`) and the component sheet; no screen, Android, localization or `pubspec.yaml` change. **State 2026-12-28:** in use in 1.0.0; no separate approval is recorded. |
+| P2-T8d | Empty state, error state, error banner, skeleton (three slow pulses), static scan frame (searching, found, locked) and the corner brackets of the Home card; 19 missing tokens added (D-09 pipeline) | Implemented and verified by tests 2026-12-06, with limits, waiting for the phone test and your approval (record below). Touches the token file and its generated files, the generator's list of counts, `doxora_motion.dart` (three getters) and the component sheet; no screen, `ThemeData`, Android, localization, `pubspec.yaml` or earlier-component change. **State 2026-12-28:** in use in 1.0.0; no separate approval is recorded. |
+| P2-T9 | Debug-only token and component gallery; golden tests in light, dark, left-to-right and right-to-left | Not built (2026-12-28). A component sheet exists for development (`mobile/tool/component_check.dart`); there are no golden tests |
+| P2-T10 | Design guard tests: no hard-coded colours, radii, durations or user-visible strings outside their homes | **Built in part:** tests forbid colours, durations and curves written by hand in the shared components (record [0016](decisions/0016-motion-system.md)), and the three language files are compared. The screens are not covered |
 
 **Technical implementation details.** The token JSON is the only source. A Dart generator (so mobile contributors need no Node) writes `tokens.g.dart`; the existing Node generator keeps serving the previews. A test loads the JSON and fails if the Dart values differ. Theme extensions expose tokens through `Theme.of(context)`. `ThemeMode.system` is the default, with a setting. The motion extension returns zero durations when `MediaQuery.disableAnimations` is true. Fonts are declared in `pubspec.yaml` and loaded from assets; the `google_fonts` package is not used (it downloads at runtime, which breaks offline-first). The signature animation itself is Phase 6; this phase only builds the static frame painter and the motion primitives it will use.
 
@@ -1530,11 +1584,15 @@ Findings and remaining issues:
 
 ---
 
+**Record, motion system (2026-12-17).** Decision record [0016](decisions/0016-motion-system.md). Lists, states, loading marks, progress and success marks of the whole app use a few shared motion pieces built on the design tokens, and all of them stand still with reduced motion. No dependency was added and no logic was changed. Covered by automated tests; the smoothness of the motion was not measured on the phone.
+
+---
+
 ### Phase 3: App shell: navigation, settings and Home
 
 | | |
 |---|---|
-| Status | Planned |
+| Status | **Built in part (state 2026-12-28).** Navigation, Home, Files, Tools and Settings are in use in 1.0.0 (P3-T2, P3-T3, P3-T5). The onboarding (P3-T0, P3-T7, P3-T8) is not built. No approval of the phase is recorded |
 | Size | M to L (with the onboarding requirement, E8) |
 | Depends on | Phase 2 |
 
@@ -1544,15 +1602,15 @@ Findings and remaining issues:
 
 | ID | Task | Status |
 |---|---|---|
-| P3-T0 | **Onboarding design (approval gate, E8).** A storyboard in `design-preview/` for the six scenes (identity intro, Smart Scanner, Image Enhancement, PDF Tools, OCR, Document Library), Skip, Next, Get Started and the Settings entry: light and dark, left to right and right to left, a reduced-motion frame set, and copy in three languages. No implementation before you approve it (D-32). It can be done at any point before P3-T7 | Proposed |
-| P3-T1 | Decision records for navigation and state management (D-07, D-08), evaluated against real needs | Proposed |
-| P3-T2 | Shell: three-tab navigation bar below 600 dp, navigation rail from 600 dp, tab state preserved, predictive back | Proposed |
-| P3-T3 | Home: welcome line, privacy line, hero scan card with the corner frame, tool shortcuts, recents (empty state until Phase 5) | Proposed |
-| P3-T4 | Settings: language (reusing Phase 1), theme (system, light, dark), about, open-source licences, privacy statement | Proposed |
-| P3-T5 | Tools and Files tabs: honest empty states. A **tool registry** lists only implemented tools; nothing is shown as available before it works | Proposed |
-| P3-T6 | Accessibility and responsive pass: semantics labels, 200% text, 320 dp width, TalkBack script | Proposed |
-| P3-T7 | **Onboarding foundation (E8).** First-run gate (completion flag in `shared_preferences`), launch routing (intro, then Home), a pager with Skip, Next and Get Started, the scene registry, the animated identity scene, three-language copy, right-to-left paging, the reduced-motion path. The launch flow becomes intro, then Home (the language chooser has been outside the launch path since the P1-T1 revision) | Proposed |
-| P3-T8 | **Replay from Settings (E8).** "Show intro again" in Settings. A replay never changes the completion flag and returns to Settings | Proposed |
+| P3-T0 | **Onboarding design (approval gate, E8).** A storyboard in `design-preview/` for the six scenes (identity intro, Smart Scanner, Image Enhancement, PDF Tools, OCR, Document Library), Skip, Next, Get Started and the Settings entry: light and dark, left to right and right to left, a reduced-motion frame set, and copy in three languages. No implementation before you approve it (D-32). It can be done at any point before P3-T7 | Not done (2026-12-28) |
+| P3-T1 | Decision records for navigation and state management (D-07, D-08), evaluated against real needs | No decision record is written (2026-12-28). In use: `ChangeNotifier` and `ValueNotifier`, and the navigator of Flutter; no package |
+| P3-T2 | Shell: three-tab navigation bar below 600 dp, navigation rail from 600 dp, tab state preserved, predictive back | **Built:** three places, a bar below 600 dp and a rail from 600 dp, each place keeps its state (tests). Predictive back was not checked, and the rail was not seen on a tablet |
+| P3-T3 | Home: welcome line, privacy line, hero scan card with the corner frame, tool shortcuts, recents (empty state until Phase 5) | **Built:** greeting, privacy line, scan card, tool shortcuts, a card for the assistant, and the recent documents of the real library |
+| P3-T4 | Settings: language (reusing Phase 1), theme (system, light, dark), about, open-source licences, privacy statement | **Built in part:** language and theme. No page about the app, no licences and no privacy statement |
+| P3-T5 | Tools and Files tabs: honest empty states. A **tool registry** lists only implemented tools; nothing is shown as available before it works | **Built:** the Tools tab lists only tools that work (accepted with P8-T10 on 2026-12-13); Files has its empty state |
+| P3-T6 | Accessibility and responsive pass: semantics labels, 200% text, 320 dp width, TalkBack script | **Built in part:** automated tests at 320 x 568 dp and at twice the text size. TalkBack was not tested |
+| P3-T7 | **Onboarding foundation (E8).** First-run gate (completion flag in `shared_preferences`), launch routing (intro, then Home), a pager with Skip, Next and Get Started, the scene registry, the animated identity scene, three-language copy, right-to-left paging, the reduced-motion path. The launch flow becomes intro, then Home (the language chooser has been outside the launch path since the P1-T1 revision) | Not built (2026-12-28) |
+| P3-T8 | **Replay from Settings (E8).** "Show intro again" in Settings. A replay never changes the completion flag and returns to Settings | Not built (2026-12-28) |
 
 **Technical implementation details.** Navigation follows the approved structure: scanning is an action (hero on Home, floating action on Files), never a tab. Edge-to-edge rendering with correct insets. All directional layout uses start/end, never left/right. If a router package is chosen it is approved first; the built-in navigator remains an option.
 
@@ -1596,7 +1654,7 @@ Findings and remaining issues:
 
 | | |
 |---|---|
-| Status | Planned |
+| Status | **Done in part (state 2026-12-28).** S1 (camera, page detection) and the PDF part of S3 were measured on 2026-12-07 (record below); S2 (OCR) by 2026-12-14 (`spikes/ocr_compare/RESULTS.md`, record [0014](decisions/0014-ocr-engine-tesseract.md)); the PDF tools had spikes of their own in Phase 8 (records 0010 to 0013). S4 (search) and S5 (device matrix) were not run, and no decision record is written for the camera, page detection and storage |
 | Size | M to L |
 | Depends on | Phase 3 |
 
@@ -1685,7 +1743,7 @@ Reading of the table. On this set the accuracy is equal in practice; the differe
 
 | | |
 |---|---|
-| Status | Planned |
+| Status | **Built (2026-12-07 and 2026-12-14) and in use in 1.0.0.** No approval of the phase is recorded; P5-T2 is closed. Open: pictures of PDF and Office files (P5-T4), the check for records whose files are missing (P5-T2), and the measurement with 5,000 documents (P5-AC6) |
 | Size | M |
 | Depends on | Phase 4 |
 
@@ -1695,12 +1753,12 @@ Reading of the table. On this set the accuracy is equal in practice; the differe
 
 | ID | Task | Status |
 |---|---|---|
-| P5-T1 | Database schema (documents, pages, settings) and migration framework | Implemented 2026-12-07, waiting for your review: Drift database `doxora.db`, schema 1 with the `documents` table (the `pages` and `settings` tables come with the work that needs them), migration framework (downgrade refused, snapshot `drift_schemas/drift_schema_v1.json`, verified by `SchemaVerifier`). No real migration exists yet, so P5-AC5 is not proven |
+| P5-T1 | Database schema (documents, pages, settings) and migration framework | Implemented 2026-12-07, waiting for your review: Drift database `doxora.db`, schema 1 with the `documents` table (the `pages` and `settings` tables come with the work that needs them), migration framework (downgrade refused, snapshot `drift_schemas/drift_schema_v1.json`, verified by `SchemaVerifier`). No real migration exists yet, so P5-AC5 is not proven. **State 2026-12-28:** the schema is at version 4, and the migrations are tested from the stored schemas. |
 | P5-T2 | App-private file store following section 8.4, with safe writes and orphan clean-up | Partly implemented 2026-12-07: the layout of section 8.4, safe relative paths, atomic writes, `exports/` emptied at start. **Done and verified on the phone 2026-12-14 (closed; see the controlled test below):** the start-up clean-up of leftovers: `*.tmp` files and folders of `pages/` that no document owns, with safety limits; record after the P10-T4 record. Still not done: the reverse check (a record whose files are missing) |
-| P5-T3 | `DocumentRepository` with create, read, rename, delete with undo, list and sort | Implemented 2026-12-07, waiting for your review: create, get, list (four orders), watch, recent, update, rename, soft delete, restore, mark opened, find by size. No purge (D-19). "Delete with undo" is the soft delete and the restore |
-| P5-T4 | Thumbnail generation off the UI thread | Proposed. The Files tab shows the stored picture of an image, resized when decoded; there is no thumbnail generation and nothing is drawn from a PDF or an Office file |
+| P5-T3 | `DocumentRepository` with create, read, rename, delete with undo, list and sort | Implemented 2026-12-07, waiting for your review: create, get, list (four orders), watch, recent, update, rename, soft delete, restore, mark opened, find by size. No purge (D-19). "Delete with undo" is the soft delete and the restore. **State 2026-12-28:** deleting for good came with the trash (P10-T4). |
+| P5-T4 | Thumbnail generation off the UI thread | Proposed. The Files tab shows the stored picture of an image, resized when decoded; there is no thumbnail generation and nothing is drawn from a PDF or an Office file. **State 2026-12-28:** unchanged for PDF and Office files; the pages of a scan have small pictures (P7-T5). |
 | P5-T5 | Import images and PDFs with the system picker (no broad storage permission) (D-17) | Implemented 2026-12-07, waiting for your review, and wider than written: `file_picker` 13.5.0, no permission; PDF, JPEG, PNG, WebP, Word (doc, docx, odt, rtf), spreadsheets (xls, xlsx, csv, ods), presentations (ppt, pptx, odp), text (txt, md); checks, copy, duplicate detection by content, clean-up. HEIC evaluated and not added |
-| P5-T6 | Files tab: list and grid, empty state, rename and delete with undo; Home recents | Implemented 2026-12-07, waiting for your review: list and grid, search by name, category chips, six orders, selection, rename, delete with undo, empty, loading and error states, import button. **Home recents still show the three drawn samples** |
+| P5-T6 | Files tab: list and grid, empty state, rename and delete with undo; Home recents | Implemented 2026-12-07, waiting for your review: list and grid, search by name, category chips, six orders, selection, rename, delete with undo, empty, loading and error states, import button. **Home recents still show the three drawn samples** **State 2026-12-28:** Home shows the recent documents of the real library. |
 | P5-T7 | Share through the system share sheet with correct file permissions | Implemented 2026-12-07, waiting for your review: `share_plus` 13.3.1, a copy named after the title in `exports/`, removed afterwards. Several documents can be shared in one go. Checked on the phone as far as the system chooser opening; no receiving app was tried |
 
 **Technical implementation details.** The schema is shaped for the non-destructive pipeline: `documents` (id, title, created, updated, kind, page count, size, source, OCR status, deleted-at) and `pages` (id, document, position, original path, thumbnail path, corner points, filter, rotation, brightness, contrast, OCR text and language, width, height). The full-text index is added with OCR in Phase 9, but the schema leaves room for it. All queries go through the repository interface, so screens never touch the database. Deletion is soft: a 4-second undo, then the trash policy of Phase 10. Auto-backup of the document folder is a privacy decision (D-18), made here: the default is that scans are **not** backed up to the cloud.
@@ -1749,7 +1807,7 @@ Dependencies added, exact versions: `drift` 2.35.4, `drift_flutter` 0.3.1, `path
 
 | | |
 |---|---|
-| Status | Planned |
+| Status | **Built in part (2026-12-07 and 2026-12-08; state 2026-12-28).** P6-T0 to P6-T5b are built, and P6-T3, P6-T4, P6-T5 and P6-T5b are approved. P6-T6, P6-T7 and P6-T9 are not built. With the final build the camera was seen to open; **a scan saved with it is not confirmed**. The acceptance criteria that need a long session or a soak test were not measured |
 | Size | L |
 | Depends on | Phase 5 |
 
@@ -1759,18 +1817,18 @@ Dependencies added, exact versions: `drift` 2.35.4, `drift_flutter` 0.3.1, `path
 
 | ID | Task | Status |
 |---|---|---|
-| P6-T0 | **The page store (schema version 2).** The `pages` table of the Phase 5 schema, its repository and the scan-session store (record of every page of a session, with its original file and its parameters), as the first real migration with a test from the version 1 snapshot. Additive: the Files system and the `documents` table are unchanged *(amended 2026-12-07, scanner scope E9)* | **Implemented 2026-12-07, waiting for your review.** Schema 2 with `pages` and its index, migration from version 1 verified on the real database of the phone; `PageRepository` (add, order, edit, process, reset, replace, soft delete, restore); `PageParameters`; `ScanDocument`; the pages never touch a file; see the verification record below |
-| P6-T1 | Camera permission flow: in-context rationale, denied and permanently-denied states, link to system settings | **Implemented 2026-12-07 (Phase B), waiting for your review.** The system dialog is the permission flow; a refusal and a permanent refusal each have their own screen with the way out (retry, or the system settings) |
-| P6-T2 | Camera screen: preview, flash, auto toggle, single and multi-page mode, the approved dark camera chrome | **Implemented 2026-12-07 (Phase B), waiting for your review.** Preview, light (off, automatic, on), shutter with a count, dark chrome, portrait lock, camera released in the background |
-| P6-T3a | **The pure-Dart image engine (`core/image`), scanner Phase A.** `PageDetector` and `ImageProcessor` with their pure-Dart implementations: page finding (Canny, a Hough transform on edges, a region cue, two independent confidence measures), the perspective transform with an estimate of the real proportions of the page, the filters (original, color, grayscale, black and white, magic color, brightness, contrast), the quarter turns, the decoder with the EXIF orientation applied once, a JPEG writer, and one function to run work off the UI thread. No camera, no editor, no PDF *(added 2026-12-07)* | **Implemented 2026-12-07, waiting for your review.** See the verification record below |
+| P6-T0 | **The page store (schema version 2).** The `pages` table of the Phase 5 schema, its repository and the scan-session store (record of every page of a session, with its original file and its parameters), as the first real migration with a test from the version 1 snapshot. Additive: the Files system and the `documents` table are unchanged *(amended 2026-12-07, scanner scope E9)* | **Implemented 2026-12-07, waiting for your review.** Schema 2 with `pages` and its index, migration from version 1 verified on the real database of the phone; `PageRepository` (add, order, edit, process, reset, replace, soft delete, restore); `PageParameters`; `ScanDocument`; the pages never touch a file; see the verification record below. **State 2026-12-28:** in use in 1.0.0; no separate approval is recorded. |
+| P6-T1 | Camera permission flow: in-context rationale, denied and permanently-denied states, link to system settings | **Implemented 2026-12-07 (Phase B), waiting for your review.** The system dialog is the permission flow; a refusal and a permanent refusal each have their own screen with the way out (retry, or the system settings). **State 2026-12-28:** in use in 1.0.0; no separate approval is recorded. |
+| P6-T2 | Camera screen: preview, flash, auto toggle, single and multi-page mode, the approved dark camera chrome | **Implemented 2026-12-07 (Phase B), waiting for your review.** Preview, light (off, automatic, on), shutter with a count, dark chrome, portrait lock, camera released in the background. **State 2026-12-28:** in use in 1.0.0; no separate approval is recorded. |
+| P6-T3a | **The pure-Dart image engine (`core/image`), scanner Phase A.** `PageDetector` and `ImageProcessor` with their pure-Dart implementations: page finding (Canny, a Hough transform on edges, a region cue, two independent confidence measures), the perspective transform with an estimate of the real proportions of the page, the filters (original, color, grayscale, black and white, magic color, brightness, contrast), the quarter turns, the decoder with the EXIF orientation applied once, a JPEG writer, and one function to run work off the UI thread. No camera, no editor, no PDF *(added 2026-12-07)* | **Implemented 2026-12-07, waiting for your review.** See the verification record below. **State 2026-12-28:** in use in 1.0.0; no separate approval is recorded. |
 | P6-T3 | Detection pipeline per the Phase 4 decision, with corner smoothing and a dead zone | **Implemented 2026-12-08 (Phase C) and approved by you the same day.** The tracker and its replay on the real recording are in the record below; the on-phone numbers after the change need one more recording |
 | P6-T4 | Stability detection and auto-capture (700 ms) with the shutter ring | **Implemented 2026-12-08 and approved by you the same day after the test on the phone.** The readiness signal (Phase C) now drives the automatic shutter: a page held still starts a 700 ms ring on the shutter and the picture is taken when it is full; an Auto-capture toggle on the top bar; the manual shutter is unchanged. The haptic tick at the lock and the lock animation belong to P6-T6 |
 | P6-T5 | Capture, write the original page immediately, page stack with count badge, Done; append mode: the session adds pages to an existing scan *(amended 2026-12-07, scanner scope E9)* | **Implemented 2026-12-08 and approved by you the same day after the test on the phone** (pages are saved; the gap you found, no way to open a saved scan, is P6-T5b). The page store of P6-T0 is used for the first time: every capture is written as an original and recorded as the next page of a scanned document before the shutter returns; stack with count; Done; append mode in the session (no screen offers it yet, see the record) |
 | P6-T5b | **Read-only scan viewer** *(new, added 2026-12-08 on your request after the phone test of P6-T5; the read-only part of P7-T8 brought forward)*. Open a saved scan from Files; a grid of its captured pages in order; one page full screen with swipe and zoom; "Page 3 of 7"; a View action on the message after a scan; Share hidden for a scan with no PDF; originals only read, never changed. Not PDF viewing, not editing | **Implemented 2026-12-08 and approved by you the same day after the test on the phone.** See the verification record below |
-| P6-T6 | The signature animation (glide, hold, lock, flash, flatten, flight, badge bump), haptics, reduced-motion path. Extends the scripted scan-frame sequence built in P3-T7 | Proposed |
-| P6-T7 | Import from the gallery into the session | Proposed |
-| P6-T8 | Lifecycle, orientation, low-light and torch hints, memory limits, crash-safe session recovery | Proposed |
-| P6-T9 | **Onboarding scene: Smart Scanner (E8).** The scan-frame finds a page, holds and locks, using the P6-T6 component in scripted mode; copy in three languages. The scene is registered only when this task is done | Proposed |
+| P6-T6 | The signature animation (glide, hold, lock, flash, flatten, flight, badge bump), haptics, reduced-motion path. Extends the scripted scan-frame sequence built in P3-T7 | Not built (2026-12-28) |
+| P6-T7 | Import from the gallery into the session | Not built (2026-12-28) |
+| P6-T8 | Lifecycle, orientation, low-light and torch hints, memory limits, crash-safe session recovery | Not built as a task (2026-12-28). The camera is released in the background and the screen is locked upright (P6-T2) |
+| P6-T9 | **Onboarding scene: Smart Scanner (E8).** The scan-frame finds a page, holds and locks, using the P6-T6 component in scripted mode; copy in three languages. The scene is registered only when this task is done | Not built; deferred to after 1.0 with the other scenes (2026-12-13) |
 
 **Technical implementation details.** The architecture follows decision record S1. Whatever the path, detection runs off the UI thread on a downscaled frame and the painter eases toward the latest result with a fixed smoothing factor; it never waits for detection. The frame is drawn by one custom painter on its own repaint layer and repaints only when a corner moves by more than 2 dp. Timings come from the motion tokens (hold 700 ms, lock 520 ms). Every captured page is written to storage at once, so a crash loses at most the page being captured. Haptics: a light tick at the lock, a confirm at capture. If native code is needed, the bridge is typed with Pigeon and native libraries must be 16 KB page-aligned.
 
@@ -2206,7 +2264,7 @@ Against **P7-AC11** (opening, scrolling, filtering one page and reordering a 50-
 
 | | |
 |---|---|
-| Status | In progress: P7-T1 met by Phase A; P7-T2, P7-T3 and P7-T5 done and approved by you 2026-12-08; P7-T4 implemented and complete (memory target unresolved, not met); the order of the rest is P8-T1, P8-T2, then P7-T6 to P7-T8 |
+| Status | In progress: P7-T1 met by Phase A; P7-T2, P7-T3 and P7-T5 done and approved by you 2026-12-08; P7-T4 implemented and complete (memory target unresolved, not met); the order of the rest is P8-T1, P8-T2, then P7-T6 to P7-T8. **State 2026-12-28:** P7-T6, P7-T7, P7-T9 and P7-T10 are not built, P7-T8 is built in part, and the memory target is still not met. |
 | Size | L |
 | Depends on | Phase 6 |
 
@@ -2221,11 +2279,11 @@ Against **P7-AC11** (opening, scrolling, filtering one page and reordering a 50-
 | P7-T3 | Filters (Original, Color, Grayscale, Black and white; decided in D-36) with a **preview before a filter or an adjustment is applied**, brightness, contrast, shadow removal; Magic Color as an **optional** filter that is never on by itself (D-36); a sharpness control (needs the designer's approval first); and reset of every adjustment to the capture *(amended 2026-12-07, scanner scope E9)* | **Done and approved by you on 2026-12-08, after your own test on the TECNO CM5** ("the filters and adjustments work well"). The plan and its six decisions were approved by you the same day. See the verification record below |
 | P7-T4 | **The final render of a scan, with its cache** *(amended 2026-12-08)*. The interactive preview (built in P7-T3 and P7-T5) and the **final render at full resolution** of every page of a scan, in order, to JPEG files in `processed/` named after a fingerprint of the page's saved parameters. A page whose crop is the whole photo and whose look is Original is **not re-encoded**: its original JPEG bytes are reused, with the turn and the phone's orientation given to the PDF to apply. Atomic writes, one page at a time, progress, cancellation, no partial file, only changed pages rendered again; the memory of one page measured and brought down (the Phase A peak was 468 MB). No PDF and no export screen | **Implementation complete 2026-12-08, direction approved by you. The memory target is UNRESOLVED: the proposed 400 MB for a render was not met on the TECNO CM5 and the 50-page run of the new renderer on the phone was not completed.** A comparison of High and Standard with real measurements is planned for later. See the verification record below |
 | P7-T5 | Page management: rotate 90 degrees, reorder (drag, plus a non-drag alternative), delete, add; replace a page (recapture it, or take another picture from the gallery) *(amended 2026-12-07, scanner scope E9)* | **Done and approved by you on 2026-12-08, after your own test on the TECNO CM5.** Order set by you: P7-T5, then P7-T4, P8-T1, P8-T2, then P7-T6 to P7-T8. Scope approved by you with seven decisions: Files opens the editor with its saved edits (the read-only viewer stays reachable); a Pages screen with drag reorder and a way without dragging, add pages, delete with Undo (deleting the last page soft-deletes the scan with Undo), replace by recapture (gallery replace waits for P6-T7), and a preview of the whole scan in its final order (a slice of P7-T8 brought forward); small derived thumbnails kept in `thumb/` See the verification record below |
-| P7-T6 | Before and after comparison | Proposed |
-| P7-T7 | Undo and redo (20 steps) | Proposed |
-| P7-T8 | **Choose the pages to include** in the saved document *(amended 2026-12-08: the review and completion screen with its page pager and grid, the automatic file name, the preview of the whole document before saving and the save bar is built in P8-T2; the pager and the grid already exist from P7-T5)*. Kept here: a way to leave a page out of the document without deleting it, kept in the page records (D-35) | Proposed |
-| P7-T9 | Quality harness: measure OCR accuracy before and after each filter on the Phase 4 corpus | Proposed |
-| P7-T10 | **Onboarding scene: Image Enhancement (E8).** A page straightens and a filter sweeps from shadowed to clean | Proposed |
+| P7-T6 | Before and after comparison | Not built (2026-12-28) |
+| P7-T7 | Undo and redo (20 steps) | Not built (2026-12-28) |
+| P7-T8 | **Choose the pages to include** in the saved document *(amended 2026-12-08: the review and completion screen with its page pager and grid, the automatic file name, the preview of the whole document before saving and the save bar is built in P8-T2; the pager and the grid already exist from P7-T5)*. Kept here: a way to leave a page out of the document without deleting it, kept in the page records (D-35) | **Built in part (2026-12-28):** the pages are chosen for each export (P8-T2); the choice is not kept with the scan |
+| P7-T9 | Quality harness: measure OCR accuracy before and after each filter on the Phase 4 corpus | Not built (2026-12-28) |
+| P7-T10 | **Onboarding scene: Image Enhancement (E8).** A page straightens and a filter sweeps from shadowed to clean | Not built; deferred to after 1.0 with the other scenes (2026-12-13) |
 
 **Technical implementation details.** The pipeline is a pure function of the original photo and a small parameter record: orientation, then perspective, then filter, then adjustments. Parameters are stored per page (Phase 5 schema); processed images are cached and regenerated, never edited in place. Images are decoded with down-sampling so a 12-megapixel photo never needs its full size in memory unless the final render demands it. EXIF orientation is applied once. Algorithms (illumination normalisation, adaptive thresholding, contrast-limited equalisation) are chosen against the Phase 4 corpus, with OCR accuracy as the objective quality measure, not appearance alone. Work runs off the UI thread. Output is JPEG at a fixed quality.
 
@@ -2263,7 +2321,7 @@ Against **P7-AC11** (opening, scrolling, filtering one page and reordering a 50-
 
 | | |
 |---|---|
-| Status | **Closed 2026-12-13 for release 1.0 scope** (T1 to T8, T10 and T11 done; T9, T13 and T14 deferred to after 1.0; T12 moved to the final test; M3 not yet tagged, see the changelog) |
+| Status | **Closed 2026-12-13 for release 1.0 scope** (T1 to T8, T10 and T11 done; T9, T13 and T14 deferred to after 1.0; T12 moved to the final test; M3 not yet tagged, see the changelog). **State 2026-12-28:** the tools were checked again with the final build and passed (record in Phase 9). The 20 runs of P8-T12 were not made, and M3 is not tagged. |
 | Size | L |
 | Depends on | Phase 7 |
 | Milestone | **M3, MVP internal alpha** |
@@ -2333,7 +2391,7 @@ Against **P7-AC11** (opening, scrolling, filtering one page and reordering a 50-
 
 | | |
 |---|---|
-| Status | **Built in part and tested on the device on 2026-12-14; waiting for your review.** The quality and layout work (P9B, 2026-12-18) is built and tested on the computer; **its test on the phone is still to do** (nothing committed). Corrected and measured on real pages on 2026-12-27 (record below) |
+| Status | **Built in part, measured, and tested on the phone (2026-12-14 and 2026-12-28).** The work on quality and layout (P9B) was built on 2026-12-18, corrected and measured on real pages on 2026-12-27, tested on the phone on 2026-12-28, and saved in commit `eb8923a`. No approval of the phase is recorded. Not built: searchable PDF, language packs, marks on uncertain words, the onboarding scene |
 | Size | XL |
 | Depends on | Phase 8 |
 
@@ -2379,6 +2437,21 @@ Against **P7-AC11** (opening, scrolling, filtering one page and reordering a 50-
 - P9-AC10: Words below the confidence threshold are marked and can be corrected; corrections persist and are re-indexed.
 - P9-AC11: The gate G-OCR decision is implemented as recorded.
 - P9-AC12: The OCR onboarding scene exists in English, Turkish and Arabic and meets P3-AC13, P3-AC14 and P3-AC15.
+
+**State of the criteria (2026-12-28).** From the records below; nothing was measured again for this list.
+
+| Criterion | State |
+|---|---|
+| P9-AC1 | Generated pages, on the computer (P9B): met on clean pages (Arabic 4.3 %, Turkish 0.0 %, English 0.2 %); Arabic simulated photographs miss it (13.0 %). Real pages: not met as a whole. On the phone modern Arabic print had 1.8 to 2.8 %, older Arabic print 7 to 28 % |
+| P9-AC2 | Met by the Turkish and English pages tested (2.8 to 5.8 s). Not met by dense Arabic pages (up to 15.8 s) |
+| P9-AC3 | Not met: at most 542 MB |
+| P9-AC4 | Not tested as a complete set |
+| P9-AC5, P9-AC8, P9-AC12 | Not built |
+| P9-AC6 | 35 of 36 queries (97 %) on 2026-12-14 |
+| P9-AC7 | Met until 2026-12-14. No longer true: the Document Assistant needs the `INTERNET` permission |
+| P9-AC9 | The screen returns at once and nothing partial is kept; the page being read finishes in the background (2026-12-14) |
+| P9-AC10 | In part: corrections are kept and searched; uncertain words are not marked |
+| P9-AC11 | Done: Arabic is a labelled beta on the phone (record 0014) |
 
 **Definition of Done.** Criteria met; the accuracy table published in the task report; you reviewed Arabic output on real pages.
 
@@ -2451,6 +2524,15 @@ Against **P7-AC11** (opening, scrolling, filtering one page and reordering a 50-
 
 *Not tested:* OCR on real camera photographs, most of the scanner's functions, sending a file to another app, use without a connection, TalkBack, another phone.
 
+*Update (2026-12-28, later the same day):* the source code is on GitHub (next record). The saved scan is still not confirmed.
+
+**Record, publication on GitHub and check of the source (2026-12-28).** No code was changed.
+
+- *Publication:* commit `eb8923a518fa1c76738a8e78bdd1927b6c129db0` was pushed to `main` of the private repository. GitHub holds its 2,158 files. The push made Render deploy the unchanged server again; its health check answered afterwards.
+- *Secrets:* all nine commits up to it, and the final APK, were searched for key patterns and for the real values of the server's settings: none found.
+- *Rebuild:* an APK was built from a clean copy of the source. It holds the same 417 files as the final APK; five differ in content (the app code, one small library in three versions, the list of licences). The readable text in the app code differs only in the path of the build folder and numbers derived from it.
+- *Tests from the clean copy:* app 2,674 of 2,675, server 37 of 37, `flutter analyze` and `dart format` clean. The failing test, "start while running does nothing" (`mobile/test/pdf_tools/tool_run_controller_test.dart`), sometimes looks before the tool has started. With a corrected check, in a temporary copy, the app ran the tool exactly once in six of six runs. The test is not corrected yet.
+
 **Record, P9-T4b, Extract text in the Tools tab (2026-12-14).** Nothing is committed. No dependency, permission, database or OCR change; the existing `OcrEngine`, text screen, copy and share are reused.
 
 *What was built:* a group "Recognize text" with the row "Extract text" (`Metin çıkar`) in the Tools tab (`tools_screen.dart`, wired in `app_shell.dart`); `pickAndOpenOcr` in `open_ocr.dart`, which lists the documents of the library that can be read (PDFs, pictures and scans; not a document in the trash, not Word, spreadsheet, presentation or text files), asks which one, and opens the text screen that exists; `showPdfPickerSheet` got an optional `emptyMessage` (its default is unchanged, so Merge, Split and the others behave as before); two new strings in three languages (the title of the list and the message "no documents to read yet"). The document and its file are only read; reading saves text in `ocr_pages` as before and never replaces the file.
@@ -2504,7 +2586,7 @@ Neither setting is better on every page: clean pages ar1 2.8 / 5.5 % and ar4 1.3
 
 | | |
 |---|---|
-| Status | Planned |
+| Status | **Built in part (state 2026-12-28).** P10-T4 is built and tested on the phone; parts of P10-T1, P10-T2, P10-T3, P10-T7 and P10-T10 came with earlier phases. The phase itself was not started as planned |
 | Size | M |
 | Depends on | Phase 9 |
 | Milestone | **M4, beta** |
@@ -2515,17 +2597,17 @@ Neither setting is better on every page: clean pages ar1 2.8 / 5.5 % and ar4 1.3
 
 | ID | Task | Status |
 |---|---|---|
-| P10-T1 | Search UI for names and text, with snippets and a scope control | Proposed |
-| P10-T2 | Filters by type, date and source; sort | Proposed |
-| P10-T3 | Multi-select actions: merge, share, delete | Proposed |
+| P10-T1 | Search UI for names and text, with snippets and a scope control | **Built in part:** one search over names and recognised text, with a snippet; no scope control |
+| P10-T2 | Filters by type, date and source; sort | **Built in part:** by type, and six orders; not by date or source |
+| P10-T3 | Multi-select actions: merge, share, delete | **Built** with P5-T6 and P8-T4 |
 | P10-T4 | Trash, restore and the purge policy | **Done in its minimum form (2026-12-14), tested on the TECNO CM5; waiting for your review.** Trash screen (restore, delete for good with a confirmation, empty the trash), 30 days, safe deletion order. Record below |
-| P10-T5 | Organising documents: folders or tags (D-19) | Proposed |
-| P10-T6 | Document details screen | Proposed |
-| P10-T7 | Share as PDF, images or text | Proposed |
-| P10-T8 | "Open with Doxora" for PDFs and images, with safe handling of incoming content | Proposed |
-| P10-T9 | Storage usage and clean-up | Proposed |
-| P10-T10 | Android per-app language and tablet navigation rail, if not already done | Proposed |
-| P10-T11 | **Onboarding scene: Document Library (E8).** Documents are found by name and by words inside them. With this scene all five feature scenes exist | Proposed |
+| P10-T5 | Organising documents: folders or tags (D-19) | Not built (2026-12-28) |
+| P10-T6 | Document details screen | Not built (2026-12-28) |
+| P10-T7 | Share as PDF, images or text | **Built in part:** a scan as PDF or images (P8-T2), recognised text as a text file (P9-T5), other documents as their own file (P5-T7) |
+| P10-T8 | "Open with Doxora" for PDFs and images, with safe handling of incoming content | Not built (2026-12-28) |
+| P10-T9 | Storage usage and clean-up | Not built (2026-12-28) |
+| P10-T10 | Android per-app language and tablet navigation rail, if not already done | **Built in part:** the navigation rail (P3-T2); not the per-app language |
+| P10-T11 | **Onboarding scene: Document Library (E8).** Documents are found by name and by words inside them. With this scene all five feature scenes exist | Not built (2026-12-28) |
 
 **Technical implementation details.** Search queries the Phase 9 index; filters compose in the repository layer. Incoming intents use content URIs only, read as streams and validated before use; malformed files must fail safely inside the worker, never crash the app. The trash purge runs at start-up and when storage is low.
 
@@ -2604,7 +2686,7 @@ Neither setting is better on every page: clean pages ar1 2.8 / 5.5 % and ar4 1.3
 
 | | |
 |---|---|
-| Status | Planned |
+| Status | **Not started (state 2026-12-28).** Only the backup decision (D-18) was made early. The APK is signed with the debug key, and no store work was done |
 | Size | L |
 | Depends on | Phase 10 |
 | Milestone | **M5, v1.0.0 on Google Play** |
@@ -2666,7 +2748,7 @@ Neither setting is better on every page: clean pages ar1 2.8 / 5.5 % and ar4 1.3
 
 | | |
 |---|---|
-| Status | Planned |
+| Status | **Online OCR is not started (state 2026-12-28).** A server was built for another purpose, the Document Assistant (record at the end of this phase). Where it covers a task below, the row says so |
 | Size | XL |
 | Depends on | Phase 11 (or earlier, if gate G-OCR requires it) |
 | Release | **1.1** |
@@ -2678,17 +2760,17 @@ Neither setting is better on every page: clean pages ar1 2.8 / 5.5 % and ar4 1.3
 | ID | Task | Status |
 |---|---|---|
 | P12-T0 | Design the consent sheet and the online-processing setting in `design-preview/`, and approve them | Proposed |
-| P12-B1 | Backend bootstrap: `requirements.txt` or `pyproject.toml`, `app/main.py`, configuration, `GET /health`, tests, lint | Proposed |
+| P12-B1 | Backend bootstrap: `requirements.txt` or `pyproject.toml`, `app/main.py`, configuration, `GET /health`, tests, lint | **Built for the assistant** (commit `2a73b04`): `requirements.txt`, `app/main.py`, configuration, `GET /v1/health`, 37 tests. `ruff` was not run |
 | P12-B2 | OCR engine abstraction and the first server engine (candidate PaddleOCR) | Proposed |
 | P12-B3 | `POST /v1/ocr` (images and languages in, text and layout out) and `GET /v1/capabilities` | Proposed |
-| P12-B4 | Limits and validation: size, page count, type, time | Proposed |
-| P12-B5 | Rate limiting and abuse protection without accounts (D-22) | Proposed |
-| P12-B6 | Statelessness and logging guarantees, proven by tests | Proposed |
-| P12-B7 | Deployment: host, HTTPS, configuration through environment variables, content-free monitoring | Proposed |
+| P12-B4 | Limits and validation: size, page count, type, time | **Built for the assistant:** limits on the size of the text and of the request, and time-outs (tests) |
+| P12-B5 | Rate limiting and abuse protection without accounts (D-22) | **Built for the assistant:** an access code, a limit for each address and a daily limit (tests) |
+| P12-B6 | Statelessness and logging guarantees, proven by tests | **In part for the assistant:** the service is written to store and log no document text; there is no test over 100 requests |
+| P12-B7 | Deployment: host, HTTPS, configuration through environment variables, content-free monitoring | **Done for the assistant:** hosted on Render over HTTPS, secrets only in the settings of the host |
 | P12-B8 | Load and latency testing | Proposed |
 | P12-M1 | `RemoteOcrEngine` and a small network client | Proposed |
-| P12-M2 | Consent flow and a setting that is **off by default** | Proposed |
-| P12-M3 | `INTERNET` permission added, network error and timeout handling, cleartext traffic disabled | Proposed |
+| P12-M2 | Consent flow and a setting that is **off by default** | **In part, for the assistant:** the app asks before it sends the text of a document; there is no setting |
+| P12-M3 | `INTERNET` permission added, network error and timeout handling, cleartext traffic disabled | **Done for the assistant:** `INTERNET` in the manifest, HTTPS only, clear-text traffic off, errors explained |
 | P12-M4 | Update the Data safety form and the privacy policy; ship 1.1 | Proposed |
 
 **Technical implementation details.** The service receives data in memory, never writes document content to disk beyond a short-lived temporary file that is deleted in a `finally` block, never logs content, and returns the result. There are no accounts; abuse is limited by rate limits and, if chosen, app attestation (D-22). The client names exactly what will be sent and to which host before every upload, supports cancel, and rejects plain HTTP. Python 3.13 is the installed interpreter; the key packages publish 3.13 wheels, but the final version choice follows a measured test on the target host (D-22).
@@ -2718,11 +2800,23 @@ Neither setting is better on every page: clean pages ar1 2.8 / 5.5 % and ar4 1.3
 
 ---
 
+**Record, Document Assistant (2026-12-16 to 2026-12-28), built outside the planned order.** Built at your direction as a required part of the university delivery. It changes the plan in two ways: version 1.0.0 has the `INTERNET` permission, and summarisation (G4, P13-T4) exists before Phase 13.
+
+- *What it does:* the person chooses a PDF, a picture or a scan of the library, agrees to send its text, and gets a summary and answers to questions, with page numbers. The text comes from the PDF itself or from the recognition on the phone, with the person's corrections.
+- *How it works:* the app (`mobile/lib/features/assistant/`) talks over HTTPS to a FastAPI service (`backend/`) hosted on Render, which asks Google Gemini. The Gemini key is only on the server. The access code is typed on the phone and is not in the APK. The service stores nothing. No package was added to the app.
+- *Automated tests:* 37 for the server, with a stand-in for Gemini, and the tests in `mobile/test/assistant/`.
+- *On the phone, final build (2026-12-28):* a wrong access code was refused with a clear message; then a summary came within 8 s and two questions, one in English and one in Turkish, were answered correctly within 13 s, with the right pages.
+- *Limits:* a recognition error reaches the answer ("10%" was read as "9610" and repeated). The free plans of Render and Gemini limit speed and the number of requests. The access code is shown in plain text in the app's settings.
+- *Not tested on the phone:* long conversations, a sleeping server, time-outs, a lost connection. A question in Arabic was not observed. The quality of summaries was not rated by reviewers (P13-AC4).
+- *Missing:* a decision record for this change, and the privacy policy that a store release would need.
+
+---
+
 ### Phase 13: Advanced document intelligence
 
 | | |
 |---|---|
-| Status | **Deferred.** Planning only until separately approved. |
+| Status | **Deferred.** Planning only until separately approved. **State 2026-12-28:** one item, summarisation, was built early and online, as the Document Assistant (record in Phase 12) |
 | Size | XL |
 | Depends on | Phase 12 decision |
 | Release | **1.x** |
@@ -2737,7 +2831,7 @@ Neither setting is better on every page: clean pages ar1 2.8 / 5.5 % and ar4 1.3
 | P13-T1 | Locale-aware extraction of dates, amounts and currencies (for example `4.280,00` against `4,280.00`, Arabic and Western digits) | Proposed |
 | P13-T2 | Classification (invoice, receipt, identity document, contract) | Proposed |
 | P13-T3 | Table detection and extraction from lines and OCR boxes, with export | Proposed |
-| P13-T4 | Summarisation (on-device, server, or not at all; an external service would send content to a third party and needs the strongest consent) | Proposed |
+| P13-T4 | Summarisation (on-device, server, or not at all; an external service would send content to a third party and needs the strongest consent) | **Built early (2026-12-16), online with consent,** as the Document Assistant (record in Phase 12); not evaluated against P13-AC4 |
 | P13-T5 | Smart file names and suggested organisation | Proposed |
 
 **Technical implementation details.** Rule-based and layout-based methods first, on the device, using the OCR output. Learned models only if they meet size and licence limits. No feature in this phase may weaken the privacy position of 1.0.
@@ -2799,6 +2893,8 @@ A local check script runs formatting, analysis and tests for both projects; a ho
 | Download size per device (app bundle) | At most 45 MB |
 | Frame budget for any animation | 16.6 ms at p95 in profile mode |
 
+**Measured so far (2026-12-28), against the proposed budgets.** Cold start of the final build: 0.38 to 0.65 s (a few starts, not the 90th percentile of ten). OCR of an A4 page: 2.8 to 5.8 s in Turkish and English, up to 15.8 s in Arabic (**not met**). Memory: up to 542 MB for OCR and 678 MB with a 208 MB PDF (**not met**). APK: 69.1 MB; the download size through a store bundle is not measured. The rest is in the records of Phases 4, 7 and 8.
+
 ### 12.3 Accessibility checklist
 
 Touch targets at least 48 dp. Text contrast at least 4.5:1 and control outlines at least 3:1, in both themes (enforced by the token tests). Every actionable element has a localized semantic label. All flows work at 200% font scale and at 320 dp width. TalkBack can complete every flow, including a non-drag way to reorder pages. Status never relies on colour alone. Reduced motion removes movement but keeps state, text and haptics. Camera auto-capture exists partly so people who cannot aim a shutter can scan.
@@ -2806,7 +2902,7 @@ Touch targets at least 48 dp. Text contrast at least 4.5:1 and control outlines 
 ### 12.4 Security and privacy requirements
 
 1. App-private storage for all documents; no broad file access; no storage permissions.
-2. Version 1.0 declares only `CAMERA` and no `INTERNET`.
+2. Version 1.0 declares only `CAMERA` and no `INTERNET`. **Changed:** version 1.0.0 also declares `INTERNET`, for the Document Assistant only; clear-text traffic is off.
 3. No accounts, advertising identifiers, analytics or third-party SDKs that phone home.
 4. Backup of the document folder is off by default (D-18).
 5. All incoming content (intents, pickers) is read as a stream, validated and processed in a worker so malformed files cannot crash the app.
@@ -2832,7 +2928,7 @@ Feature-first folders. Presentation holds no business logic. Screens depend on i
 
 ## 13. Unresolved technical decisions
 
-Every row is OPEN until a decision record exists in `docs/decisions/`.
+Every row is OPEN until a decision record exists in `docs/decisions/`. **In use without a record of their own (2026-12-28):** D-07 (`ChangeNotifier` and `ValueNotifier`), D-08 (the navigator of Flutter), D-12 (the `camera` plugin with page finding in Dart), D-16 (search in the stored text, without FTS5), D-17 (`file_picker`), and for the assistant's server D-22 (Render, Python 3.13).
 
 | ID | Decision | Options | How it will be decided | Needed by |
 |---|---|---|---|---|
@@ -2850,11 +2946,11 @@ Every row is OPEN until a decision record exists in `docs/decisions/`.
 | D-12 | Camera and detection architecture | Plugin plus Dart isolate; custom native analyzer; ML Kit scanner UI | Spike S1 | Phase 4 |
 | D-13 | OCR engine and thresholds; gate G-OCR | Tesseract-based, ML Kit (Latin), ONNX, server | Spike S2 | Phase 4. **DECIDED 2026-12-14 for review: Tesseract, Arabic as a labelled beta on the device ([0014](decisions/0014-ocr-engine-tesseract.md))** |
 | D-14 | Language-pack delivery | Bundled, Play on-demand delivery, user download | Size data from S2 | Phase 4. **DECIDED 2026-12-14 for review: bundled in the APK ([0014](decisions/0014-ocr-engine-tesseract.md))** |
-| D-15 | PDF libraries | `pdf` with `printing` or `pdfrx`, a native PDFBox port, others; licence-compatible only | Spike S3 | Phase 4 |
+| D-15 | PDF libraries | `pdf` with `printing` or `pdfrx`, a native PDFBox port, others; licence-compatible only | Spike S3 | Phase 4 **DECIDED 2026-12-10: `pdfrx` 3.2.0 with `pdfrx_engine` 0.10.0 ([0010](decisions/0010-pdf-viewer-library-and-vendored-hook-patch.md)); the PDF of a scan has its own writer (D-38).** |
 | D-16 | Search tokenisation and full-text design | SQLite FTS5 configurations | Spike S4 | Phase 4 |
 | D-17 | Image and file import **In use since 2026-12-07 (record 0009 still to write): `file_picker` 13.5.0, system picker, no permission.** | `image_picker`, `file_picker`, system pickers | Phase 5 record | Phase 5 |
 | D-18 | Backup policy for documents **DECIDED 2026-12-14 (yours): off, `allowBackup="false"`; no automatic restore after a reinstall or on a new phone; a manual backup is not built and may be studied later as a feature of its own ([0015](decisions/0015-backup-policy.md)).** | Off (recommended), on, user choice | Your choice | Phase 5 |
-| D-19 | Organising and trash | Folders, tags or neither in 1.0; trash retention | Your choice | Phase 10 |
+| D-19 | Organising and trash | Folders, tags or neither in 1.0; trash retention | Your choice | Phase 10 **Trash DECIDED 2026-12-14: 30 days, restore, delete for good by hand (P10-T4).** Folders and tags are OPEN. |
 | D-20 | Password-protected PDFs | **DECIDED 2026-12-13 by you:** the policy of P8-T11 (viewer, merge, split and rotate ask for the password and never store it; merge and split need your agreement that the result is not protected; rotate keeps the protection; reorder, extract or delete and compress refuse a protected file at once) | Informed by S3 and the device tests | Phase 8 |
 | D-21 | App lock with biometrics | In 1.0, later, never | Your choice | Phase 11 |
 | D-22 | Backend host, Python version, server OCR engine, abuse protection | Python 3.13 or 3.12; Paddle, ONNX or Rapid; rate limits, app attestation | Measured test and your choice | Phase 12 |
@@ -2903,8 +2999,15 @@ Package facts below were read from pub.dev and PyPI on **2026-12-03**. A version
 | `share_plus` | 13.3.1 | **Approved** in the storage architecture, added with the Files tab |
 | `image` | 4.13.1 | **Approved** by you on 2026-12-07 with Phase A; used only to write JPEG in `core/image` (pure Dart) |
 | `drift_dev`, `build_runner` | 2.35.3, 2.17.1 (dev) | **Approved**, same |
+| `camera` | 0.12.2 | In use since Phase 6 (scanner) |
+| `pdfrx`, `pdfrx_engine` | 3.2.0, 0.10.0 | **Approved** 2026-12-09 and 2026-12-10 (record [0010](decisions/0010-pdf-viewer-library-and-vendored-hook-patch.md)) |
+| `pdfium_dart` | 0.4.4, patched copy in `mobile/third_party/` | **Approved**, same record |
+| Tesseract4Android (Android library, in `mobile/android/app/libs/`) | 4.9.0 | In use since Phase 9 (record [0014](decisions/0014-ocr-engine-tesseract.md)) |
+| Server: `fastapi`, `uvicorn`, `httpx`, `pydantic`; tests with `pytest` | 0.168.1, 0.58.0, 0.29.0, 2.14.4; 9.2.0 | In use since 2026-12-16 (Document Assistant) |
 
 ### 14.2 Candidates (not approved)
+
+*List of 2026-12-03. `camera`, `share_plus`, `image` and `pdfrx` were adopted later and are in 14.1.*
 
 | Area | Package | Version, published | Note |
 |---|---|---|---|
@@ -2982,7 +3085,7 @@ Native Android libraries (OpenCV, a Tesseract binding, a PDFBox port, ONNX Runti
 | Target API level | New apps and updates must target **Android 16 (API level 36) or higher** (date stated: 31 August 2026; extension requests allowed until 1 November 2026). [Android Developers: target API level](https://developer.android.com/google/play/requirements/target-sdk) | The project already targets API 36 through Flutter 3.50. The level required will rise within a year of each Android release; recheck every release. |
 | 16 KB memory pages | Apps with native code must support 16 KB page sizes. The current documentation states a deadline of 1 February 2027; an earlier 2025 announcement stated 1 November 2025, so the date differs between sources. [Android Developers: 16 KB page sizes](https://developer.android.com/guide/practices/page-sizes) | Matters for any native library (OpenCV, OCR, PDF). Checked in Phase 4 and again in Phase 11. A pure Dart and Kotlin app is unaffected. |
 
-**Other store work (Phase 11).** A privacy policy at a public URL. The Data safety form (an offline 1.0 can honestly report that it collects no data; Phase 12 changes this). Content rating questionnaire. Target audience. Category. Store listing in three languages with screenshots taken from the real app. Play App Signing with an upload key kept outside the repository.
+**Other store work (Phase 11).** A privacy policy at a public URL. The Data safety form (an offline 1.0 can honestly report that it collects no data; Phase 12 changes this, **and so does the Document Assistant of version 1.0.0**). Content rating questionnaire. Target audience. Category. Store listing in three languages with screenshots taken from the real app. Play App Signing with an upload key kept outside the repository.
 
 **Rollout.** 5%, 20%, 50%, 100%, with a halt if the crash rate exceeds 1% or a data-loss defect appears. Post-release monitoring through Play vitals.
 
@@ -3049,6 +3152,9 @@ Consequences: (what becomes easier, what becomes harder, what to watch)
 | 2026-12-06 | P2-T8a: buttons, icon buttons, chips, segmented control, text and search fields, switch and slider match the sizes, colours and directions of the design, in light and dark, left to right and right to left; thirteen deliberate faults make the tests fail. **Not seen on the phone:** the components themselves | `flutter test` (302 of 302) on real rendered pixels, the sheet rendered by the test framework, throwaway project copies (Phase 2 record) |
 | 2026-12-05 | P2-T7: the 48 generated icons match the original SVG: 102 shapes within 0.206% of their exact length and 0.065 grid units of their measured edges; against Chrome, 25 of 9,216 pixels differ noticeably in the worst icon (the dashed gear ring); right to left, sizes, colours, active fill and semantics tested on real pixels; ten deliberate faults make the tests fail. **Seen on the phone:** 43 of the 48 icons in dark mode. **Not seen:** the rest of the sheet (sizes, active, right to left, light mode) | Chrome (bounds, one rendering), an exact length calculation in Python, `flutter test` (215 of 215), throwaway project copies (Phase 2 record) |
 | 2026-12-03 | Design tokens consistent with approved decisions; contrast in light and dark; reduced-motion support | `design-preview/tokens/verify-tokens.js`: 105 checks, 0 failures |
+| 2026-12-27 | Text recognition on 22 real printed pages, clean and as simulated photographs | Corrected transcriptions, the app's own code on the computer (`docs/measurements/p9b-ocr-layout/real/README.md`) |
+| 2026-12-28 | The final APK on the TECNO CM5 | `adb`, results read back page by page (`docs/measurements/final-device-2026-12-28/README.md`) |
+| 2026-12-28 | Commit `eb8923a` on GitHub; no secret in any commit; the source builds and passes its tests from a clean copy, except one unreliable test | `git ls-remote`, `gh api`, a scan of every object, a release build, the whole test suite (record in Phase 9) |
 
 Not verified during roadmap research (timed out or not applicable): Maven Central listings for OpenCV, a Tesseract Android binding and a PDFBox port; Arabic support in ML Kit text recognition; whether `pdfrx` can manipulate pages; Drift full-text search behaviour on Android; the default digit style of `intl` for Arabic. Each is assigned to a spike or task above.
 
@@ -3076,7 +3182,24 @@ Not verified during roadmap research (timed out or not applicable): Maven Centra
 | Logo sources | `design-preview/brand/svg/` |
 | Token verification | `design-preview/tokens/verification-report.txt` |
 | Android configuration | `mobile/android/` |
-| Backend skeleton | `backend/app/` |
+| Server of the Document Assistant | `backend/`, `render.yaml` |
+| Report of the last device test | `docs/measurements/final-device-2026-12-28/README.md` |
+| Report on text recognition | `docs/measurements/p9b-ocr-layout/real/README.md` |
+| Checksum of the final APK | `delivery/Doxora-1.0.0.apk.sha256` (APK files are not in Git) |
+
+## Appendix F: Earlier status block
+
+The rows "Current phase", "Current task" and "Next task" of the status block and the status of Phase 9 as they stood in document version 1.0.76, and the opening summary as it stood until then. They are history, not the current state.
+
+**Current phase (until 1.0.76).** Phase 2, Brand identity and design system implementation: in progress. P2-T1 to P2-T4 are approved by you (2026-12-04); P2-T3 was accepted when you approved the start of P2-T4. P2-T5 is implemented and verified (2026-12-04), with limits stated in its record, and waits for your approval; P2-T6 was tested and approved by you (2026-12-05); P2-T7 was reviewed on the TECNO CM5 and approved by you (2026-12-06); P2-T8 was split into four (P2-T8a to P2-T8d) by your decision of 2026-12-06; P2-T8a was reviewed on the TECNO CM5 and approved by you (2026-12-06); P2-T8b (lists) was reviewed on the TECNO CM5 and approved by you (2026-12-06); P2-T8c (snackbar with Undo, dialog, bottom sheet, progress) is implemented and verified by tests, with limits stated in its record, is installed and launched on the TECNO CM5, and waits for your testing and approval; P2-T8d (empty and error states, banner, skeleton, static scan frame) is implemented and verified by tests, with limits stated in its record, is installed and launched on the TECNO CM5, and waits for your testing and approval; P2-T9 onward are not started. Phase 1 exit gate met; P1-T2 to P1-T5 are your decision. **Work done beyond Phase 2, at your direction, and waiting for your review:** the Home screen and the app shell (Phase 3: P3-T2, P3-T3 and a first Files and Tools shell), and the local data foundation, the import of 18 formats and the Files tab (Phase 5), built before the Phase 4 spikes. None of it is approved yet.
+
+**Current task (until 1.0.76).** **P8-T3, the in-app PDF viewer: done and approved by you on 2026-12-10, after the verification on the TECNO CM5 and the SHA-256 check.** **P8-T4, merge: done and approved by you on 2026-12-11, after the tests on the TECNO CM5 (2026-12-10); the results, the measured memory limits and what was not tested are in its verification record and in ADR 0011. P8-T5, split: done and approved by you on 2026-12-12, after your tests on the TECNO CM5 (ADR 0012, D-44). P8-T6, rotate pages: done on 2026-12-12 (D-45, ADR 0013): 2,113 tests pass, analyze clean, tested on the TECNO CM5 (12, 200 and 262 pages, cancel, Undo, protected, signed, damaged, SHA-256 of the originals; record in `docs/measurements/p8-t6/device/README.md`), and the result opened correctly in an independent PDF viewer in your own test; the bookmarks, links and comments of the result were not read on the phone, and you accepted that as not blocking. P8-T6b, reorder pages: completed on 2026-12-13 after your tests on the TECNO CM5 (its limits are in the P8-T6b row and in `docs/measurements/p8-t6b/device/README.md`). P8-T7, extract and delete pages: completed on 2026-12-13 after your tests on the TECNO CM5 (limits, memory included, in its row and in `docs/measurements/p8-t7/device/README.md`). P8-T8, compress: completed on 2026-12-13 after your approval of the spike and the tests on the TECNO CM5 (limits, memory included, in its row and in `docs/measurements/p8-t8/device/README.md`). Phase 8 is closed for the 1.0 scope (2026-12-13): P8-T10 and P8-T11 completed and accepted; P8-T9, T13 and T14 deferred to after 1.0 and P8-T12 to the final test. Next in the roadmap: Phase 9, text recognition, waiting for your approval; nothing of it is started.** The dependency gate of 2026-12-09 failed on one point (the tests could not run on this PC) and was resolved by your approval of Option A (ADR 0010: `pdfrx` 3.2.0 with a vendored `pdfium_dart` whose build hook skips every target but Android). The verification record is below, with what was not tested. **Accessibility testing with TalkBack is DEFERRED to Phase 11 (P11-T6, the accessibility audit), by your decision of 2026-12-10 (D-43; it is not recorded as failed).** P8-AC6 for a PDF exported by Doxora stays PENDING. Sequence: **P8-T4, then P7-T6 to P7-T8** unless you order otherwise. Also waiting for your review: Phase A, Phase B, P6-T0, the Files tab (P5), the Home screen and the app shell. P2-T8c, P2-T8d and P2-T5 still wait for your approval.
+
+**Next task (until 1.0.76).** **University hand-in (2026-12-28): confirm one saved scan with the final build, push the local commit of 2026-12-28 to GitHub after your approval, and keep secrets out of the package; see the device test record of 2026-12-28 in Phase 9.** Older entry: **Your test and approval of P8-T6 (rotate pages)**; P7-T6, P7-T7 and P7-T8 stay where they are unless you order otherwise. Planned later, with real measurements: High and Standard compared on the TECNO CM5 (P8-AC20). Still open: **D-18** (the backup policy), the record for D-17, the start-up clean-up of orphan files (P5-T2; it should also remove a leftover `*.pdf.tmp`), Home recents from the library, the PDF library for merge, split and viewing (**D-15: decided, `pdfrx` 3.2.0 with `pdfrx_engine` 0.10.0 and a vendored `pdfium_dart`, see ADR 0010**), the gallery import that replace-from-gallery needs (P6-T7), the trash policy for deleted pages (D-19), the OCR measure of the filters (P7-T9), and real photos to settle the accuracy of the finder.
+
+**Status of Phase 9 (until 1.0.76).** **Built in part and tested on the device on 2026-12-14; waiting for your review.** The quality and layout work (P9B, 2026-12-18) is built and tested on the computer; **its test on the phone is still to do** (nothing committed). Corrected and measured on real pages on 2026-12-27 (record below)
+
+**Where the project stands (written 2026-12-03).** The Flutter starter app, an empty FastAPI skeleton and the approved design assets (brand, motion, tokens, six screen previews) exist. **No product feature is implemented yet.** The identity (Petrol and Amber, Readex Pro, the scan-lock animation) is approved and verified for contrast in light and dark.
 
 ## Change log
 
@@ -3159,3 +3282,4 @@ Not verified during roadmap research (timed out or not applicable): Maven Centra
 | 2026-12-27 | 1.0.74 | **Final technical stage, on the computer; device test pending.** OCR corrected and measured on 22 real pages (11.2 % -> 9.9 % mean character error, simulated photos 14.8 % -> 11.4 %, kept apart from the generated corpus), assistant limit after 15 questions corrected, large Arabic text no longer cut off, 2,675 tests pass, Release APK `5f9ee92d…36a3adbe`. Record in Phase 9; report `docs/measurements/p9b-ocr-layout/real/README.md`. Nothing committed. |
 | 2026-12-28 | 1.0.75 | **Device test of the final build on the TECNO CM5.** Installation, OCR in three languages, PDF tools and the live assistant passed; a scan saved with this build is not confirmed; three points to settle before the university hand-in (that scan, the uncommitted source code, secrets kept out of the package). Record in Phase 9; report `docs/measurements/final-device-2026-12-28/README.md`. No code changed, nothing committed. |
 | 2026-12-28 | 1.0.76 | **Source code saved in a local commit, not pushed.** Before it: two old local Git objects with the real Gemini key deleted (they were in no commit of the project and never pushed; history not rewritten), and `.gitignore` extended for environment files, access codes and APK files. No app or backend source changed. |
+| 2026-12-28 | 1.0.77 | **Roadmap brought up to date with version 1.0.0; documentation only, no code changed.** New opening summary, status block and section 6.0 (what exists, what was tested, what was not). Feature list and the status of phases and tasks updated from the code, the tests and the existing records; BUILT, BUILT IN PART and NOT BUILT added to the status words. Records added for the motion system, the Document Assistant and the publication of commit `eb8923a` on GitHub. The earlier status block is kept in Appendix F; no earlier record was changed. The root `README.md` is new and `mobile/README.md` replaces the Flutter template. |
